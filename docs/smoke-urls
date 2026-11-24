@@ -98,3 +98,9 @@
 /object/embossed-brass-basin-with-mythical-animal-motifs/?sh_trail=naga
 /object/monk-s-alms-bowl/?sh_trail=seashell
 /object/liturgical-pulpit-covers/?sh_trail=garuda
+# core1124 (D67 · D69): Serpent flintlock removed (a forged/old ?sh_trail=naga = the Dragon look) · Sulang rooster WebM · Buffalo WebM · Cannon bottom image
+/object/flintlock-firearm/?sh_trail=naga
+/object/sulang/?sh_trail=rooster
+/object/sulang/?sh_trail=hornbill
+/object/buffalo-shaped-water-container/
+/object/bedil-cannon-with-dragon-motif/
