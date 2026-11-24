@@ -17,3 +17,4 @@ require_once SH_THEME_DIR . '/inc/setup.php';
 require_once SH_THEME_DIR . '/inc/enqueue.php';
 require_once SH_THEME_DIR . '/inc/fonts.php';
 require_once SH_THEME_DIR . '/inc/template-tags.php';
+require_once SH_THEME_DIR . '/inc/pages-1124.php'; // D68 pages (pages1124).

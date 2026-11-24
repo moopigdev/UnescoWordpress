@@ -32,6 +32,7 @@ require_once __DIR__ . '/refresh-2026-11.php'; // Figma 2026-11-11 round (core-h
 require_once __DIR__ . '/refresh-2026-11-17.php'; // 2026-11-17 round (core-1117): add what is missing, never overwrite.
 require_once __DIR__ . '/refresh-2026-11-18.php'; // 2026-11-18 round (elephanttext-1118 · D61): elephant text only while it is the importer's value.
 require_once __DIR__ . '/refresh-2026-11-19.php'; // 2026-11-19 round (slidecard-1119): the blank Hornbill 7 card image, only while it is the importer's.
+require_once __DIR__ . '/content-2026-11-24-pages.php'; // 2026-11-24 round (pages1124 · D68): the 6 new pages, fills only empty fields.
 // slides.php (zone4slides-1118 · D62) is loaded by import.php: sh_import_refresh_steps_slides() · sh_import_refresh_slides().
 
 /**
@@ -53,7 +54,7 @@ function sh_import_refresh_steps(): array {
 		'2026-11-11-timeline-images' => 'timeline_item sh_thumbnail cards 5/7 (only while still the old imported file) · sh_below_image from seed below_ref (only where empty)',
 		// timeline-swap 2026-11-11 (D45): cards 1·7·9 swap the image on the line (+ mini-map) and the one under the line.
 		'2026-11-11-timeline-swap'   => 'timeline_item cards 1·7·9 on/under the line swapped (only while every field is still the imported image of that card)',
-	) + sh_import_refresh_steps_2026_11_17() + sh_import_refresh_steps_2026_11_18() + sh_import_refresh_steps_slides() + sh_import_refresh_steps_2026_11_19();
+	) + sh_import_refresh_steps_2026_11_17() + sh_import_refresh_steps_2026_11_18() + sh_import_refresh_steps_slides() + sh_import_refresh_steps_2026_11_19() + sh_import_refresh_steps_pages_1124();
 }
 
 /**
@@ -474,6 +475,15 @@ function sh_import_refresh( array $seed, array $map, array $manifest, array $obj
 				$done[ $step ] = gmdate( 'c' );
 			} else {
 				unset( $done[ $step ] ); // New file missing: try again on the next import.
+			}
+			continue;
+		}
+		if ( array_key_exists( $step, sh_import_refresh_steps_pages_1124() ) ) {
+			$ran[] = $step;
+			if ( sh_import_refresh_pages_1124( $step, $seed ) ) {
+				$done[ $step ] = gmdate( 'c' );
+			} else {
+				unset( $done[ $step ] ); // A file was missing: try again on the next import.
 			}
 			continue;
 		}
