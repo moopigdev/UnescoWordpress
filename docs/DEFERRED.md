@@ -386,3 +386,6 @@ dev/reviewer จดที่นี่แทนการทำเพิ่มห�
 - 2026-11-24 [design-dev design1124] สคริปต์ `design/tools/build-pages1124.py` ต้องใช้ Pillow (python3 ระบบไม่มี → ใช้ venv ชั่วคราว /tmp) · ไฟล์ภาพ `design/assets/pages-1124/` ไม่ commit (24 MB)
 - 2026-11-24 [reviewer media1124 r1] manifest drive-1124 ไฟล์ดาวน์โหลด 4 ไฟล์ (STL 3 + learning-card-a.pdf) ขนาดเกิน limit_bytes 3,000,000 แต่ตั้ง within_limit:true · ยังไม่มีโค้ดอ่านฟิลด์นี้
 - 2026-11-24 [reviewer media1124 r1] zone5/passport-fix.webp (ฟิลด์ `alt`) ไม่อยู่ในรายการของ scripts/import/bundle-files.php (อ่านแค่ out/poster/fallback) ถ้า wp-dev จะใช้ animated WebP ต้องให้ deploy รวมฟิลด์ alt ด้วย
+- 2026-11-24 [reviewer design1124 r1] design/assets/pages-1124/cardgame/template-a5-preview-600x852.png จริงขนาด 1748×2481 (ชื่อไฟล์บอกขนาดผิด)
+- 2026-11-24 [reviewer design1124 r1] §11.1 D67-2 เขียน 3377:4677 อยู่ใน "component 3377:5583" แต่ componentId จริง 3117:758 · ref เปลี่ยนเป็น 7291ca4a จริง ไม่กระทบผล
+- 2026-11-24 [reviewer design1124 r1] seed `pdf_text_evidence` ของ postcard A/B ไม่ใช่ข้อความหน้าแรก (PDF เป็น outline) · การจับคู่ถูกต้อง
