@@ -184,3 +184,52 @@ FORCE=1 bash scripts/media/encode-1117.sh  # ทำใหม่ทุกไฟ�
 - **importer เดิมหาไฟล์จาก `media/out/<basename ของ out/poster/still>` (แบนโฟลเดอร์)** แต่ชุดนี้อยู่ใต้ `objects-1117/<trail>/` · `intro-1117/<บท>/` ตามที่สั่ง → ต้องให้ importer ใช้ path จาก manifest (`media/out/...` ต่อจาก `Unesco/`) หรือเปิด P-303 ในไฟล์ PENDING · basename ทุกไฟล์ไม่ซ้ำกันทั้ง `media/out` แล้ว (ตรวจแล้ว) จึงแบนโฟลเดอร์ได้ถ้าเลือกทางนั้น
 - `kind:"animation"` เป็นค่าใหม่ (importer เดิมรู้แค่ `video`/`still`) · ใช้ `out` + `poster` ได้เหมือน video แต่ไม่มี HEVC · แสดงด้วย `<img src=out>` ไม่ใช่ `<video>`
 - ยังไม่ได้ทดสอบเล่นในเบราว์เซอร์จริง (Chrome/Safari) — ตรวจด้วย ffmpeg decode ทั้ง 126 ไฟล์ + webpmux (เฟรม/ดีเลย์/loop) + ดู poster/ภาพ Intro ด้วยตา
+
+---
+# media1124 — WebM 2 ชิ้น + Passport GIF + ไฟล์ดาวน์โหลด Zone 5 (2026-11-24 · D67(4)(5) · D68(4)(5)(6)(7))
+
+ต้นฉบับ (เจ้าของอนุญาตดาวน์โหลด · อ่านอย่างเดียว): `Unesco/media/src/2026-11-24/` → ผล `Unesco/media/out/{objects-1124,zone5}/` (ไม่ commit) · manifest: เพิ่ม 16 entry `drive-1124/*` ท้าย `content/media-manifest.json` (162 entry เดิมไม่เปลี่ยนไบต์ · ตรวจแล้ว)
+
+## วิธีรัน
+```bash
+bash scripts/media/encode-1124.sh          # → scripts/media/zone5_1124.py · FORCE=1 ทำใหม่ · GIF_W (620) LIMIT_BYTES (3000000)
+```
+รันซ้ำได้ผลเดิม (manifest `cmp` ตรงกัน · ไม่มี timestamp · HEVC-alpha ไม่ถูกสร้างใหม่ถ้ามีอยู่) · script คัดลอก STL/PDF/PNG ไบต์ต่อไบต์ (ตรวจ sha256 ต้นฉบับ = out) และอ่านหัวไฟล์เท่านั้น ไม่เปิด/ไม่รัน
+
+## WebM 2 ไฟล์ (วัดจาก ffprobe + decode libvpx-vp9 ทุก 0.5s)
+| key | ก่อน (ของเดิมที่แทน) | ใหม่ | alpha จริง | out / fallback / poster |
+|---|---|---|---|---|
+| `drive-1124/Sulang.webM.webm` → `object_slug: sulang` · trail `rooster` | `drive-1117/Chicken&Rooster/Sulang.webm` 134,239 B · 9.6s · 12 เฟรม · ทึบ | 181,606 B · 1440×810 · 20fps container (stepped) · 6.6s · 12 เฟรม · VP9 · ไม่มีเสียง | **✅ มี (alpha_min 0 · src = out)** · tag `alpha_mode=1` | copy ไม่ re-encode (≤3MB) → `objects-1124/rooster/sulang-1124.webm` · **`sulang-1124.hevc.mov` 499,834 B** (HEVC-alpha hvc1 · 10fps · 6.6s) · poster 5,748 B |
+| `drive-1124/Buffalo(Buffalo-shaped Water Container).webm` → `object_slug: buffalo-shaped-water-container` · trail `buffalo` | `drive-1117/Buffalo/Buffalo-shaped water container.webm` 62,400 B · 6.6s · 12 เฟรม · ทึบ | 51,568 B · 1440×810 · 5/3 fps (stepped) · 7.2s · 12 เฟรม · VP9 · ไม่มีเสียง | ❌ ทึบ (alpha_min 255 · tag `alpha_mode=1` แต่ plane ทึบ) | copy → `objects-1124/buffalo/buffalo-shaped-water-container-1124.webm` · fallback = poster (7,148 B) |
+- เนื้อหาดูด้วยตา (contact sheet): Sulang ใหม่ = ไก่ตัวผู้ (ภาพสี) → เส้นร่าง → เงาช้างบนฝา → หม้อ 3 ช่วง (**เปลี่ยนจากนกเงือกของเดิม**) บนพื้นโปร่งใส · Buffalo ใหม่ = เส้นร่างควาย → ภาชนะ → น้ำไหล (วนจบที่เส้นร่าง)
+- ชื่อ out ลงท้าย `-1124` เพื่อให้ basename ไม่ซ้ำทั้ง `media/out` (importer ใช้ `media:<basename>` เป็น key) · ใช้ path จาก manifest (`media/out/objects-1124/<trail>/…` · 3 ชั้นตามที่ importer รับ)
+- entry ใหม่มี `object_slug` (slug ใน `content/seed/objects.json`) — importer เลือก entry แรกที่ `object_slug` ตรง → **ชนะ** entry เดิมของ `drive-1117/*` (ที่ `object_slug: null`) · `replaces_key` = key ของเดิมที่ถูกแทน (ไม่ลบ entry เดิม)
+- HEVC-alpha ตรวจด้วย ffprobe (codec hevc · tag hvc1 · 1440×810 · 10fps · duration 6.6s = WebM) · ffprobe ไม่แสดง alpha layer · **ยังไม่ได้เล่นใน Safari/iOS จริง** (เหมือนรอบก่อน)
+- ⚠️ Sulang เป็นไฟล์ alpha จริง (ของเดิมทึบ) → หน้าที่แสดงต้องใช้ `<source hevc.mov>` ก่อน `<source webm>` + poster (วิธีเดียวกับ Makara)
+- ⚠️ seed: `sulang` อยู่ 2 trail (`hornbill` + `rooster` · `hero_video_by_trail`) · D67(4) ระบุ **Chicken & Rooster เท่านั้น** · ไฟล์ใหม่เป็นไก่ ไม่เหมาะกับ trail Hornbill (ของเดิมเป็นนกเงือก) → P-430
+
+## Passport-fix.gif (D68(4) ปก 5.1)
+| | ก่อน | หลัง |
+|---|---|---|
+| `zone5/passport-fix.gif` | 1,783,300 B · 1240×1748 · 10 เฟรม · 33cs/เฟรม · loop 0 | **896,376 B** · 620×874 · 10 เฟรม · 33cs/เฟรม · loop 0 |
+| `zone5/passport-fix.webp` (animated WebP · ทางเลือก) | — | 245,918 B · 620×874 · 10 เฟรม · 330ms/เฟรม · loop 0 |
+| `zone5/passport-fix.poster.webp` (เฟรมแรก) | — | 26,816 B |
+- ลำดับ/จังหวะเฟรมไม่เปลี่ยน: script `assert` จำนวนเฟรม · ดีเลย์ทุกเฟรม (33cs) · loop ตรงต้นฉบับ (WebP: 330ms ×10 · loop 0) · เห็นลำดับสี 10 เฟรมด้วยตา (น้ำตาล→…→เทา Bangkok)
+- เหตุที่ย่อเป็น 620 กว้าง: ช่องแสดงใน Figma 551×384 → ปกแนวตั้งสูง ~384px · 874px = ~2.3× (พอสำหรับ retina 2×) · ต้นฉบับ 4.5×
+- คุณภาพ: PSNR ต่อเฟรมเทียบต้นฉบับ (ย่อ lanczos ที่ขนาดเดียวกัน) ต่ำสุด **44.9 dB** · เฉลี่ย 47.9 dB (script assert ≥ 40) · ลอง palette แบบ `stats_mode=diff` แล้ว (838–952KB) เฟรมสุดท้ายสีพื้นเพี้ยน 28.5 dB → ใช้ `full` (GIF ที่ palette ต่อเฟรมได้ ~57 dB แต่ 1.37MB เกินเกณฑ์ 1MB จึงไม่ใช้)
+- ต้นฉบับไม่มีพิกเซลโปร่งใสจริง (alpha_min 255 แม้ GIF มี flag transparency) → script assert ไม่ให้ใช้กับ GIF ที่มี alpha
+- manifest: `kind:"animation"` `format:"gif"` `out` = GIF · `alt` = animated WebP (Safari 14+/iOS 14+) · `poster` · `usage:"zone5-passport-cover"` · ยังไม่ได้ทดสอบเล่นในเบราว์เซอร์จริง
+- ปัญหาเล็ก: การ์ดบนหน้าหลัก Zone 5 ใช้ภาพอื่น (Figma) ไม่ใช่ GIF นี้ — ไม่แตะ
+
+## ไฟล์ดาวน์โหลด `media/out/zone5/` (manifest `kind:"download"` · `usage:"zone5-download"` · ฟิลด์ `src_name` `out_name` `bytes` `sha256` `category` `mime` `used_in` `format_detail`)
+| ชื่อเดิม | ชื่อใหม่ (URL-safe) | bytes | หมวด | ใช้ใน | sha256 (12 ตัวแรก) | รูปแบบจริง (อ่านหัวไฟล์) |
+|---|---|---|---|---|---|---|
+| 3d/Kalakati.stl | kalakati.stl | 1,996,984 | stl | 5.3 | 0677182c3192 | binary 39,938 tri |
+| 3d/Phra Upagutta enshrined in a conch shell.stl | phra-upagutta-enshrined-in-a-conch-shell.stl | 1,999,384 | stl | 5.3 | f52616f5ad2b | binary 39,986 tri |
+| 3d/Quail-shaped silver casket.stl | quail-shaped-silver-casket.stl | 3,998,034 | stl | 5.3 | 9b07854f3057 | binary 79,959 tri |
+| 3d/Rooster Tin ingots.stl | rooster-tin-ingots.stl | 3,997,284 | stl | 5.3 | 0291c2b928a4 | binary 79,944 tri |
+| 3d/Zoomorphic lime container.stl | zoomorphic-lime-container.stl | 3,992,084 | stl | 5.3 | eb188398c838 | binary 79,840 tri |
+| postcards/Learning Card A.pdf … G.pdf | learning-card-a.pdf … learning-card-g.pdf | 3,246,336 · 1,790,600 · 984,401 · 871,733 · 478,348 · 2,005,404 · 1,732,009 | pdf | 5.5 | ดู manifest | PDF-1.7 ทั้ง 7 |
+| (A5)draw your artefact.png | a5-draw-your-artefact.png | 84,276 | png-template | 5.2 | d0c95ee07393 | PNG 1748×2481 (A5 @300dpi) |
+- ไม่ re-encode/ไม่แปลงอะไร (ไบต์เหมือนต้นฉบับ · sha256 ตรวจ) · STL 3 ไฟล์ ≈ 4.0MB และ PDF A 3.2MB เกิน 3MB แต่เกณฑ์ 3MB ใช้กับ WebM — ไฟล์ดาวน์โหลดคงไว้ตามที่ลูกค้าให้ (D68) · หอยสังข์ใช้ `phra-upagutta-enshrined-in-a-conch-shell.stl` (ตาม D68(6)) · **ไม่มี STL ของควาย** (D68(6) รู้แล้ว) · ไม่ได้เปิด PDF/STL ดูเนื้อหา (ตรวจหัวไฟล์ + จำนวน triangle ตรงขนาดไฟล์)
+- ชื่อ STL ใช้ทำข้อความ "Create your own ___ at life-size" (D68(6)) ได้จาก `src_name` ใน manifest
