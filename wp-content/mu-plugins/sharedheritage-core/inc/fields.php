@@ -276,6 +276,7 @@ function sh_core_field_groups(): array {
 				$img( 'sh_extra_image_4', 'Panel image 4' ),
 				$img( 'sh_extra_image_5', 'Panel image 5' ),
 				$img( 'sh_extra_image_6', 'Panel image 6' ),
+				$img( 'sh_detail_bottom_image', 'Bottom image (1120 wide)', 'Detail page: one wide image under the text, above Back (e.g. Cannon with dragon motif). Empty = none.' ),
 				sh_tab( 'Tiles in other trails' ),
 				$trail( 'sh_trail_tile_1_trail', 'Other trail 1', 'An object in several trails can have its own tile in another trail (the tile background colour is part of the image). Empty = that trail uses the tiles above.' ),
 				$img( 'sh_trail_tile_1_image', 'Other trail 1: tile (184×184)' ),
@@ -456,6 +457,7 @@ function sh_core_field_groups(): array {
 				$img( 'sh_page_strip_image_4', 'Image row 4 (under card 4)' ),
 				$img( 'sh_page_history_image', 'History panel image (1120×453)' ),
 				$img( 'sh_page_history_image_hover', 'History panel image — hover' ),
+				$page( 'sh_page_history_link', 'History panel links to', 'Empty = not a link.' ),
 			),
 		),
 		// D57 (fb-1117): the Zone 1–3 pages show a grid of OBJECT tiles (not trail tiles). Numbered slots: slot n = n-th tile

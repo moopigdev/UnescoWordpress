@@ -24,6 +24,7 @@ define( 'SH_IMPORT_CLI', true );
 require __DIR__ . '/refs.php';
 require __DIR__ . '/refs-2026-11-17.php';
 require __DIR__ . '/slides.php';
+require __DIR__ . '/refresh-2026-11-24.php'; // core1124: pure part (sh_import_1124_files) — the WordPress part is never called here.
 
 $sh_repo   = dirname( __DIR__, 2 );
 $sh_dir    = rtrim( isset( $argv[1] ) ? (string) $argv[1] : '', '/' );
@@ -89,6 +90,15 @@ foreach ( $sh_1117['refs'] as $sh_f => $sh_b ) {
 	}
 	$sh_box[ $sh_f ] = $sh_b;
 }
+// 2026-11-24 (core1124 · D67): new images of the fixes (pages-1124/d67/) · seed pages-1124.json.
+$sh_1124 = sh_import_1124_files( $sh_json( $sh_cont . '/seed/pages-1124.json' ), $sh_dir );
+foreach ( $sh_1124['refs'] as $sh_f => $sh_b ) {
+	if ( ! in_array( $sh_f, $sh_res['refs'], true ) ) {
+		$sh_res['refs'][] = $sh_f;
+	}
+	$sh_box[ $sh_f ] = $sh_b;
+}
+$sh_res['missing'] = array_merge( $sh_res['missing'], $sh_1124['missing'] );
 sort( $sh_res['refs'] );
 $sh_res['missing'] = array_merge( $sh_res['missing'], '' !== $sh_media ? $sh_1117['missing'] : array_values( array_filter( $sh_1117['missing'], static fn( $m ) => ! str_starts_with( $m, 'media ' ) ) ) );
 

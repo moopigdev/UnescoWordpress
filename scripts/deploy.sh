@@ -149,8 +149,8 @@ if [ "$IMPORT" != 0 ]; then
         # sub-folder ที่ยอม = รายชื่อตายตัว (refs.php sh_import_asset_subdirs() + lineart/ ของ timeline · P-164) · ชื่อไฟล์ชั้นเดียวใต้ folder นั้น
         case "$f" in
           .*|*/.*|*..*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
-          lineart/*/*|zone-banners-2026-11/*/*|zone4-animals/*/*|zone5/*/*|objects-1117/*/*|pages-1117/fills/*/*|pages-1117/guides/*/*|pages-1117/intro-icons/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
-          lineart/?*|zone-banners-2026-11/?*|zone4-animals/?*|zone5/?*|objects-1117/?*|pages-1117/fills/?*|pages-1117/guides/?*|pages-1117/intro-icons/?*) ;;
+          lineart/*/*|zone-banners-2026-11/*/*|zone4-animals/*/*|zone5/*/*|objects-1117/*/*|pages-1117/fills/*/*|pages-1117/guides/*/*|pages-1117/intro-icons/*/*|pages-1124/d67/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
+          lineart/?*|zone-banners-2026-11/?*|zone4-animals/?*|zone5/?*|objects-1117/?*|pages-1117/fills/?*|pages-1117/guides/?*|pages-1117/intro-icons/?*|pages-1124/d67/?*) ;;   # pages-1124/d67 = core1124 D67 (refresh-2026-11-24.php)
           */*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
         esac
         [ -f "$ASSETS/$f" ] || sh_die "ไม่พบ $ASSETS/$f"
@@ -176,10 +176,11 @@ if [ "$IMPORT" != 0 ]; then
         NB=$((NB + 1)); BAKES="$BAKES$f"$'\t'"$box"$'\n' ;;
       media)
         # media/out: ไฟล์ชั้นบน (ชุดช้าง) · objects-1117/<trail>/<file> · intro-1117/<บท>/<file> (media-1117 · P-303)
+        # · objects-1124/<trail>/<file> · zone5/<file> (media1124 · manifest drive-1124/*)
         case "$f" in
           .*|*/.*|*..*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
-          objects-1117/*/*/*|intro-1117/*/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
-          objects-1117/?*/?*|intro-1117/?*/?*) ;;
+          objects-1117/*/*/*|intro-1117/*/*/*|objects-1124/*/*/*|zone5/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
+          objects-1117/?*/?*|intro-1117/?*/?*|objects-1124/?*/?*|zone5/?*) ;;
           */*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
         esac
         [ -f "$MEDIA/$f" ] || sh_die "ไม่พบ $MEDIA/$f"
