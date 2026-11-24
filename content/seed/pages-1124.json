@@ -1,0 +1,3341 @@
+{
+ "_meta": {
+  "task": "design1124",
+  "decisions": [
+   "D67",
+   "D68"
+  ],
+  "figma_file": "EhcqSXTMEArlrfSGUQVCwl",
+  "figma_lastModified": "2026-11-24T07:11:37Z",
+  "assets_dir": "design/assets/pages-1124/",
+  "note": "ข้อความคัดลอกตรงจาก Figma (รวมคำสะกดผิดต้นฉบับ เช่น \"dowload\") · Lorem Ipsum ใส่ตามนั้น admin แก้ได้ (D68-8) · ไฟล์ภาพทั้งหมดอยู่ใน design/assets/pages-1124/ (ไม่ commit) สร้างด้วย design/tools/build-pages1124.py · ไฟล์ media (gif/STL/PDF/A5 png) อยู่ใน media/src/2026-11-24/ — อ้างชื่อไฟล์ ไม่คัดลอก",
+  "media_dir": "media/src/2026-11-24/"
+ },
+ "museums_partnership": {
+  "node": "3509:2932",
+  "page_frame": "3509:2935",
+  "frame_size": [
+   1440,
+   3512
+  ],
+  "title": "Museums and Partnership",
+  "title_note": "ชื่อ = ป้ายหัวเฟรม Figma (3509:2934 · Komet 600 55px ขาวบนกรอบเส้น #DEDCC3 — เป็นป้ายของนักออกแบบ ไม่ใช่เนื้อหาหน้า) = ชื่อเมนู · ไม่มี H1 ในหน้า Figma",
+  "logo_rows": [
+   {
+    "row": 1,
+    "node": "3509:2938",
+    "y": 190,
+    "h": 95,
+    "align": "center",
+    "items": "site footer (UNESCO + Temasek) — ใช้ asset ของ footer เดิม §9.1"
+   },
+   {
+    "row": 2,
+    "node": "3509:2947",
+    "y": 325,
+    "h": 144,
+    "gap": 35,
+    "align": "center",
+    "items": [
+     {
+      "node": "3509:2948",
+      "file": "design/assets/pages-1124/museums/logo-brunei-museums-department.png",
+      "display_w": 144,
+      "display_h": 144,
+      "name_read_from_image": "Jabatan Muzium-Muzium, Negara Brunei Darussalam",
+      "scale_mode": "STRETCH"
+     },
+     {
+      "node": "3509:2949",
+      "file": "design/assets/pages-1124/museums/logo-maritime-museum-brunei.png",
+      "display_w": 144,
+      "display_h": 144,
+      "name_read_from_image": "Maritime Museum, Brunei Darussalam",
+      "scale_mode": "STRETCH"
+     },
+     {
+      "node": "3509:2950",
+      "file": "design/assets/pages-1124/museums/logo-baba-nyonya-heritage-museum.png",
+      "display_w": 144,
+      "display_h": 144,
+      "name_read_from_image": "baba&nyonya Heritage Museum",
+      "scale_mode": "FILL"
+     },
+     {
+      "node": "3509:2951",
+      "file": "design/assets/pages-1124/museums/logo-ada-guna-museum.png",
+      "display_w": 144,
+      "display_h": 144,
+      "name_read_from_image": "Ada Guna Museum",
+      "scale_mode": "FIT"
+     },
+     {
+      "node": "3509:2952",
+      "file": "design/assets/pages-1124/museums/logo-indonesian-heritage-agency-museum-nasional.png",
+      "display_w": 204,
+      "display_h": 144,
+      "name_read_from_image": "Indonesian Heritage Agency · Museum Nasional Indonesia",
+      "scale_mode": "STRETCH"
+     }
+    ]
+   },
+   {
+    "row": 3,
+    "node": "3509:2953",
+    "y": 509,
+    "h": 144,
+    "gap": 35,
+    "align": "center",
+    "items": [
+     {
+      "node": "3509:2954",
+      "file": "design/assets/pages-1124/museums/logo-institute-for-southern-thai-studies.png",
+      "display_w": 144,
+      "display_h": 144,
+      "name_read_from_image": "The Institute for Southern Thai Studies (สถาบันทักษิณคดีศึกษา)",
+      "scale_mode": "STRETCH"
+     },
+     {
+      "node": "3509:2955",
+      "file": "design/assets/pages-1124/museums/logo-asian-civilisations-museum.png",
+      "display_w": 144,
+      "display_h": 144,
+      "name_read_from_image": "ACM (Asian Civilisations Museum)",
+      "scale_mode": "FIT"
+     },
+     {
+      "node": "3509:2956",
+      "file": "design/assets/pages-1124/museums/logo-department-of-museums-malaysia.png",
+      "display_w": 237,
+      "display_h": 144,
+      "name_read_from_image": "Kementerian Perpaduan Negara · Jabatan Muzium Malaysia",
+      "scale_mode": "STRETCH"
+     },
+     {
+      "node": "3509:2957",
+      "file": "design/assets/pages-1124/museums/logo-lee-kong-chian-natural-history-museum.png",
+      "display_w": 177,
+      "display_h": 144,
+      "name_read_from_image": "NUS · Lee Kong Chian Natural History Museum",
+      "scale_mode": "STRETCH"
+     },
+     {
+      "node": "3509:5854",
+      "file": null,
+      "display_w": 237,
+      "display_h": 144,
+      "placeholder": true,
+      "placeholder_fill": "#000000 opacity 0.2 (เทา ≈ #CCCCCC บนพื้นขาว)",
+      "name_read_from_image": null
+     }
+    ]
+   },
+   {
+    "row": 4,
+    "node": "3509:2958",
+    "y": 693,
+    "h": 144,
+    "gap": 35,
+    "align": "center",
+    "items": [
+     {
+      "node": "3509:2959",
+      "file": "design/assets/pages-1124/museums/logo-research-playground-2024.png",
+      "display_w": 311,
+      "display_h": 144,
+      "name_read_from_image": "(Research Playground, 2024)",
+      "scale_mode": "FILL"
+     },
+     {
+      "node": "3509:2960",
+      "file": "design/assets/pages-1124/museums/logo-city-connext.png",
+      "display_w": 311,
+      "display_h": 144,
+      "name_read_from_image": "city connext",
+      "scale_mode": "FILL"
+     }
+    ]
+   }
+  ],
+  "text": {
+   "node": "3509:2961",
+   "y": 877,
+   "w": 1120,
+   "h": 2550,
+   "style": {
+    "font": "Komet",
+    "weight_regular": 500,
+    "weight_bold": 700,
+    "size": 20,
+    "line_height": 25,
+    "align": "center",
+    "color": "#212529"
+   },
+   "bold_rule": "ตัวหนา = หัวกลุ่ม (ชื่อพิพิธภัณฑ์/องค์กร/ตำแหน่งกลุ่ม) · ตัวปกติ = รายชื่อบุคคล · ไม่มี hyperlink",
+   "text_raw": "CURATORIAL TEAM\n\nMalay Technology Museum, Brunei Darussalam\nMuhammad Adam bin Ramlee, Curator\nMuhammad Khairun Hazim bin Haji Mat Sani, Curator\n\nMaritime Museum, Brunei Darussalam\nErdi Herman Bin Haji Tiban, Curator\nMuhammad Syahirani bin Haji Sulaiman, Curator\n\nAda Guna Museum, Indonesia\nNyoman Darmawan, Founder and Curator\nPutu Imtan, Public Relations and Educator\n\nNational Museum of Indonesia\nTiomsi Sitorus, Curator\nTitis Kuncoro Wati, Educator\n\nBaba & Nyonya Heritage Museum Melaka, Malaysia\nChan Su-Yen, Director\nLee Yuen Thien, Curator\n\nDepartment of Museums Malaysia\nMohd Syahrul bin Ab Ghani, Curator\nHayati binti Mohamad Zawawi, Curator\n\nAsian Civilisations Museum, Singapore\nClement Onn, Director\nLee Yong Ping Brian, Museum Educator\n\nLee Kong Chian Natural History Museum, Singapore\nSusan Tan Hui Leng, Administrator\nJharyathri Thiagarajah, Museum Educator\nKathy Poh, Historian\n\nFolklore Museum, Institute for Southern Thai Studies, Thailand\nProfessor Suthiwong Phongphaibul,  Founding Director of Institute for Southern Thai Studies\nPanida Phatikomet, Director\nTeera Jantipa, Deputy Director\nApinan Ueaangkun, Deputy Director\nMakawat Wilailak, Head of Office\nObject Donor, Local Wisdom Expert\nKetlada Chotikarn, Administrative Officer\nPassana Vorojsukasem, Administrative Officer\nTaweesak Thongkham, Service Staff\nRungnapa Deacharun, Museum Educator\nPhanadda Thepya, Educator, Professional Level\nPinyo Rattanapong, Educator, Professional Level\nCharin Pirun, Educator, Professional Level\nSompong Kongthong, Museum Educator\nSurasak Sriphet, Museum Educator\nAroon Panngam, Computer Educator\nBenjawan Buakwan, Researcher\nInsacha Duangmuean, Museum Educator\nKandarat Wongsuwan, Curator, \n\nThe National Museum Bangkok, Thailand\nNitaya Kanokmongkol, Director of Office of the National Museums,  The Fine Arts Department\nDuangkamol Kamalanont, Director of the National Museum Bangkok\nArtima Chanopat, Curator\nPanomkorn Nawasalao, Curator\nMuthita Aramrungsub, Curator\nSarun Klinsukon, Curator\n\nPRINCIPAL CURATOR, COORDINATOR AND ADVISORS\nPriya Maholay-Jaradi, Ph.D.\nAnaïs Bongkotkhum Mattez, Ph.D.\nTimothy Winter, Ph.D.\nMaitrii Aung-Thwin, Ph.D.\nAbhirada Komoot, Ph.D.\n\nEDITORIAL ASSOCIATE\nEllen Meleisea\n\nVISUALIZERS\nPitchawut Virutamawongse, Ph.D., Research Playground\nChompoonoot Chompoorath, Ph.D., Research Playground\nNattapong Lekchaichan, Boon Co., Ltd.\nAphakorn Rattanasaksopana, Chiang Mai University\nSuphak Khueanphet, Chiang Mai University\nIsraporn Tewet, Chiang Mai University\nSer Wen Xuan, National University of Singapore\nCleon Lai, National University of Singapore\nSutapat Chakri, The City Connext\nAnawit Jitmana, The City Connext\nThansanavanh Banjong, The City Connext\n\nTEMASEK FOUNDATION\nJames Chan, Senior Director\nSharon Kwek, Project Manager\nJielin Zhuang, Former Project Manager\n\nUNESCO REGIONAL OFFICE IN BANGKOK\nFeng Jing, Ph.D., Chief of Culture Unit\nYoungeun Yoo, Trainee\nMontakarn Suvanatap Kittipaisalsilp, Associate Project Officer\nWaraporn Onnom, Programme Assistant\nKorapat Praputum, Programme Assistant\nJulia Kim-Davies, Partnership Officer\n",
+   "groups": [
+    {
+     "heading": "CURATORIAL TEAM",
+     "entries": [],
+     "kind": "section"
+    },
+    {
+     "heading": "Malay Technology Museum, Brunei Darussalam",
+     "entries": [
+      "Muhammad Adam bin Ramlee, Curator",
+      "Muhammad Khairun Hazim bin Haji Mat Sani, Curator"
+     ],
+     "kind": "organisation"
+    },
+    {
+     "heading": "Maritime Museum, Brunei Darussalam",
+     "entries": [
+      "Erdi Herman Bin Haji Tiban, Curator",
+      "Muhammad Syahirani bin Haji Sulaiman, Curator"
+     ],
+     "kind": "organisation"
+    },
+    {
+     "heading": "Ada Guna Museum, Indonesia",
+     "entries": [
+      "Nyoman Darmawan, Founder and Curator",
+      "Putu Imtan, Public Relations and Educator"
+     ],
+     "kind": "organisation"
+    },
+    {
+     "heading": "National Museum of Indonesia",
+     "entries": [
+      "Tiomsi Sitorus, Curator",
+      "Titis Kuncoro Wati, Educator"
+     ],
+     "kind": "organisation"
+    },
+    {
+     "heading": "Baba & Nyonya Heritage Museum Melaka, Malaysia",
+     "entries": [
+      "Chan Su-Yen, Director",
+      "Lee Yuen Thien, Curator"
+     ],
+     "kind": "organisation"
+    },
+    {
+     "heading": "Department of Museums Malaysia",
+     "entries": [
+      "Mohd Syahrul bin Ab Ghani, Curator",
+      "Hayati binti Mohamad Zawawi, Curator"
+     ],
+     "kind": "organisation"
+    },
+    {
+     "heading": "Asian Civilisations Museum, Singapore",
+     "entries": [
+      "Clement Onn, Director",
+      "Lee Yong Ping Brian, Museum Educator"
+     ],
+     "kind": "organisation"
+    },
+    {
+     "heading": "Lee Kong Chian Natural History Museum, Singapore",
+     "entries": [
+      "Susan Tan Hui Leng, Administrator",
+      "Jharyathri Thiagarajah, Museum Educator",
+      "Kathy Poh, Historian"
+     ],
+     "kind": "organisation"
+    },
+    {
+     "heading": "Folklore Museum, Institute for Southern Thai Studies, Thailand",
+     "entries": [
+      "Professor Suthiwong Phongphaibul,  Founding Director of Institute for Southern Thai Studies",
+      "Panida Phatikomet, Director",
+      "Teera Jantipa, Deputy Director",
+      "Apinan Ueaangkun, Deputy Director",
+      "Makawat Wilailak, Head of Office",
+      "Object Donor, Local Wisdom Expert",
+      "Ketlada Chotikarn, Administrative Officer",
+      "Passana Vorojsukasem, Administrative Officer",
+      "Taweesak Thongkham, Service Staff",
+      "Rungnapa Deacharun, Museum Educator",
+      "Phanadda Thepya, Educator, Professional Level",
+      "Pinyo Rattanapong, Educator, Professional Level",
+      "Charin Pirun, Educator, Professional Level",
+      "Sompong Kongthong, Museum Educator",
+      "Surasak Sriphet, Museum Educator",
+      "Aroon Panngam, Computer Educator",
+      "Benjawan Buakwan, Researcher",
+      "Insacha Duangmuean, Museum Educator",
+      "Kandarat Wongsuwan, Curator, "
+     ],
+     "kind": "organisation"
+    },
+    {
+     "heading": "The National Museum Bangkok, Thailand",
+     "entries": [
+      "Nitaya Kanokmongkol, Director of Office of the National Museums,  The Fine Arts Department",
+      "Duangkamol Kamalanont, Director of the National Museum Bangkok",
+      "Artima Chanopat, Curator",
+      "Panomkorn Nawasalao, Curator",
+      "Muthita Aramrungsub, Curator",
+      "Sarun Klinsukon, Curator"
+     ],
+     "kind": "organisation"
+    },
+    {
+     "heading": "PRINCIPAL CURATOR, COORDINATOR AND ADVISORS",
+     "entries": [
+      "Priya Maholay-Jaradi, Ph.D.",
+      "Anaïs Bongkotkhum Mattez, Ph.D.",
+      "Timothy Winter, Ph.D.",
+      "Maitrii Aung-Thwin, Ph.D.",
+      "Abhirada Komoot, Ph.D."
+     ],
+     "kind": "section"
+    },
+    {
+     "heading": "EDITORIAL ASSOCIATE",
+     "entries": [
+      "Ellen Meleisea"
+     ],
+     "kind": "section"
+    },
+    {
+     "heading": "VISUALIZERS",
+     "entries": [
+      "Pitchawut Virutamawongse, Ph.D., Research Playground",
+      "Chompoonoot Chompoorath, Ph.D., Research Playground",
+      "Nattapong Lekchaichan, Boon Co., Ltd.",
+      "Aphakorn Rattanasaksopana, Chiang Mai University",
+      "Suphak Khueanphet, Chiang Mai University",
+      "Israporn Tewet, Chiang Mai University",
+      "Ser Wen Xuan, National University of Singapore",
+      "Cleon Lai, National University of Singapore",
+      "Sutapat Chakri, The City Connext",
+      "Anawit Jitmana, The City Connext",
+      "Thansanavanh Banjong, The City Connext"
+     ],
+     "kind": "section"
+    },
+    {
+     "heading": "TEMASEK FOUNDATION",
+     "entries": [
+      "James Chan, Senior Director",
+      "Sharon Kwek, Project Manager",
+      "Jielin Zhuang, Former Project Manager"
+     ],
+     "kind": "section"
+    },
+    {
+     "heading": "UNESCO REGIONAL OFFICE IN BANGKOK",
+     "entries": [
+      "Feng Jing, Ph.D., Chief of Culture Unit",
+      "Youngeun Yoo, Trainee",
+      "Montakarn Suvanatap Kittipaisalsilp, Associate Project Officer",
+      "Waraporn Onnom, Programme Assistant",
+      "Korapat Praputum, Programme Assistant",
+      "Julia Kim-Davies, Partnership Officer"
+     ],
+     "kind": "section"
+    }
+   ]
+  },
+  "pending": "P-425"
+ },
+ "index": {
+  "node": "3509:2964",
+  "page_frame": "3509:2967",
+  "frame_size": [
+   1440,
+   7191
+  ],
+  "title": "Index",
+  "heading": {
+   "node": "3509:2969",
+   "text": "Bibliography",
+   "y": 190,
+   "h": 43,
+   "style": {
+    "size": 34,
+    "weight": 700,
+    "line_height": 42.5,
+    "color": "#212529"
+   }
+  },
+  "text": {
+   "node": "3509:2970",
+   "y": 243,
+   "w": 1120,
+   "h": 6900,
+   "style": {
+    "font": "Komet",
+    "weight": 500,
+    "size": 20,
+    "line_height": 25,
+    "align": "left",
+    "color": "#212529"
+   },
+   "link_style": "ตัวหนา 700 + ขีดเส้นใต้ · สีเดิม #212529 (Figma ไม่เปลี่ยนสี) · ข้อความ = URL เต็ม · href = ข้อความเดียวกัน · เปิด new tab (D68-2)",
+   "link_count": 59,
+   "entry_count": 147,
+   "entries": [
+    {
+     "text": "Abdul Wahab, M. R., Z. Ramli, M. A. Abdul Samad, N. S. Mohd Supian, M. N. Mohd Nasir, and S. S. Masdey. “Ancient Maritime Symbols in Malay Traditional Boat in the East Coast, Peninsular Malaysia.” Planning Malaysia Journal 16, no. 5 (n.d.). https://doi.org/10.21837/pm.v16i5.439.",
+     "links": [
+      {
+       "text": "https://doi.org/10.21837/pm.v16i5.439",
+       "href": "https://doi.org/10.21837/pm.v16i5.439",
+       "start": 241,
+       "end": 278
+      }
+     ]
+    },
+    {
+     "text": "Abdullah, Mohd Yusof. Pengangkutan Air Negeri Terengganu (Water Transport of Terengganu). Universiti Malaysia Terengganu, 2021.",
+     "links": []
+    },
+    {
+     "text": "Abidinhazir, Zainuddin, and D’Zulhaimi Md. Zain. “Arca Dan Patung: Suatu Kefahaman Konsep.” Jurnal Seni Dan Pendidikan Seni 2 (2014): 155–64.",
+     "links": []
+    },
+    {
+     "text": "Amphanwong, S. Thai Elephant (ช้างไทย). Bangkok Bank Foundation, 1987.",
+     "links": []
+    },
+    {
+     "text": "Andaya, Barbara Watson. “Seas, Oceans and Cosmologies in Southeast Asia.” Journal of Southeast Asian Studies 48, no. 3 (2017): 349–71. https://doi.org/10.1017/S0022463417000534.",
+     "links": [
+      {
+       "text": "https://doi.org/10.1017/S0022463417000534",
+       "href": "https://doi.org/10.1017/S0022463417000534",
+       "start": 135,
+       "end": 176
+      }
+     ]
+    },
+    {
+     "text": "Aribowo, Widodo, and Khairul Mustaqim. “The Lion That Never Lived: Global Gestalt and Hermeneutic Reading of the Singa Barong Ornament in the Javanese Keris.” SAP Community and Interculturality in Dialogue 5 (2025): 166–166.",
+     "links": []
+    },
+    {
+     "text": "Asia Society. “The Elephant King Goodness Jataka Tale (Generosity and Ingratitude).” https://asiasociety.org/files/Elephant-King-Goodness.pdf.",
+     "links": [
+      {
+       "text": "https://asiasociety.org/files/Elephant-King-Goodness.pdf",
+       "href": "https://asiasociety.org/files/Elephant-King-Goodness.pdf",
+       "start": 85,
+       "end": 141
+      }
+     ]
+    },
+    {
+     "text": "Asian Art Museum. “The Hindu Deity Vishnu Riding Garuda, Approx. 1840–1940.” https://searchcollection.asianart.org/objects/18745/the-hindu-deity-vishnu-riding-garuda.",
+     "links": [
+      {
+       "text": "https://searchcollection.asianart.org/objects/18745/the-hindu-deity-vishnu-riding-garuda",
+       "href": "https://searchcollection.asianart.org/objects/18745/the-hindu-deity-vishnu-riding-garuda",
+       "start": 77,
+       "end": 165
+      }
+     ]
+    },
+    {
+     "text": "Asian Civilisations Museum. “Keris Tajong, 20th Century, Kelantan, Northeast Malay Peninsula.” https://www.roots.gov.sg/Collection-Landing/listing/1002688.",
+     "links": [
+      {
+       "text": "https://www.roots.gov.sg/Collection-Landing/listing/1002688",
+       "href": "https://www.roots.gov.sg/Collection-Landing/listing/1002688",
+       "start": 95,
+       "end": 154
+      }
+     ]
+    },
+    {
+     "text": "Asian Civilisations Museum. “Wooden Figure of a Winged Lion, First Half of the 20th Century, Bali, Indonesia.” https://www.roots.gov.sg/collection-landing/listing/1395492.",
+     "links": [
+      {
+       "text": "https://www.roots.gov.sg/collection-landing/listing/1395492",
+       "href": "https://www.roots.gov.sg/collection-landing/listing/1395492",
+       "start": 111,
+       "end": 170
+      }
+     ]
+    },
+    {
+     "text": "Baba & Nyonya Heritage Museum. “Education Resources.” https://www.babanyonyamuseum.com/downloads/.",
+     "links": [
+      {
+       "text": "https://www.babanyonyamuseum.com/downloads/",
+       "href": "https://www.babanyonyamuseum.com/downloads/",
+       "start": 54,
+       "end": 97
+      }
+     ]
+    },
+    {
+     "text": "Bansal, Kanika. “Roofs as Sustainable Design Elements in Vernacular Architecture of Southeast Asia.” International Journal of Latest Engineering and Management Research 2, no. 9 (2017): 41–44.",
+     "links": []
+    },
+    {
+     "text": "Barbier, Jean Paul, and Douglas Newton. Islands and Ancestors: Indigenous Styles of Southeast Asia. The Metropolitan Museum, 1988.",
+     "links": []
+    },
+    {
+     "text": "Barnard, Timothy P. Nature’s Colony: Empire, Nation and Environment in the Singapore Botanic Gardens. NUS Press, 2016.",
+     "links": []
+    },
+    {
+     "text": "Bennett, Elizabeth L., Adrian J. Nyaoi, and Jephte Sompud. “Hornbills Buceros Spp. and Culture in Northern Borneo: Can They Continue to Co-Exist?” Biological Conservation 82, no. 1 (1997): 41–46.",
+     "links": []
+    },
+    {
+     "text": "BiblioAsia: National Library Singapore. “Sang Nila Utama: Separating Myth From Reality.” July 7, 2020. https://biblioasia.nlb.gov.sg/all-sections/vol-16-issue-2-jul-sep-2020-sang-nila/.",
+     "links": [
+      {
+       "text": "https://biblioasia.nlb.gov.sg/all-sections/vol-16-issue-2-jul-sep-2020-sang-nila/",
+       "href": "https://biblioasia.nlb.gov.sg/all-sections/vol-16-issue-2-jul-sep-2020-sang-nila/",
+       "start": 103,
+       "end": 184
+      }
+     ]
+    },
+    {
+     "text": "BirdLife International. “BirdLife International.” https://www.birdlife.org/.",
+     "links": [
+      {
+       "text": "https://www.birdlife.org/",
+       "href": "https://www.birdlife.org/",
+       "start": 50,
+       "end": 75
+      }
+     ]
+    },
+    {
+     "text": "Brown, C. C. Sejarah Melayu; or, Malay Annals. Vol. 31, with R. Roolvink. Oxford University Press, 1971. ",
+     "links": []
+    },
+    {
+     "text": "Byaghranonda, Julthusna. Thai Mother-of-Pearl Inlay. River Books, 2001.",
+     "links": []
+    },
+    {
+     "text": "Calò, Ambra. The Distribution of Bronze Drums in Early Southeast Asia: Trade Routes and Cultural Spheres. BAR Publishing, 2009.",
+     "links": []
+    },
+    {
+     "text": "Chandler, David P. “Songs at the Edge of the Forest: Perceptions of Order in Three Cambodian Texts.” In Moral Order and the Question of Change: Essays on Southeast Asian Thought, edited by David K. Wyatt and Alexander Woodside. Monograph Series No. 24. Yale University Southeast Asia Studies, 1982.",
+     "links": []
+    },
+    {
+     "text": "Chaturachinda, Gwyneth, Sunanda Krishnamurty, and Pauline W. Tabtiang. Dictionary of South and Southeast Asian Art. Silkworm Books, 2004.",
+     "links": []
+    },
+    {
+     "text": "Chong, Alan, and Peter Lee. “Mixing Up Things and People in Asia’s Port Cities.” In Port Cities: Multicultural Emporiums of Asia, 1500-1900, edited by Alan Chong, Richard Lingner, and Clement Onn. Asian Civilisations Museum, 2018.",
+     "links": []
+    },
+    {
+     "text": "Chua, Marcus A. H., David J. W. Lane, Seng Keat Ooi, Serene H. X. Tay, and Tsunemi Kubodera. “Diet and Mitochondrial DNA Haplotype of a Sperm Whale (Physeter Macrocephalus) Found Dead off Jurong Island, Singapore.” PeerJ 7 (2019). https://doi.org/10.7717/peerj.6705.",
+     "links": [
+      {
+       "text": "https://doi.org/10.7717/peerj.6705",
+       "href": "https://doi.org/10.7717/peerj.6705",
+       "start": 231,
+       "end": 265
+      }
+     ]
+    },
+    {
+     "text": "Coatalen, P. J. The Decorated Boats of Kelantan. Universiti Sains Malaysia, 1982.",
+     "links": []
+    },
+    {
+     "text": "Conservation International. “Conservation International.” https://www.conservation.org/.",
+     "links": [
+      {
+       "text": "https://www.conservation.org/",
+       "href": "https://www.conservation.org/",
+       "start": 58,
+       "end": 87
+      }
+     ]
+    },
+    {
+     "text": "Coomaraswamy, Ananda K. History of Indian and Indonesian Art. Dover Publications, 1965.",
+     "links": []
+    },
+    {
+     "text": "Dali, Azharudin Mohamed. “Kuda Dalam Masyarakat Di Tanah Melayu Pada Era Sebelum Merdeka (Horses in Malay Society during the Pre-Independence Era).” Melayu: Jurnal Antarabangsa Dunia Melayu 7, no. 2 (2014): 172–91.",
+     "links": []
+    },
+    {
+     "text": "Daly, Patrick T., and Tim Winter. Routledge Handbook of Heritage In Asia. Routledge, 2012.",
+     "links": []
+    },
+    {
+     "text": "Davison, G. W. H., J. W. M. Gan, D. Huang, W. S. Huang, S. K. Y. Lum, and D. C. J. Yeo. The Singapore Red Data Book: Red Lists of Singapore Biodiversity. National Parks Board, 2024.",
+     "links": []
+    },
+    {
+     "text": "Denny, N. B. A Descriptive Dictionary of British Malaya. London and China Telegraph Office, 1894.",
+     "links": []
+    },
+    {
+     "text": "Diller, Anthony, and Preecha Juntanamalaga. “Thai Time.” 2000. https://openresearch-repository.anu.edu.au/bitstream/1885/41890/3/thai_time.html.",
+     "links": [
+      {
+       "text": "https://openresearch-repository.anu.edu.au/bitstream/1885/41890/3/thai_time.html",
+       "href": "https://openresearch-repository.anu.edu.au/bitstream/1885/41890/3/thai_time.html",
+       "start": 63,
+       "end": 143
+      }
+     ]
+    },
+    {
+     "text": "Diskul, Subhadradis. Hindu Gods at Sukhodaya. White Lotus, 1990.",
+     "links": []
+    },
+    {
+     "text": "Dyt, Kathryn. “Crocodiles, Dragons, and Species Fluidity in Vietnam.” In Water Powers: Sacred Aquatic Animals of the Asia-Pacific, edited by Aike P. Rots, Florence Durney, Lindsey DeWitt Prat, and Sonja Åman. University of Hawai’i Press, 2026. https://uhpress.hawaii.edu/title/water-powers-sacred-aquatic-animals-of-the-asia-pacific/",
+     "links": [
+      {
+       "text": "https://uhpress.hawaii.edu/title/water-powers-sacred-aquatic-animals-of-the-asia-pacific/",
+       "href": "https://uhpress.hawaii.edu/title/water-powers-sacred-aquatic-animals-of-the-asia-pacific/",
+       "start": 244,
+       "end": 333
+      }
+     ]
+    },
+    {
+     "text": "Falconer, John, and Elizabeth Moore. Burmese Design & Architecture. Tuttle Publishing, 2012.",
+     "links": []
+    },
+    {
+     "text": "Fine Arts Department. 113 Years of Development of the Fine Arts Department. Public Relations Group, 2014. https://www.finearts.go.th/main/view/47738 ",
+     "links": [
+      {
+       "text": "https://www.finearts.go.th/main/view/47738",
+       "href": "https://www.finearts.go.th/main/view/47738",
+       "start": 106,
+       "end": 148
+      }
+     ]
+    },
+    {
+     "text": "Fine Arts Department. “‘Naga’ Stucco Decorations in U Thong Ancient City.” Ratchaburi National Museum.",
+     "links": []
+    },
+    {
+     "text": "Food and Agriculture Organization of the United Nations (FAO). “Mangrove Management.” https://www.fao.org/forestry/mangrove/en/.",
+     "links": [
+      {
+       "text": "https://www.fao.org/forestry/mangrove/en/",
+       "href": "https://www.fao.org/forestry/mangrove/en/",
+       "start": 86,
+       "end": 127
+      }
+     ]
+    },
+    {
+     "text": "Franco, F. M., and M. J. Minggu. “When the Seeds Sprout, the Hornbills Hatch: Understanding the Traditional Ecological Knowledge of the Ibans of Brunei Darussalam on Hornbills.” Journal of Ethnobiology and Ethnomedicine 15, no. 1 (2019): 46. https://doi.org/10.1186/s13002-019-0325-0.",
+     "links": [
+      {
+       "text": "https://doi.org/10.1186/s13002-019-0325-0",
+       "href": "https://doi.org/10.1186/s13002-019-0325-0",
+       "start": 242,
+       "end": 283
+      }
+     ]
+    },
+    {
+     "text": "Gallop, Annabel. “The Malay Tale of the Wise Parrot.” African and Asian Studies Blog, British Library, March 3, 2015. https://blogs.bl.uk/asian-and-african/2015/03/the-malay-tale-of-the-wise-parrot.html.",
+     "links": [
+      {
+       "text": "https://blogs.bl.uk/asian-and-african/2015/03/the-malay-tale-of-the-wise-parrot.html",
+       "href": "https://blogs.bl.uk/asian-and-african/2015/03/the-malay-tale-of-the-wise-parrot.html",
+       "start": 118,
+       "end": 202
+      }
+     ]
+    },
+    {
+     "text": "Gallop, Annabel. “The Wily Malay Mousedeer.” African and Asian Studies Blog, British Library, February 10, 2015. https://blogs.bl.uk/asian-and-african/2015/02/the-wily-malay-mousedeer.html.",
+     "links": [
+      {
+       "text": "https://blogs.bl.uk/asian-and-african/2015/02/the-wily-malay-mousedeer.html",
+       "href": "https://blogs.bl.uk/asian-and-african/2015/02/the-wily-malay-mousedeer.html",
+       "start": 113,
+       "end": 188
+      }
+     ]
+    },
+    {
+     "text": "Girard-Geslan, Maud, Marijke J. Klokke, Albert Le Bonheur, and others. Art of Southeast Asia. Translated by J. A. Underwood. Harry N. Abrams, 1998.",
+     "links": []
+    },
+    {
+     "text": "Girard-Geslan, Maud, Marijke J. Klokke, and others. Art of Southeast Asia. Harry N. Abrams, 1998.",
+     "links": []
+    },
+    {
+     "text": "Gittinger, Mattiebelle. “Batik in This World.” In Textiles for This World and Beyond: Treasures from Insular Southeast Asia. Scala Publishers, 2005.",
+     "links": []
+    },
+    {
+     "text": "Global Biodiversity Information Facility (GBIF). “Global Biodiversity Information Facility.” https://www.gbif.org/.",
+     "links": [
+      {
+       "text": "https://www.gbif.org/",
+       "href": "https://www.gbif.org/",
+       "start": 93,
+       "end": 114
+      }
+     ]
+    },
+    {
+     "text": "Gomez, Lalita, Boyd T. C. Leupen, Biofagri Rachmayuningtyas, Dwi Ratna Sari, and Chris R. Shepherd. “The Illegal Exploitation of Hornbills in Indonesia with International Trafficking Links to Africa and Asia.” Wild 3, no. 2 (2026): 19. https://doi.org/10.3390/wild3020019.",
+     "links": [
+      {
+       "text": "https://doi.org/10.3390/wild3020019",
+       "href": "https://doi.org/10.3390/wild3020019",
+       "start": 236,
+       "end": 271
+      }
+     ]
+    },
+    {
+     "text": "Google Arts & Culture. “The Eagle Garuda Brings An Antidote For the Poisoned Rama: A Scene from the Ramayana, the Indian Epic That Follows Prince Rama’s Quest to Rescue His Beloved Wife from the Demon King Ravana (National Museum, New Delhi).” https://artsandculture.google.com/story/the-eagle-garuda-brings-an-antidote-for-the-poisoned-rama-national-museum-delhi/bAXRftrrxo4GVg?hl=en.",
+     "links": [
+      {
+       "text": "https://artsandculture.google.com/story/the-eagle-garuda-brings-an-antidote-for-the-poisoned-rama-national-museum-delhi/bAXRftrrxo4GVg?hl=en",
+       "href": "https://artsandculture.google.com/story/the-eagle-garuda-brings-an-antidote-for-the-poisoned-rama-national-museum-delhi/bAXRftrrxo4GVg?hl=en",
+       "start": 244,
+       "end": 384
+      }
+     ]
+    },
+    {
+     "text": "Grove, Richard H., Vinita Damodaran, and Satpal Sangwan. Nature and the Orient: The Environmental History of South and Southeast Asia. Oxford University Press, 1998.",
+     "links": []
+    },
+    {
+     "text": "Guy, John. “Introducing Early Southeast Asia.” In Lost Kingdoms: Hindu-Buddhist Sculpture in Southeast Asia. The Metropolitan Museum of Art, 2014.",
+     "links": []
+    },
+    {
+     "text": "Guy, John. “Shiva’s Land: Understanding the Religious Landscape of Early Southeast Asia.” In Cultural and Civilisational Links between India and Southeast Asia: Historical and Contemporary Dimensions. Springer Singapore, 2018.",
+     "links": []
+    },
+    {
+     "text": "Guy, John, Pierre Baptiste, Lawrence Becker, et al. Lost Kingdoms: Hindu-Buddhist Sculpture of Early Southeast Asia. The Metropolitan Museum of Art, 2014.",
+     "links": []
+    },
+    {
+     "text": "Guy, John, Pierre Baptiste, Lawrence Becker, et al. Lost Kingdoms: Hindu-Buddhist Sculpture of Early Southeast Asia. The Metropolitan Museum of Art, 2014.",
+     "links": []
+    },
+    {
+     "text": "Higham, Charles. The Civilization of Angkor. University of California Press, 2001.",
+     "links": []
+    },
+    {
+     "text": "Hirsch, Philip. Routledge Handbook of the Environment in Southeast Asia. Routledge, 2017.",
+     "links": []
+    },
+    {
+     "text": "Ho, X. Y., N. P. Katermeran, L. K. Deignan, et al. “Assessing the Diversity and Biomedical Potential of Microbes Associated With the Neptune’s Cup Sponge, Cliona Patera.” Frontiers in Microbiology 12 (2021): 631445. https://doi.org/10.3389/fmicb.2021.631445.",
+     "links": [
+      {
+       "text": "https://doi.org/10.3389/fmicb.2021.631445",
+       "href": "https://doi.org/10.3389/fmicb.2021.631445",
+       "start": 216,
+       "end": 257
+      }
+     ]
+    },
+    {
+     "text": "Holt, Claire. Art in Indonesia: Continuities and Change. Cornell University Press, 1967.",
+     "links": []
+    },
+    {
+     "text": "Hou, Tongchen. “Mythical Creatures in Burmese Culture: Keinnaya-Keinnayi, Manotthiha, Pyinsayupa, Nawayupa, Hintha and Chinthe.” PhD Thesis, University of London, 2019.",
+     "links": []
+    },
+    {
+     "text": "iNaturalist. “Greater Oriental Chevrotain (Tragulus Napu).” https://www.inaturalist.org/taxa/42109-Tragulus-napu.",
+     "links": [
+      {
+       "text": "https://www.inaturalist.org/taxa/42109-Tragulus-napu",
+       "href": "https://www.inaturalist.org/taxa/42109-Tragulus-napu",
+       "start": 60,
+       "end": 112
+      }
+     ]
+    },
+    {
+     "text": "International Union for Conservation of Nature (IUCN). “International Union for Conservation of Nature (IUCN - Species.” https://iucn.org/our-work/region/asia/our-work/species?language=en.",
+     "links": [
+      {
+       "text": "https://iucn.org/our-work/region/asia/our-work/species?language=en",
+       "href": "https://iucn.org/our-work/region/asia/our-work/species?language=en",
+       "start": 121,
+       "end": 187
+      }
+     ]
+    },
+    {
+     "text": "International Union for Conservation of Nature (IUCN). “IUCN Red List of Threatened Species.” https://www.iucnredlist.org/.",
+     "links": [
+      {
+       "text": "https://www.iucnredlist.org/",
+       "href": "https://www.iucnredlist.org/",
+       "start": 94,
+       "end": 122
+      }
+     ]
+    },
+    {
+     "text": "IUCN Hornbill Specialist Group. “Oriental Pied Hornbill.” https://iucnhornbills.org/oriental-pied-hornbill/.",
+     "links": [
+      {
+       "text": "https://iucnhornbills.org/oriental-pied-hornbill/",
+       "href": "https://iucnhornbills.org/oriental-pied-hornbill/",
+       "start": 58,
+       "end": 107
+      }
+     ]
+    },
+    {
+     "text": "IUCN Hornbill Specialist Group. “Rhinoceros Hornbill.” https://iucnhornbills.org/rhinoceros-hornbill/.",
+     "links": [
+      {
+       "text": "https://iucnhornbills.org/rhinoceros-hornbill/",
+       "href": "https://iucnhornbills.org/rhinoceros-hornbill/",
+       "start": 55,
+       "end": 101
+      }
+     ]
+    },
+    {
+     "text": "Janowski, Monica. “Protective Power: The Nabau or Water Dragon Among the Iban of Sarawak.” Sarawak Museum Journal 81, no. 102 (2019): 115–52.",
+     "links": []
+    },
+    {
+     "text": "Jinamoy, Sitthichai, Yongyut Trisurat, Anak Pattanavibool, et al. Predictive Distribution Modelling for Rufous-Necked Hornbill Aceros Nipalensis (Hodgson, 1829) in the Core Area of the Western Forest Complex, Thailand. 2014.",
+     "links": []
+    },
+    {
+     "text": "Kerlogue, Fiona. Arts of Southeast Asia. Thames & Hudson, 2004.",
+     "links": []
+    },
+    {
+     "text": "Khairi, Aizat, Mohamad Khalilazhar Mohamad, and Ibrahim Ahmad. “A Study of the Traditional Boats Perahu Kolek in Kelantan: Design, Material, and Boatbuilding.” In Advanced Maritime Technologies and Applications: Papers from the ICMAT 2021. Springer International Publishing, 2022.",
+     "links": []
+    },
+    {
+     "text": "Kitchener, Darrell J., and Heny Kustiarsih. Ceramics from the Musi River, Palembang, Indonesia: Based on a Private Collection. Australian National Centre of Excellence for Maritime Archaeology, Department of Maritime Archaeology, Western Australian Museum, 2019.",
+     "links": []
+    },
+    {
+     "text": "Krom, N. J. Barabudur: Archaeological Description Vol. I. Martinus Nijhoff, 1927.",
+     "links": []
+    },
+    {
+     "text": "Krueathong, P. The Elephant: Volume One (ช้าง เล่มหนึ่ง). National Institute of Museum Learning, 1994.",
+     "links": []
+    },
+    {
+     "text": "Kwa, Chong Guan. “The 14th Century: Advent of a ‘Great City.’” In Seven Hundred Years: A History of Singapore, edited by Chong Guan Kwa, Derek Heng, Peter Borschberg, and Tai Yong Tan. National Library Board Singapore, 2019.",
+     "links": []
+    },
+    {
+     "text": "Lee Kong Chian Natural History Museum. “SIGNIFY: A Digital Archive of Singapore’s Historical Biodiversity.” https://signifynaturalhistory.sg/.",
+     "links": [
+      {
+       "text": "https://signifynaturalhistory.sg/",
+       "href": "https://signifynaturalhistory.sg/",
+       "start": 108,
+       "end": 141
+      }
+     ]
+    },
+    {
+     "text": "Li, JiangLi, Rusmadiah Anwar, and Natrina Mariane P. Toyong. “Chinese Furniture in Malaysian and Chinese Ancestral Homes: A Comparative Literature Review.” International Journal of Art and Design (IJAD) 9, no. 2 (2025): 49–61.",
+     "links": []
+    },
+    {
+     "text": "Lien, Le Thi. “Hindu Deities in Southern Vietnam: Images on Small Archaeological Artifacts.” In Early Interactions Between South and Southeast Asia: Reflections on Cross-Cultural Exchange. 2011.",
+     "links": []
+    },
+    {
+     "text": "Lim, S. C., Karenne Tun, and Eugene Goh. “Rediscovery of the Neptune’s Cup Sponge in Singapore: Cliona or Poterion.” Contributions to Marine Science 2012 (2012): 49–56.",
+     "links": []
+    },
+    {
+     "text": "Logan, William Stewart, Máiréad Nic Craith, and Ullrich Kockel. A Companion to Heritage Studies. Wiley-Blackwell, 2015.",
+     "links": []
+    },
+    {
+     "text": "Maxwell, Robyn. “Creative Exchanges: Indian Textiles and Indonesian Responses.” In Sari to Sarong: Five Hundred Years of Indian and Indonesian Textile Exchange. National Gallery of Australia, 2003.",
+     "links": []
+    },
+    {
+     "text": "Mehrotra, R., T. McGrath, T. McCabe, et al. “A Cup Half Full: The First Assessment on the Distribution, Ecology and Need for Conservation of the Threatened Neptune’s Cup Sponge, Cliona Patera, in the Gulf of Thailand.” Environmental Monitoring and Assessment 195 (2023): 1475. https://doi.org/10.1007/s10661-023-12037-4.",
+     "links": [
+      {
+       "text": "https://doi.org/10.1007/s10661-023-12037-4",
+       "href": "https://doi.org/10.1007/s10661-023-12037-4",
+       "start": 277,
+       "end": 319
+      }
+     ]
+    },
+    {
+     "text": "Miksic, John. Borobudur: Golden Tales of the Buddhas. Periplus Editions, 1990.",
+     "links": []
+    },
+    {
+     "text": "Miksic, John M. “The Rise of the Island Empires.” In Singapore and the Silk Road of the Sea, 1300-1800. NUS Press, 2013.",
+     "links": []
+    },
+    {
+     "text": "Miksic, John M. “The Three Seas of the Southern Ocean.” In Singapore and the Silk Road of the Sea, 1300-1800. NUS Press, 2013.",
+     "links": []
+    },
+    {
+     "text": "Mohd Faiz, Muhammad Adib. “The Soul of Tin.” Museum Volunteers JMM, January 19, 2018. https://museumvolunteersjmm.com/2018/01/19/the-soul-of-tin/.",
+     "links": [
+      {
+       "text": "https://museumvolunteersjmm.com/2018/01/19/the-soul-of-tin/",
+       "href": "https://museumvolunteersjmm.com/2018/01/19/the-soul-of-tin/",
+       "start": 86,
+       "end": 145
+      }
+     ]
+    },
+    {
+     "text": "Montesano, Michael John, and Patrick Jory, eds. Thai South and Malay North: Ethnic Interactions on a Plural Peninsula. NUS Press, 2008.",
+     "links": []
+    },
+    {
+     "text": "Montesano, Michael John, and Patrick Jory, eds. Thai South and Malay North: Ethnic Interactions on a Plural Peninsula. NUS Press, 2008.",
+     "links": []
+    },
+    {
+     "text": "Moore, Elizabeth, and Daw San San Maw. “Flights of Fancy.” RICS Business 2 (2007): 20–21.",
+     "links": []
+    },
+    {
+     "text": "Myers, Susan. Wildlife of Southeast Asia. Princeton Pocket Guides. Princeton University Press, 2016.",
+     "links": []
+    },
+    {
+     "text": "National Heritage Board Singapore. “Roots: Online Resource for Singapore’s National Collections, Including Asian Civilisations Museum.” https://www.roots.gov.sg/.",
+     "links": [
+      {
+       "text": "https://www.roots.gov.sg/",
+       "href": "https://www.roots.gov.sg/",
+       "start": 136,
+       "end": 161
+      }
+     ]
+    },
+    {
+     "text": "National Museum Bangkok. “Fish Pattern Bowl and Sukhothai Script ‘Mother Pla Ka’ (ชามสังคโลกลายปลา และอักษรสุโขทัยว่า ‘แม่ปลากา’).” https://l1nq.com/6nuqk8x ",
+     "links": [
+      {
+       "text": "https://l1nq.com/6nuqk8x",
+       "href": "https://l1nq.com/6nuqk8x",
+       "start": 132,
+       "end": 156
+      }
+     ]
+    },
+    {
+     "text": "National Museum Bangkok. “Academic Repository (General Knowledge).” https://www.finearts.go.th/museumbangkok/categorie/general.",
+     "links": [
+      {
+       "text": "https://www.finearts.go.th/museumbangkok/categorie/general",
+       "href": "https://www.finearts.go.th/museumbangkok/categorie/general",
+       "start": 68,
+       "end": 126
+      }
+     ]
+    },
+    {
+     "text": "National Museum Indonesia. “Collection.” https://museumnasional.iheritage-virtual.id/collection.",
+     "links": [
+      {
+       "text": "https://museumnasional.iheritage-virtual.id/collection",
+       "href": "https://museumnasional.iheritage-virtual.id/collection",
+       "start": 41,
+       "end": 95
+      }
+     ]
+    },
+    {
+     "text": "Nasir, Nasrul. “Naga in the Cultural Space of the Malay Archipelago and Southeast Asia.” Journal of Museum Malaysia, 2021.",
+     "links": []
+    },
+    {
+     "text": "Neo, M. L., and P. A. Todd. “Giant Clams (Mollusca: Bivalvia: Tridacninae) in Singapore: History, Research and Conservation.” The Raffles Bulletin of Zoology 25 (2012): 67–78.",
+     "links": []
+    },
+    {
+     "text": "NParks Singapore. “Oriental Pied Hornbill: About the Oriental Pied Hornbill in Singapore.” May 29, 2026. https://biodiversitysg.nparks.gov.sg/our-biodiversity/birds/other-birds/oriental-pied-hornbill/.",
+     "links": [
+      {
+       "text": "https://biodiversitysg.nparks.gov.sg/our-biodiversity/birds/other-birds/oriental-pied-hornbill/",
+       "href": "https://biodiversitysg.nparks.gov.sg/our-biodiversity/birds/other-birds/oriental-pied-hornbill/",
+       "start": 105,
+       "end": 200
+      }
+     ]
+    },
+    {
+     "text": "Nyen, Ho Tzu. “Every Cat in History Is I.” Humanimal Forum, the Substation, Singapore 11 (2004).",
+     "links": []
+    },
+    {
+     "text": "Ocampo, Ambeth R., and Felice Prudente Sta. Maria. Yaman: History and Heritage in Philippine Money: The Numismatic Collection of the Bangko Sentral Ng Pilipinas. Bangko Sentral ng Pilipinas, 2020. https://www.bsp.gov.ph/Media_And_Research/Publications/Yaman.pdf.",
+     "links": [
+      {
+       "text": "https://www.bsp.gov.ph/Media_And_Research/Publications/Yaman.pdf",
+       "href": "https://www.bsp.gov.ph/Media_And_Research/Publications/Yaman.pdf",
+       "start": 197,
+       "end": 261
+      }
+     ]
+    },
+    {
+     "text": "Oliveira, Nuno Vasco, Sue O’Connor, and Peter Bellwood. “Dong Son Drums from Timor-Leste: Prehistoric Bronze Artefacts in Island Southeast Asia.” Antiquity 93, no. 367 (2019): 163–80.",
+     "links": []
+    },
+    {
+     "text": "Paramadhyaksa, I. Nyoman Widya. “The Philosophical Background of the Placement of Four-Winged Mythological Animal Figures on the Upper Section of Traditional Balinese Architecture.” ARTEKS: Jurnal Teknik Arsitektur 11, no. 1 (2026): 277–88.",
+     "links": []
+    },
+    {
+     "text": "Pedersen, Lene. “Raw Ingredients and Deposit Boxes in Balinese Sanctuaries: A Congruence of Obsessions.” In What’s the Use of Art?: Asian Visual and Material Culture in Context, edited by Jan Mrázek and Morgan Pitelka. University of Hawaiʻi Press, 2008.",
+     "links": []
+    },
+    {
+     "text": "Pelita Brunei. “Hari Rabu 22 Julai 1970.” https://www.pelitabrunei.gov.bn/Arkib%20Dokumen/1970/22%20jul%201970.pdf.",
+     "links": [
+      {
+       "text": "https://www.pelitabrunei.gov.bn/Arkib%20Dokumen/1970/22%20jul%201970.pdf",
+       "href": "https://www.pelitabrunei.gov.bn/Arkib%20Dokumen/1970/22%20jul%201970.pdf",
+       "start": 42,
+       "end": 114
+      }
+     ]
+    },
+    {
+     "text": "Pietersma, Edwin. “The ‘Lord of Life’ with His ‘Trunk King’: The Usage of a Javanese Ganesha Statue in the Colonial Collecting Praxis of King Chulalongkorn, 1896-1926.” TRaNS: Trans -Regional and -National Studies of Southeast Asia, 2026, 1–18. https://doi.org/10.1017/trn.2026.10020.",
+     "links": [
+      {
+       "text": "https://doi.org/10.1017/trn.2026.10020",
+       "href": "https://doi.org/10.1017/trn.2026.10020",
+       "start": 245,
+       "end": 283
+      }
+     ]
+    },
+    {
+     "text": "Pocklington, K., and I. Lesa. A Whale Out of Water: The Salvage of Singapore’s Sperm Whale. Lee Kong Chian Natural History Museum, National University of Singapore, 2016.",
+     "links": []
+    },
+    {
+     "text": "Poonswad, Pilai, and Alan C. Kemp. Manual to the Conservation of Asian Hornbills. Hornbill Project, 1993.",
+     "links": []
+    },
+    {
+     "text": "Princess Maha Chakri Sirindhorn Anthropology Centre. Beliefs about the Naga in Thai and Southeast Asian Societies. Princess Maha Chakri Sirindhorn Anthropology Centre, n.d. ",
+     "links": []
+    },
+    {
+     "text": "Pwee, Timothy. “Mousedeer.” Singapore Infopedia, National Library Board Singapore. https://www.nlb.gov.sg/main/article-detail?cmsuuid=a4ff6df7-754f-4047-90ca-fbb8f3789cc0.",
+     "links": [
+      {
+       "text": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=a4ff6df7-754f-4047-90ca-fbb8f3789cc0",
+       "href": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=a4ff6df7-754f-4047-90ca-fbb8f3789cc0",
+       "start": 83,
+       "end": 170
+      }
+     ]
+    },
+    {
+     "text": "Rama, Siri. “The Dance of the Elephant Headed God: Ganesha in Buddhist Temples of South East Asia.” Chinese Temples in Southeast Asia, February 28, 2019.",
+     "links": []
+    },
+    {
+     "text": "Ratchaburi National Museum. “Bronze Chicken and Chicken Coop (ไก่และสุ่มไก่สัมฤทธิ์).” https://l1nq.com/a7nx1so ",
+     "links": [
+      {
+       "text": "https://l1nq.com/a7nx1so",
+       "href": "https://l1nq.com/a7nx1so",
+       "start": 87,
+       "end": 111
+      }
+     ]
+    },
+    {
+     "text": "Rawson, Philip. The Art of Southeast Asia. Thames & Hudson, 1967.",
+     "links": []
+    },
+    {
+     "text": "Ray, Himanshu Prabha. Values We Share: World Heritage Sites in the India-ASEAN Region. Aryan Books International, 2020.",
+     "links": []
+    },
+    {
+     "text": "Reid, Anthony. Southeast Asia in the Age of Commerce, 1450-1680 Volume One: The Lands below the Winds. Asian Studies Backlist (2000-2014). 2009.",
+     "links": []
+    },
+    {
+     "text": "Rosewater, J. “The Family Tridacnidae in the Indo-Pacific.” Indo-Pacific Mollusca 1, no. 6 (1965): 347–96.",
+     "links": []
+    },
+    {
+     "text": "Roxas-Lim, Aurora. Southeast Asian Art and Cultures: Ideas, Forms and Societies. Association of Southeast Asian Nations, Committee on Culture & Information, 2005.",
+     "links": []
+    },
+    {
+     "text": "Royal Thai Mint, Treasury Department, Ministry of Finance. Thai Currency through the Ages (เงินตราไทยสมัยต่างๆ). Sri Hong, 1970.",
+     "links": []
+    },
+    {
+     "text": "Sanathana, Y. S., M. Hazarika, and W. Boonthai. “Iconography and Symbolism of a Javanese Ganesha Sculpture Housed at the National Museum in Bangkok, Thailand.” The South East Asian Review 50, no. 1 (2026): 277–87. https://doi.org/10.32381/SEAR.2025.50.15.",
+     "links": [
+      {
+       "text": "https://doi.org/10.32381/SEAR.2025.50.15",
+       "href": "https://doi.org/10.32381/SEAR.2025.50.15",
+       "start": 214,
+       "end": 254
+      }
+     ]
+    },
+    {
+     "text": "Scott, Rachelle M. “The Buddha’s Thumb, Nāga Legends and Blessings of Health: Sacred Water and Religious Practice in Thailand.” In Sacred Waters: A Cross-Cultural Compendium of Hallowed Springs and Holy Wells. Routledge, 2020.",
+     "links": []
+    },
+    {
+     "text": "Seckel, Dietrich. The Art of Buddhism. Crown Publishers, 1964.",
+     "links": []
+    },
+    {
+     "text": "Seub Nakhasathien Foundation. “World Turtle Day and 10 Facts about Turtles.” Seub Nakhasathien Foundation. https://www.seub.or.th/bloging/knowledge/world-turtle-day/ ",
+     "links": [
+      {
+       "text": "https://www.seub.or.th/bloging/knowledge/world-turtle-day/",
+       "href": "https://www.seub.or.th/bloging/knowledge/world-turtle-day/",
+       "start": 107,
+       "end": 165
+      }
+     ]
+    },
+    {
+     "text": "Sevea, Teren. Miracles and Material Life: Rice, Ore, Traps and Guns in Islamic Malaya. Cambridge University Press, 2020.",
+     "links": []
+    },
+    {
+     "text": "Shaw, W., and Mohd Kassim Ali. Tin ‘hat’ and Animal Money. Muzium Negara, 1970.",
+     "links": []
+    },
+    {
+     "text": "Soon, Nathaniel. “How the Raffles Museum Got a Whale Skeleton, Made It Famous, Then Let It Go 60 Years Later.” BiblioAsia: National Library Singapore, July 7, 2023. https://biblioasia.nlb.gov.sg/all-sections/vol-19-issue-2-jul-sep-2023-whales-skeletons-museums/.",
+     "links": [
+      {
+       "text": "https://biblioasia.nlb.gov.sg/all-sections/vol-19-issue-2-jul-sep-2023-whales-skeletons-museums/",
+       "href": "https://biblioasia.nlb.gov.sg/all-sections/vol-19-issue-2-jul-sep-2023-whales-skeletons-museums/",
+       "start": 165,
+       "end": 261
+      }
+     ]
+    },
+    {
+     "text": "Southeast Asian Ceramic Society. “A Guide to Thai Ceramics.” https://www.seaceramic.org.sg/resources/the-ceramics-of-southeast-asia/thai-ceramics/.",
+     "links": [
+      {
+       "text": "https://www.seaceramic.org.sg/resources/the-ceramics-of-southeast-asia/thai-ceramics/",
+       "href": "https://www.seaceramic.org.sg/resources/the-ceramics-of-southeast-asia/thai-ceramics/",
+       "start": 61,
+       "end": 146
+      }
+     ]
+    },
+    {
+     "text": "Spurlock Museum of World Cultures, University of Illinois Urbana-Champaign. “Barong Dance Costume: Beard.” https://www.spurlock.illinois.edu/collections/search-collection/details.php?a=2002.17.0001B.",
+     "links": [
+      {
+       "text": "https://www.spurlock.illinois.edu/collections/search-collection/details.php?a=2002.17.0001B",
+       "href": "https://www.spurlock.illinois.edu/collections/search-collection/details.php?a=2002.17.0001B",
+       "start": 107,
+       "end": 198
+      }
+     ]
+    },
+    {
+     "text": "Sulaiman, Ruzaini, Rosyidah Muhamad, and Radhiah Ismail. Perahu Tradisional Warisan Seni Pesisir Terengganu (Traditional Boats: Heritage of Terengganu Coastal Art). Penerbit Universiti Malaysia Terengganu, 2019.",
+     "links": []
+    },
+    {
+     "text": "Syafrony, Andre Iman, and Onusa Suwanpratest. “A Comparison of the Significances of Garuda in Society, Arts and Architecture in Two South-East Asian Countries: Indonesia and Thailand.” Journal of Community Development Research (Humanities and Social Sciences) 9, no. 1 (2016): 46–60.",
+     "links": []
+    },
+    {
+     "text": "Tai, Yew Seng, Patrick Daly, E. Edwards Mckinnon, et al. “The Impact of Ming and Qing Dynasty Maritime Bans on Trade Ceramics Recovered from Coastal Settlements in Northern Sumatra, Indonesia.” Archaeological Research in Asia 21 (2020). https://doi.org/10.1016/j.ara.2019.100174.",
+     "links": [
+      {
+       "text": "https://doi.org/10.1016/j.ara.2019.100174",
+       "href": "https://doi.org/10.1016/j.ara.2019.100174",
+       "start": 237,
+       "end": 278
+      }
+     ]
+    },
+    {
+     "text": "Tan, Clarisse. “Reconstructing a Sperm Whale’s Tale.” Lee Kong Chian Natural History Museum, April 9, 2019. https://lkcnhm.nus.edu.sg/reconstructing-sperm-whales-tale/.",
+     "links": [
+      {
+       "text": "https://lkcnhm.nus.edu.sg/reconstructing-sperm-whales-tale/",
+       "href": "https://lkcnhm.nus.edu.sg/reconstructing-sperm-whales-tale/",
+       "start": 108,
+       "end": 167
+      }
+     ]
+    },
+    {
+     "text": "Thai PBS. “Four Legends of the Eternal Auspicious Turtle.” Thai PBS.",
+     "links": []
+    },
+    {
+     "text": "The Advisory Committee on the Restitution of Cultural Objects from a Colonial Context. “Colonial Collections Committee Recommendation (Two Statues from the Singasari Temple Complex:  Bhairava, RV-1403- 1680 and Nandi, RV-1403- 1682  ).” 2024. https://committee.kolonialecollecties.nl/.",
+     "links": [
+      {
+       "text": "https://committee.kolonialecollecties.nl/",
+       "href": "https://committee.kolonialecollecties.nl/",
+       "start": 243,
+       "end": 284
+      }
+     ]
+    },
+    {
+     "text": "The Asian Art Newspaper. “A Kendi: Object of the Month.” May 2021. https://asianartnewspaper.com/object-of-month-july-2020-kendi/.",
+     "links": [
+      {
+       "text": "https://asianartnewspaper.com/object-of-month-july-2020-kendi/",
+       "href": "https://asianartnewspaper.com/object-of-month-july-2020-kendi/",
+       "start": 67,
+       "end": 129
+      }
+     ]
+    },
+    {
+     "text": "The British Museum. “Ingot.”  https://www.britishmuseum.org/collection/object/C_1915-0210-2.",
+     "links": [
+      {
+       "text": "https://www.britishmuseum.org/collection/object/C_1915-0210-2",
+       "href": "https://www.britishmuseum.org/collection/object/C_1915-0210-2",
+       "start": 30,
+       "end": 91
+      }
+     ]
+    },
+    {
+     "text": "The Institute for Southern Thai Studies, Srinakharinwirot University. Encyclopedia of Southern Culture, Vol. 5: The Naga in Southern Culture. Amarin Printing, 1986.",
+     "links": []
+    },
+    {
+     "text": "Traill, W. M. D. “A Few Remarks on Conchology and Malachology, Comprising Brief Notices of Some of the More Remarkable ‘Testacea’ in Singapore and Its Neighbourhood; with an Appended Catalogue of Singapore Shells Arranged in Conformity with Lammarck’s System.” The Journal of the Indian Archipelago and Eastern Asia 1, no. 5 (1847): 225–41.",
+     "links": []
+    },
+    {
+     "text": "Lim, Zachary. “Sea Sentinels: Meet the Marine Mammals That Call South-East Asia’s Waters Home.” The Straits Times, February 17, 2025. https://www.straitstimes.com/singapore/environment/sea-sentinels-meet-the-marine-mammals-that-call-south-east-asias-waters-home.",
+     "links": [
+      {
+       "text": "https://www.straitstimes.com/singapore/environment/sea-sentinels-meet-the-marine-mammals-that-call-south-east-asias-waters-home",
+       "href": "https://www.straitstimes.com/singapore/environment/sea-sentinels-meet-the-marine-mammals-that-call-south-east-asias-waters-home",
+       "start": 134,
+       "end": 261
+      }
+     ]
+    },
+    {
+     "text": "Tu, Phan Anh. “The Signification of Naga in Thai Architectural and Sculptural Ornaments.” The Asian Scholar 4 (2007): 1–15.",
+     "links": []
+    },
+    {
+     "text": "UNESCO. “Shared Heritage in South-East Asia: Contemporary Reflections on the Museum.” February 2025. https://www.unesco.org/en/articles/shared-heritage-south-east-asia-contemporary-reflections-museum.",
+     "links": [
+      {
+       "text": "https://www.unesco.org/en/articles/shared-heritage-south-east-asia-contemporary-reflections-museum",
+       "href": "https://www.unesco.org/en/articles/shared-heritage-south-east-asia-contemporary-reflections-museum",
+       "start": 101,
+       "end": 199
+      }
+     ]
+    },
+    {
+     "text": "UNESCO. “UNESCO and Temasek Foundation to Launch Shared Heritage Initiative.” UNESCO, 2025. https://www.unesco.org/en/articles/unesco-and-temasek-foundation-launch-shared-heritage-initiative-connecting-museums-five-countries.",
+     "links": [
+      {
+       "text": "https://www.unesco.org/en/articles/unesco-and-temasek-foundation-launch-shared-heritage-initiative-connecting-museums-five-countries",
+       "href": "https://www.unesco.org/en/articles/unesco-and-temasek-foundation-launch-shared-heritage-initiative-connecting-museums-five-countries",
+       "start": 92,
+       "end": 224
+      }
+     ]
+    },
+    {
+     "text": "UNESCO Office Bangkok and Regional Bureau for Education in Asia and the Pacific. “Unit 1: People and Places.” In Understanding Shared Histories: A Teaching Package for Southeast Asia. UNESCO Office Bangkok, 2019.",
+     "links": []
+    },
+    {
+     "text": "UNESCO Office Bangkok and Regional Bureau for Education in Asia and the Pacific. “Unit 2: Early Centres of Power.” In Understanding Shared Histories: A Teaching Package for Southeast Asia. UNESCO Office Bangkok, 2019.",
+     "links": []
+    },
+    {
+     "text": "UNESCO Office Bangkok and Regional Bureau for Education in Asia and the Pacific. “Unit 3: Rice and Spice.” In Understanding Shared Histories: A Teaching Package for Southeast Asia. UNESCO Office Bangkok, 2019.",
+     "links": []
+    },
+    {
+     "text": "Unit Muzium Matawang dan Arkib. Warisan Numismatik Malaysia. Bank Negara Malaysia, 2003.",
+     "links": []
+    },
+    {
+     "text": "Van De Bogart, Willard G. “The Presence of Shiva in Thailand.” ASTHA BHARATI 16, no. 2 (2014): 86.",
+     "links": []
+    },
+    {
+     "text": "Wade, Geoff, and Tana Li, eds. Anthony Reid and the Study of the Southeast Asian Past. ISEAS Publishing Institute of Southeast Asian Studies, 2012.",
+     "links": []
+    },
+    {
+     "text": "Wade, Geoff. Maritime Routes Between Indochina and Nusantara to the 18th Century. 85 (2013). https://doi.org/10.3406/arch.2013.4385.",
+     "links": [
+      {
+       "text": "https://doi.org/10.3406/arch.2013.4385",
+       "href": "https://doi.org/10.3406/arch.2013.4385",
+       "start": 93,
+       "end": 131
+      }
+     ]
+    },
+    {
+     "text": "Wahab, Mohd Rohaizat Abdul, Zuliskandar Ramli, Nik Hassan Shuhaimi Nik Abdul Rahman, Mohammad Anis Abdul Samad, and Ahmad Helmi Mohd Mokhtar. “Community and Government Involvement in Preserving the Buatan Barat Boat in Southern Thailand.” In Selected Topics on Archaeology, History and Culture in the Malay World. 2018. https://doi.org/10.1007/978-981-10-5669-7_16.",
+     "links": [
+      {
+       "text": "https://doi.org/10.1007/978-981-10-5669-7_16",
+       "href": "https://doi.org/10.1007/978-981-10-5669-7_16",
+       "start": 320,
+       "end": 364
+      }
+     ]
+    },
+    {
+     "text": "Wetlands International. “Wetlands International.” https://www.wetlands.org/.",
+     "links": [
+      {
+       "text": "https://www.wetlands.org/",
+       "href": "https://www.wetlands.org/",
+       "start": 50,
+       "end": 75
+      }
+     ]
+    },
+    {
+     "text": "World Wildlife Fund (WWF). “World Wildlife Fund.” https://www.worldwildlife.org/.",
+     "links": [
+      {
+       "text": "https://www.worldwildlife.org/",
+       "href": "https://www.worldwildlife.org/",
+       "start": 50,
+       "end": 80
+      }
+     ]
+    },
+    {
+     "text": "Yahya, Farouk. “Animals,” “The Art: Iconography, Style and Illumination.” In Magic and Divination in Malay Illustrated Manuscripts. Brill Academic Publishers, 2016.",
+     "links": []
+    },
+    {
+     "text": "Yao, Alice. “The Dian and Dong Son Cultures.” In Handbook of East and Southeast Asian Archaeology, edited by J. Habu, P. Lape, and J. Olsen. Springer New York, 2017. https://doi.org/10.1007/978-1-4939-6521-2_30.",
+     "links": [
+      {
+       "text": "https://doi.org/10.1007/978-1-4939-6521-2_30",
+       "href": "https://doi.org/10.1007/978-1-4939-6521-2_30",
+       "start": 166,
+       "end": 210
+      }
+     ]
+    },
+    {
+     "text": "Zi Hao, Tan. “The Chimeric Trace: The Makara and Other Connections to Come.” Art in Translation 14, no. 3 (2022): 338–70. https://doi.org/10.1080/17561310.2022.2114674.",
+     "links": [
+      {
+       "text": "https://doi.org/10.1080/17561310.2022.2114674",
+       "href": "https://doi.org/10.1080/17561310.2022.2114674",
+       "start": 122,
+       "end": 167
+      }
+     ]
+    }
+   ],
+   "text_raw": "Abdul Wahab, M. R., Z. Ramli, M. A. Abdul Samad, N. S. Mohd Supian, M. N. Mohd Nasir, and S. S. Masdey. “Ancient Maritime Symbols in Malay Traditional Boat in the East Coast, Peninsular Malaysia.” Planning Malaysia Journal 16, no. 5 (n.d.). https://doi.org/10.21837/pm.v16i5.439.\nAbdullah, Mohd Yusof. Pengangkutan Air Negeri Terengganu (Water Transport of Terengganu). Universiti Malaysia Terengganu, 2021.\nAbidinhazir, Zainuddin, and D’Zulhaimi Md. Zain. “Arca Dan Patung: Suatu Kefahaman Konsep.” Jurnal Seni Dan Pendidikan Seni 2 (2014): 155–64.\nAmphanwong, S. Thai Elephant (ช้างไทย). Bangkok Bank Foundation, 1987.\nAndaya, Barbara Watson. “Seas, Oceans and Cosmologies in Southeast Asia.” Journal of Southeast Asian Studies 48, no. 3 (2017): 349–71. https://doi.org/10.1017/S0022463417000534.\nAribowo, Widodo, and Khairul Mustaqim. “The Lion That Never Lived: Global Gestalt and Hermeneutic Reading of the Singa Barong Ornament in the Javanese Keris.” SAP Community and Interculturality in Dialogue 5 (2025): 166–166.\nAsia Society. “The Elephant King Goodness Jataka Tale (Generosity and Ingratitude).” https://asiasociety.org/files/Elephant-King-Goodness.pdf.\nAsian Art Museum. “The Hindu Deity Vishnu Riding Garuda, Approx. 1840–1940.” https://searchcollection.asianart.org/objects/18745/the-hindu-deity-vishnu-riding-garuda.\nAsian Civilisations Museum. “Keris Tajong, 20th Century, Kelantan, Northeast Malay Peninsula.” https://www.roots.gov.sg/Collection-Landing/listing/1002688.\nAsian Civilisations Museum. “Wooden Figure of a Winged Lion, First Half of the 20th Century, Bali, Indonesia.” https://www.roots.gov.sg/collection-landing/listing/1395492.\nBaba & Nyonya Heritage Museum. “Education Resources.” https://www.babanyonyamuseum.com/downloads/.\nBansal, Kanika. “Roofs as Sustainable Design Elements in Vernacular Architecture of Southeast Asia.” International Journal of Latest Engineering and Management Research 2, no. 9 (2017): 41–44.\nBarbier, Jean Paul, and Douglas Newton. Islands and Ancestors: Indigenous Styles of Southeast Asia. The Metropolitan Museum, 1988.\nBarnard, Timothy P. Nature’s Colony: Empire, Nation and Environment in the Singapore Botanic Gardens. NUS Press, 2016.\nBennett, Elizabeth L., Adrian J. Nyaoi, and Jephte Sompud. “Hornbills Buceros Spp. and Culture in Northern Borneo: Can They Continue to Co-Exist?” Biological Conservation 82, no. 1 (1997): 41–46.\nBiblioAsia: National Library Singapore. “Sang Nila Utama: Separating Myth From Reality.” July 7, 2020. https://biblioasia.nlb.gov.sg/all-sections/vol-16-issue-2-jul-sep-2020-sang-nila/.\nBirdLife International. “BirdLife International.” https://www.birdlife.org/.\nBrown, C. C. Sejarah Melayu; or, Malay Annals. Vol. 31, with R. Roolvink. Oxford University Press, 1971. \nByaghranonda, Julthusna. Thai Mother-of-Pearl Inlay. River Books, 2001.\nCalò, Ambra. The Distribution of Bronze Drums in Early Southeast Asia: Trade Routes and Cultural Spheres. BAR Publishing, 2009.\nChandler, David P. “Songs at the Edge of the Forest: Perceptions of Order in Three Cambodian Texts.” In Moral Order and the Question of Change: Essays on Southeast Asian Thought, edited by David K. Wyatt and Alexander Woodside. Monograph Series No. 24. Yale University Southeast Asia Studies, 1982.\nChaturachinda, Gwyneth, Sunanda Krishnamurty, and Pauline W. Tabtiang. Dictionary of South and Southeast Asian Art. Silkworm Books, 2004.\nChong, Alan, and Peter Lee. “Mixing Up Things and People in Asia’s Port Cities.” In Port Cities: Multicultural Emporiums of Asia, 1500-1900, edited by Alan Chong, Richard Lingner, and Clement Onn. Asian Civilisations Museum, 2018.\nChua, Marcus A. H., David J. W. Lane, Seng Keat Ooi, Serene H. X. Tay, and Tsunemi Kubodera. “Diet and Mitochondrial DNA Haplotype of a Sperm Whale (Physeter Macrocephalus) Found Dead off Jurong Island, Singapore.” PeerJ 7 (2019). https://doi.org/10.7717/peerj.6705.\nCoatalen, P. J. The Decorated Boats of Kelantan. Universiti Sains Malaysia, 1982.\nConservation International. “Conservation International.” https://www.conservation.org/.\nCoomaraswamy, Ananda K. History of Indian and Indonesian Art. Dover Publications, 1965.\nDali, Azharudin Mohamed. “Kuda Dalam Masyarakat Di Tanah Melayu Pada Era Sebelum Merdeka (Horses in Malay Society during the Pre-Independence Era).” Melayu: Jurnal Antarabangsa Dunia Melayu 7, no. 2 (2014): 172–91.\nDaly, Patrick T., and Tim Winter. Routledge Handbook of Heritage In Asia. Routledge, 2012.\nDavison, G. W. H., J. W. M. Gan, D. Huang, W. S. Huang, S. K. Y. Lum, and D. C. J. Yeo. The Singapore Red Data Book: Red Lists of Singapore Biodiversity. National Parks Board, 2024.\nDenny, N. B. A Descriptive Dictionary of British Malaya. London and China Telegraph Office, 1894.\nDiller, Anthony, and Preecha Juntanamalaga. “Thai Time.” 2000. https://openresearch-repository.anu.edu.au/bitstream/1885/41890/3/thai_time.html.\nDiskul, Subhadradis. Hindu Gods at Sukhodaya. White Lotus, 1990.\nDyt, Kathryn. “Crocodiles, Dragons, and Species Fluidity in Vietnam.” In Water Powers: Sacred Aquatic Animals of the Asia-Pacific, edited by Aike P. Rots, Florence Durney, Lindsey DeWitt Prat, and Sonja Åman. University of Hawai’i Press, 2026. https://uhpress.hawaii.edu/title/water-powers-sacred-aquatic-animals-of-the-asia-pacific/\nFalconer, John, and Elizabeth Moore. Burmese Design & Architecture. Tuttle Publishing, 2012.\nFine Arts Department. 113 Years of Development of the Fine Arts Department. Public Relations Group, 2014. https://www.finearts.go.th/main/view/47738 \nFine Arts Department. “‘Naga’ Stucco Decorations in U Thong Ancient City.” Ratchaburi National Museum.\nFood and Agriculture Organization of the United Nations (FAO). “Mangrove Management.” https://www.fao.org/forestry/mangrove/en/.\nFranco, F. M., and M. J. Minggu. “When the Seeds Sprout, the Hornbills Hatch: Understanding the Traditional Ecological Knowledge of the Ibans of Brunei Darussalam on Hornbills.” Journal of Ethnobiology and Ethnomedicine 15, no. 1 (2019): 46. https://doi.org/10.1186/s13002-019-0325-0.\nGallop, Annabel. “The Malay Tale of the Wise Parrot.” African and Asian Studies Blog, British Library, March 3, 2015. https://blogs.bl.uk/asian-and-african/2015/03/the-malay-tale-of-the-wise-parrot.html.\nGallop, Annabel. “The Wily Malay Mousedeer.” African and Asian Studies Blog, British Library, February 10, 2015. https://blogs.bl.uk/asian-and-african/2015/02/the-wily-malay-mousedeer.html.\nGirard-Geslan, Maud, Marijke J. Klokke, Albert Le Bonheur, and others. Art of Southeast Asia. Translated by J. A. Underwood. Harry N. Abrams, 1998.\nGirard-Geslan, Maud, Marijke J. Klokke, and others. Art of Southeast Asia. Harry N. Abrams, 1998.\nGittinger, Mattiebelle. “Batik in This World.” In Textiles for This World and Beyond: Treasures from Insular Southeast Asia. Scala Publishers, 2005.\nGlobal Biodiversity Information Facility (GBIF). “Global Biodiversity Information Facility.” https://www.gbif.org/.\nGomez, Lalita, Boyd T. C. Leupen, Biofagri Rachmayuningtyas, Dwi Ratna Sari, and Chris R. Shepherd. “The Illegal Exploitation of Hornbills in Indonesia with International Trafficking Links to Africa and Asia.” Wild 3, no. 2 (2026): 19. https://doi.org/10.3390/wild3020019.\nGoogle Arts & Culture. “The Eagle Garuda Brings An Antidote For the Poisoned Rama: A Scene from the Ramayana, the Indian Epic That Follows Prince Rama’s Quest to Rescue His Beloved Wife from the Demon King Ravana (National Museum, New Delhi).” https://artsandculture.google.com/story/the-eagle-garuda-brings-an-antidote-for-the-poisoned-rama-national-museum-delhi/bAXRftrrxo4GVg?hl=en.\nGrove, Richard H., Vinita Damodaran, and Satpal Sangwan. Nature and the Orient: The Environmental History of South and Southeast Asia. Oxford University Press, 1998.\nGuy, John. “Introducing Early Southeast Asia.” In Lost Kingdoms: Hindu-Buddhist Sculpture in Southeast Asia. The Metropolitan Museum of Art, 2014.\nGuy, John. “Shiva’s Land: Understanding the Religious Landscape of Early Southeast Asia.” In Cultural and Civilisational Links between India and Southeast Asia: Historical and Contemporary Dimensions. Springer Singapore, 2018.\nGuy, John, Pierre Baptiste, Lawrence Becker, et al. Lost Kingdoms: Hindu-Buddhist Sculpture of Early Southeast Asia. The Metropolitan Museum of Art, 2014.\nGuy, John, Pierre Baptiste, Lawrence Becker, et al. Lost Kingdoms: Hindu-Buddhist Sculpture of Early Southeast Asia. The Metropolitan Museum of Art, 2014.\nHigham, Charles. The Civilization of Angkor. University of California Press, 2001.\nHirsch, Philip. Routledge Handbook of the Environment in Southeast Asia. Routledge, 2017.\nHo, X. Y., N. P. Katermeran, L. K. Deignan, et al. “Assessing the Diversity and Biomedical Potential of Microbes Associated With the Neptune’s Cup Sponge, Cliona Patera.” Frontiers in Microbiology 12 (2021): 631445. https://doi.org/10.3389/fmicb.2021.631445.\nHolt, Claire. Art in Indonesia: Continuities and Change. Cornell University Press, 1967.\nHou, Tongchen. “Mythical Creatures in Burmese Culture: Keinnaya-Keinnayi, Manotthiha, Pyinsayupa, Nawayupa, Hintha and Chinthe.” PhD Thesis, University of London, 2019.\niNaturalist. “Greater Oriental Chevrotain (Tragulus Napu).” https://www.inaturalist.org/taxa/42109-Tragulus-napu.\nInternational Union for Conservation of Nature (IUCN). “International Union for Conservation of Nature (IUCN - Species.” https://iucn.org/our-work/region/asia/our-work/species?language=en.\nInternational Union for Conservation of Nature (IUCN). “IUCN Red List of Threatened Species.” https://www.iucnredlist.org/.\nIUCN Hornbill Specialist Group. “Oriental Pied Hornbill.” https://iucnhornbills.org/oriental-pied-hornbill/.\nIUCN Hornbill Specialist Group. “Rhinoceros Hornbill.” https://iucnhornbills.org/rhinoceros-hornbill/.\nJanowski, Monica. “Protective Power: The Nabau or Water Dragon Among the Iban of Sarawak.” Sarawak Museum Journal 81, no. 102 (2019): 115–52.\nJinamoy, Sitthichai, Yongyut Trisurat, Anak Pattanavibool, et al. Predictive Distribution Modelling for Rufous-Necked Hornbill Aceros Nipalensis (Hodgson, 1829) in the Core Area of the Western Forest Complex, Thailand. 2014.\nKerlogue, Fiona. Arts of Southeast Asia. Thames & Hudson, 2004.\nKhairi, Aizat, Mohamad Khalilazhar Mohamad, and Ibrahim Ahmad. “A Study of the Traditional Boats Perahu Kolek in Kelantan: Design, Material, and Boatbuilding.” In Advanced Maritime Technologies and Applications: Papers from the ICMAT 2021. Springer International Publishing, 2022.\nKitchener, Darrell J., and Heny Kustiarsih. Ceramics from the Musi River, Palembang, Indonesia: Based on a Private Collection. Australian National Centre of Excellence for Maritime Archaeology, Department of Maritime Archaeology, Western Australian Museum, 2019.\nKrom, N. J. Barabudur: Archaeological Description Vol. I. Martinus Nijhoff, 1927.\nKrueathong, P. The Elephant: Volume One (ช้าง เล่มหนึ่ง). National Institute of Museum Learning, 1994.\nKwa, Chong Guan. “The 14th Century: Advent of a ‘Great City.’” In Seven Hundred Years: A History of Singapore, edited by Chong Guan Kwa, Derek Heng, Peter Borschberg, and Tai Yong Tan. National Library Board Singapore, 2019.\nLee Kong Chian Natural History Museum. “SIGNIFY: A Digital Archive of Singapore’s Historical Biodiversity.” https://signifynaturalhistory.sg/.\nLi, JiangLi, Rusmadiah Anwar, and Natrina Mariane P. Toyong. “Chinese Furniture in Malaysian and Chinese Ancestral Homes: A Comparative Literature Review.” International Journal of Art and Design (IJAD) 9, no. 2 (2025): 49–61.\nLien, Le Thi. “Hindu Deities in Southern Vietnam: Images on Small Archaeological Artifacts.” In Early Interactions Between South and Southeast Asia: Reflections on Cross-Cultural Exchange. 2011.\nLim, S. C., Karenne Tun, and Eugene Goh. “Rediscovery of the Neptune’s Cup Sponge in Singapore: Cliona or Poterion.” Contributions to Marine Science 2012 (2012): 49–56.\nLogan, William Stewart, Máiréad Nic Craith, and Ullrich Kockel. A Companion to Heritage Studies. Wiley-Blackwell, 2015.\nMaxwell, Robyn. “Creative Exchanges: Indian Textiles and Indonesian Responses.” In Sari to Sarong: Five Hundred Years of Indian and Indonesian Textile Exchange. National Gallery of Australia, 2003.\nMehrotra, R., T. McGrath, T. McCabe, et al. “A Cup Half Full: The First Assessment on the Distribution, Ecology and Need for Conservation of the Threatened Neptune’s Cup Sponge, Cliona Patera, in the Gulf of Thailand.” Environmental Monitoring and Assessment 195 (2023): 1475. https://doi.org/10.1007/s10661-023-12037-4.\nMiksic, John. Borobudur: Golden Tales of the Buddhas. Periplus Editions, 1990.\nMiksic, John M. “The Rise of the Island Empires.” In Singapore and the Silk Road of the Sea, 1300-1800. NUS Press, 2013.\nMiksic, John M. “The Three Seas of the Southern Ocean.” In Singapore and the Silk Road of the Sea, 1300-1800. NUS Press, 2013.\nMohd Faiz, Muhammad Adib. “The Soul of Tin.” Museum Volunteers JMM, January 19, 2018. https://museumvolunteersjmm.com/2018/01/19/the-soul-of-tin/.\nMontesano, Michael John, and Patrick Jory, eds. Thai South and Malay North: Ethnic Interactions on a Plural Peninsula. NUS Press, 2008.\nMontesano, Michael John, and Patrick Jory, eds. Thai South and Malay North: Ethnic Interactions on a Plural Peninsula. NUS Press, 2008.\nMoore, Elizabeth, and Daw San San Maw. “Flights of Fancy.” RICS Business 2 (2007): 20–21.\nMyers, Susan. Wildlife of Southeast Asia. Princeton Pocket Guides. Princeton University Press, 2016.\nNational Heritage Board Singapore. “Roots: Online Resource for Singapore’s National Collections, Including Asian Civilisations Museum.” https://www.roots.gov.sg/.\nNational Museum Bangkok. “Fish Pattern Bowl and Sukhothai Script ‘Mother Pla Ka’ (ชามสังคโลกลายปลา และอักษรสุโขทัยว่า ‘แม่ปลากา’).” https://l1nq.com/6nuqk8x \nNational Museum Bangkok. “Academic Repository (General Knowledge).” https://www.finearts.go.th/museumbangkok/categorie/general.\nNational Museum Indonesia. “Collection.” https://museumnasional.iheritage-virtual.id/collection.\nNasir, Nasrul. “Naga in the Cultural Space of the Malay Archipelago and Southeast Asia.” Journal of Museum Malaysia, 2021.\nNeo, M. L., and P. A. Todd. “Giant Clams (Mollusca: Bivalvia: Tridacninae) in Singapore: History, Research and Conservation.” The Raffles Bulletin of Zoology 25 (2012): 67–78.\nNParks Singapore. “Oriental Pied Hornbill: About the Oriental Pied Hornbill in Singapore.” May 29, 2026. https://biodiversitysg.nparks.gov.sg/our-biodiversity/birds/other-birds/oriental-pied-hornbill/.\nNyen, Ho Tzu. “Every Cat in History Is I.” Humanimal Forum, the Substation, Singapore 11 (2004).\nOcampo, Ambeth R., and Felice Prudente Sta. Maria. Yaman: History and Heritage in Philippine Money: The Numismatic Collection of the Bangko Sentral Ng Pilipinas. Bangko Sentral ng Pilipinas, 2020. https://www.bsp.gov.ph/Media_And_Research/Publications/Yaman.pdf.\nOliveira, Nuno Vasco, Sue O’Connor, and Peter Bellwood. “Dong Son Drums from Timor-Leste: Prehistoric Bronze Artefacts in Island Southeast Asia.” Antiquity 93, no. 367 (2019): 163–80.\nParamadhyaksa, I. Nyoman Widya. “The Philosophical Background of the Placement of Four-Winged Mythological Animal Figures on the Upper Section of Traditional Balinese Architecture.” ARTEKS: Jurnal Teknik Arsitektur 11, no. 1 (2026): 277–88.\nPedersen, Lene. “Raw Ingredients and Deposit Boxes in Balinese Sanctuaries: A Congruence of Obsessions.” In What’s the Use of Art?: Asian Visual and Material Culture in Context, edited by Jan Mrázek and Morgan Pitelka. University of Hawaiʻi Press, 2008.\nPelita Brunei. “Hari Rabu 22 Julai 1970.” https://www.pelitabrunei.gov.bn/Arkib%20Dokumen/1970/22%20jul%201970.pdf.\nPietersma, Edwin. “The ‘Lord of Life’ with His ‘Trunk King’: The Usage of a Javanese Ganesha Statue in the Colonial Collecting Praxis of King Chulalongkorn, 1896-1926.” TRaNS: Trans -Regional and -National Studies of Southeast Asia, 2026, 1–18. https://doi.org/10.1017/trn.2026.10020.\nPocklington, K., and I. Lesa. A Whale Out of Water: The Salvage of Singapore’s Sperm Whale. Lee Kong Chian Natural History Museum, National University of Singapore, 2016.\nPoonswad, Pilai, and Alan C. Kemp. Manual to the Conservation of Asian Hornbills. Hornbill Project, 1993.\nPrincess Maha Chakri Sirindhorn Anthropology Centre. Beliefs about the Naga in Thai and Southeast Asian Societies. Princess Maha Chakri Sirindhorn Anthropology Centre, n.d. \nPwee, Timothy. “Mousedeer.” Singapore Infopedia, National Library Board Singapore. https://www.nlb.gov.sg/main/article-detail?cmsuuid=a4ff6df7-754f-4047-90ca-fbb8f3789cc0.\nRama, Siri. “The Dance of the Elephant Headed God: Ganesha in Buddhist Temples of South East Asia.” Chinese Temples in Southeast Asia, February 28, 2019.\nRatchaburi National Museum. “Bronze Chicken and Chicken Coop (ไก่และสุ่มไก่สัมฤทธิ์).” https://l1nq.com/a7nx1so \nRawson, Philip. The Art of Southeast Asia. Thames & Hudson, 1967.\nRay, Himanshu Prabha. Values We Share: World Heritage Sites in the India-ASEAN Region. Aryan Books International, 2020.\nReid, Anthony. Southeast Asia in the Age of Commerce, 1450-1680 Volume One: The Lands below the Winds. Asian Studies Backlist (2000-2014). 2009.\nRosewater, J. “The Family Tridacnidae in the Indo-Pacific.” Indo-Pacific Mollusca 1, no. 6 (1965): 347–96.\nRoxas-Lim, Aurora. Southeast Asian Art and Cultures: Ideas, Forms and Societies. Association of Southeast Asian Nations, Committee on Culture & Information, 2005.\nRoyal Thai Mint, Treasury Department, Ministry of Finance. Thai Currency through the Ages (เงินตราไทยสมัยต่างๆ). Sri Hong, 1970.\nSanathana, Y. S., M. Hazarika, and W. Boonthai. “Iconography and Symbolism of a Javanese Ganesha Sculpture Housed at the National Museum in Bangkok, Thailand.” The South East Asian Review 50, no. 1 (2026): 277–87. https://doi.org/10.32381/SEAR.2025.50.15.\nScott, Rachelle M. “The Buddha’s Thumb, Nāga Legends and Blessings of Health: Sacred Water and Religious Practice in Thailand.” In Sacred Waters: A Cross-Cultural Compendium of Hallowed Springs and Holy Wells. Routledge, 2020.\nSeckel, Dietrich. The Art of Buddhism. Crown Publishers, 1964.\nSeub Nakhasathien Foundation. “World Turtle Day and 10 Facts about Turtles.” Seub Nakhasathien Foundation. https://www.seub.or.th/bloging/knowledge/world-turtle-day/ \nSevea, Teren. Miracles and Material Life: Rice, Ore, Traps and Guns in Islamic Malaya. Cambridge University Press, 2020.\nShaw, W., and Mohd Kassim Ali. Tin ‘hat’ and Animal Money. Muzium Negara, 1970.\nSoon, Nathaniel. “How the Raffles Museum Got a Whale Skeleton, Made It Famous, Then Let It Go 60 Years Later.” BiblioAsia: National Library Singapore, July 7, 2023. https://biblioasia.nlb.gov.sg/all-sections/vol-19-issue-2-jul-sep-2023-whales-skeletons-museums/.\nSoutheast Asian Ceramic Society. “A Guide to Thai Ceramics.” https://www.seaceramic.org.sg/resources/the-ceramics-of-southeast-asia/thai-ceramics/.\nSpurlock Museum of World Cultures, University of Illinois Urbana-Champaign. “Barong Dance Costume: Beard.” https://www.spurlock.illinois.edu/collections/search-collection/details.php?a=2002.17.0001B.\nSulaiman, Ruzaini, Rosyidah Muhamad, and Radhiah Ismail. Perahu Tradisional Warisan Seni Pesisir Terengganu (Traditional Boats: Heritage of Terengganu Coastal Art). Penerbit Universiti Malaysia Terengganu, 2019.\nSyafrony, Andre Iman, and Onusa Suwanpratest. “A Comparison of the Significances of Garuda in Society, Arts and Architecture in Two South-East Asian Countries: Indonesia and Thailand.” Journal of Community Development Research (Humanities and Social Sciences) 9, no. 1 (2016): 46–60.\nTai, Yew Seng, Patrick Daly, E. Edwards Mckinnon, et al. “The Impact of Ming and Qing Dynasty Maritime Bans on Trade Ceramics Recovered from Coastal Settlements in Northern Sumatra, Indonesia.” Archaeological Research in Asia 21 (2020). https://doi.org/10.1016/j.ara.2019.100174.\nTan, Clarisse. “Reconstructing a Sperm Whale’s Tale.” Lee Kong Chian Natural History Museum, April 9, 2019. https://lkcnhm.nus.edu.sg/reconstructing-sperm-whales-tale/.\nThai PBS. “Four Legends of the Eternal Auspicious Turtle.” Thai PBS.\nThe Advisory Committee on the Restitution of Cultural Objects from a Colonial Context. “Colonial Collections Committee Recommendation (Two Statues from the Singasari Temple Complex:  Bhairava, RV-1403- 1680 and Nandi, RV-1403- 1682  ).” 2024. https://committee.kolonialecollecties.nl/.\nThe Asian Art Newspaper. “A Kendi: Object of the Month.” May 2021. https://asianartnewspaper.com/object-of-month-july-2020-kendi/.\nThe British Museum. “Ingot.”  https://www.britishmuseum.org/collection/object/C_1915-0210-2.\nThe Institute for Southern Thai Studies, Srinakharinwirot University. Encyclopedia of Southern Culture, Vol. 5: The Naga in Southern Culture. Amarin Printing, 1986.\nTraill, W. M. D. “A Few Remarks on Conchology and Malachology, Comprising Brief Notices of Some of the More Remarkable ‘Testacea’ in Singapore and Its Neighbourhood; with an Appended Catalogue of Singapore Shells Arranged in Conformity with Lammarck’s System.” The Journal of the Indian Archipelago and Eastern Asia 1, no. 5 (1847): 225–41.\nLim, Zachary. “Sea Sentinels: Meet the Marine Mammals That Call South-East Asia’s Waters Home.” The Straits Times, February 17, 2025. https://www.straitstimes.com/singapore/environment/sea-sentinels-meet-the-marine-mammals-that-call-south-east-asias-waters-home.\nTu, Phan Anh. “The Signification of Naga in Thai Architectural and Sculptural Ornaments.” The Asian Scholar 4 (2007): 1–15.\nUNESCO. “Shared Heritage in South-East Asia: Contemporary Reflections on the Museum.” February 2025. https://www.unesco.org/en/articles/shared-heritage-south-east-asia-contemporary-reflections-museum.\nUNESCO. “UNESCO and Temasek Foundation to Launch Shared Heritage Initiative.” UNESCO, 2025. https://www.unesco.org/en/articles/unesco-and-temasek-foundation-launch-shared-heritage-initiative-connecting-museums-five-countries.\nUNESCO Office Bangkok and Regional Bureau for Education in Asia and the Pacific. “Unit 1: People and Places.” In Understanding Shared Histories: A Teaching Package for Southeast Asia. UNESCO Office Bangkok, 2019.\nUNESCO Office Bangkok and Regional Bureau for Education in Asia and the Pacific. “Unit 2: Early Centres of Power.” In Understanding Shared Histories: A Teaching Package for Southeast Asia. UNESCO Office Bangkok, 2019.\nUNESCO Office Bangkok and Regional Bureau for Education in Asia and the Pacific. “Unit 3: Rice and Spice.” In Understanding Shared Histories: A Teaching Package for Southeast Asia. UNESCO Office Bangkok, 2019.\nUnit Muzium Matawang dan Arkib. Warisan Numismatik Malaysia. Bank Negara Malaysia, 2003.\nVan De Bogart, Willard G. “The Presence of Shiva in Thailand.” ASTHA BHARATI 16, no. 2 (2014): 86.\nWade, Geoff, and Tana Li, eds. Anthony Reid and the Study of the Southeast Asian Past. ISEAS Publishing Institute of Southeast Asian Studies, 2012.\nWade, Geoff. Maritime Routes Between Indochina and Nusantara to the 18th Century. 85 (2013). https://doi.org/10.3406/arch.2013.4385.\nWahab, Mohd Rohaizat Abdul, Zuliskandar Ramli, Nik Hassan Shuhaimi Nik Abdul Rahman, Mohammad Anis Abdul Samad, and Ahmad Helmi Mohd Mokhtar. “Community and Government Involvement in Preserving the Buatan Barat Boat in Southern Thailand.” In Selected Topics on Archaeology, History and Culture in the Malay World. 2018. https://doi.org/10.1007/978-981-10-5669-7_16.\nWetlands International. “Wetlands International.” https://www.wetlands.org/.\nWorld Wildlife Fund (WWF). “World Wildlife Fund.” https://www.worldwildlife.org/.\nYahya, Farouk. “Animals,” “The Art: Iconography, Style and Illumination.” In Magic and Divination in Malay Illustrated Manuscripts. Brill Academic Publishers, 2016.\nYao, Alice. “The Dian and Dong Son Cultures.” In Handbook of East and Southeast Asian Archaeology, edited by J. Habu, P. Lape, and J. Olsen. Springer New York, 2017. https://doi.org/10.1007/978-1-4939-6521-2_30.\nZi Hao, Tan. “The Chimeric Trace: The Makara and Other Connections to Come.” Art in Translation 14, no. 3 (2022): 338–70. https://doi.org/10.1080/17561310.2022.2114674.\n"
+  }
+ },
+ "zone5_home": {
+  "node": "3509:2112",
+  "frame_size": [
+   1440,
+   2168
+  ],
+  "previous_frame": "3117:3955 (Desktop - 1514 · 1440×2090)",
+  "same_as_live": "ข้อความ H1/ย่อหน้า (3509:2119/2120 = zones.json zones[5].intro_short ตรงทุกตัวอักษร) · ภาพ cover/แถบ ZONE/การ์ด 4 + hover 4/แถวภาพ 4/History + hover — imageRef ตรงกับ seed เดิมทุกตัว (ใช้ design/assets/zone5/ เดิมได้)",
+  "differs_from_live": [
+   "การ์ด 1 Passport + การ์ด 2 ไพ่ + การ์ด 3 Buffalo + แบนเนอร์ History: เดิม soon:true/ไม่ลิงก์ → ลิงก์ไปหน้าย่อยตาม D68-3 (เลิก \"เร็ว ๆ นี้\" ของการ์ด 1–2)",
+   "การ์ด 4 (สมุด/คนทอผ้า/เรือ) ยังไม่ลิงก์ (soon:false · admin ใส่ลิงก์ได้) — เหมือนเดิม",
+   "เพิ่ม Footer (UNESCO + Temasek) [160,1880 1120×95] ในเฟรม → ปุ่ม Back เลื่อนจาก y 1965 → 2043 · ความสูงเฟรม 2090 → 2168",
+   "Header เมนูเดิม 6 รายการ (เหมือน §9.1) — \"Museums and Partnership\" + \"Index\" เป็นหน้าจริงแล้ว (D68-1/2)"
+  ],
+  "cards": [
+   {
+    "n": 1,
+    "node": "3509:2124",
+    "figma_name": "Cover",
+    "target": "museum-passport",
+    "target_frame": "3509:2141"
+   },
+   {
+    "n": 2,
+    "node": "3509:2125",
+    "figma_name": "Cover2",
+    "target": "card-and-art-game",
+    "target_frame": "3509:2206"
+   },
+   {
+    "n": 3,
+    "node": "3509:2126",
+    "figma_name": "Cover3",
+    "target": "how-big-how-small",
+    "target_frame": "3509:2258"
+   },
+   {
+    "n": 4,
+    "node": "3509:2127",
+    "figma_name": "Cover4",
+    "target": null,
+    "note": "D68-3: ยังไม่ลิงก์ (รอเนื้อหา)"
+   }
+  ],
+  "history_banner": {
+   "node": "3509:2137",
+   "target": "shared-histories",
+   "target_frame": "3509:2170"
+  },
+  "prototype_evidence": "Figma ไม่มี ON_CLICK ไปหน้าย่อย (ทุก interaction ใน Zone 5 = ON_HOVER) — ปลายทางทั้งหมดมาจาก D68-3 ไม่ใช่ prototype"
+ },
+ "pages": [
+  {
+   "key": "museum-passport",
+   "label": "5.1 Museum Passport",
+   "suggested_slug": "museum-passport",
+   "frame": "3509:2141",
+   "frame_name": "Desktop - 1515",
+   "frame_size": [
+    1440,
+    1962
+   ],
+   "parent": "zone-5",
+   "hero_banner": {
+    "node": "3509:2145",
+    "file": "design/assets/pages-1124/passport/hero-banner.png",
+    "box": [
+     160,
+     150,
+     1120,
+     585
+    ],
+    "alt": "MUSEUM PASSPORT · ALONG ANIMAL TRAILS (ข้อความอยู่ในภาพ)"
+   },
+   "title": {
+    "node": "3509:2148",
+    "text": "Museum Passport"
+   },
+   "body": {
+    "node": "3509:2149",
+    "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
+    "placeholder": "Lorem Ipsum (D68-8) · admin แก้ได้"
+   },
+   "cover_slot": {
+    "node": "3509:2151",
+    "box": [
+     729,
+     785,
+     551,
+     384
+    ],
+    "gif_file": "media/src/2026-11-24/Passport-fix.gif",
+    "gif_size": [
+     1240,
+     1748
+    ],
+    "gif_frames": 10,
+    "gif_frame_ms": 330,
+    "gif_loop": "infinite",
+    "fit": "contain (FIT) กึ่งกลางกรอบ — gif สูง 384 กว้าง ≈272",
+    "static_fallback": "design/assets/pages-1124/passport/cover-static-brown.png",
+    "static_fallback_note": "ภาพนิ่งเดิมใน Figma (ปกสีน้ำตาล · fill 20c3b70d) — ใช้เป็น poster/fallback เมื่อปิด animation (prefers-reduced-motion)"
+   },
+   "designer_note_not_displayed": {
+    "node": "3509:2153",
+    "text": ".gif animate of 10 color cover.",
+    "display": false,
+    "why": "หมายเหตุของนักออกแบบ (ให้ทำ GIF 10 สี) — D68-4 ให้ใช้ Passport-fix.gif แทน → ไม่แสดงข้อความนี้"
+   },
+   "cover_colors": [
+    {
+     "n": 1,
+     "node": "3509:2156",
+     "file": "design/assets/pages-1124/passport/cover-color-01.png",
+     "box": [
+      184,
+      184
+     ]
+    },
+    {
+     "n": 2,
+     "node": "3509:2157",
+     "file": "design/assets/pages-1124/passport/cover-color-02.png",
+     "box": [
+      184,
+      184
+     ]
+    },
+    {
+     "n": 3,
+     "node": "3509:2158",
+     "file": "design/assets/pages-1124/passport/cover-color-03.png",
+     "box": [
+      184,
+      184
+     ]
+    },
+    {
+     "n": 4,
+     "node": "3509:2159",
+     "file": "design/assets/pages-1124/passport/cover-color-04.png",
+     "box": [
+      184,
+      184
+     ]
+    },
+    {
+     "n": 5,
+     "node": "3509:2160",
+     "file": "design/assets/pages-1124/passport/cover-color-05.png",
+     "box": [
+      184,
+      184
+     ]
+    },
+    {
+     "n": 6,
+     "node": "3509:2162",
+     "file": "design/assets/pages-1124/passport/cover-color-06.png",
+     "box": [
+      184,
+      184
+     ]
+    },
+    {
+     "n": 7,
+     "node": "3509:2163",
+     "file": "design/assets/pages-1124/passport/cover-color-07.png",
+     "box": [
+      184,
+      184
+     ]
+    },
+    {
+     "n": 8,
+     "node": "3509:2164",
+     "file": "design/assets/pages-1124/passport/cover-color-08.png",
+     "box": [
+      184,
+      184
+     ]
+    },
+    {
+     "n": 9,
+     "node": "3509:2165",
+     "file": "design/assets/pages-1124/passport/cover-color-09.png",
+     "box": [
+      184,
+      184
+     ]
+    },
+    {
+     "n": 10,
+     "node": "3509:2166",
+     "file": "design/assets/pages-1124/passport/cover-color-10.png",
+     "box": [
+      184,
+      184
+     ]
+    }
+   ],
+   "cover_colors_source": "design/assets/pages-1124/passport/cover-sprite-10-colors.png",
+   "cover_colors_note": "10 ช่อง = ครอป 10 ส่วนของภาพเดียว (imageRef baaf8990 4096×2136 · 5 คอลัมน์ × 2 แถว) · ไฟล์ครอปแล้ว 368×368 (2×)"
+  },
+  {
+   "key": "card-and-art-game",
+   "label": "5.2 Card-and-Art Game",
+   "suggested_slug": "card-and-art-game",
+   "frame": "3509:2206",
+   "frame_name": "Desktop - 1516",
+   "frame_size": [
+    1440,
+    3394
+   ],
+   "parent": "zone-5",
+   "hero_banner": {
+    "node": "3509:2210",
+    "file": "design/assets/pages-1124/cardgame/hero-4-cards.png",
+    "box": [
+     160,
+     150,
+     1120,
+     499
+    ],
+    "alt": "ไพ่ 4 ใบ (ช้าง ♠ · กวาง ♥ · นก ♦ · ม้า ♥) — ภาพเดียว"
+   },
+   "title": {
+    "node": "3509:2213",
+    "text": "Card-and-Art Game"
+   },
+   "body": {
+    "node": "3509:2214",
+    "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
+    "placeholder": "Lorem Ipsum (D68-8) · admin แก้ได้"
+   },
+   "hidden_in_figma": {
+    "node": "3509:2215",
+    "why": "Frame gif opacity=0 + ข้อความ \".gif animate of 10 color cover.\" — ไม่แสดง"
+   },
+   "rows": [
+    {
+     "row": 1,
+     "node": "3509:2220",
+     "y": 1030,
+     "group": "spirit",
+     "group_label": "The Spirit of"
+    },
+    {
+     "row": 2,
+     "node": "3509:2222",
+     "y": 1354,
+     "group": "body",
+     "group_label": "The Body of"
+    },
+    {
+     "row": 3,
+     "node": "3509:2224",
+     "y": 1678,
+     "group": "power",
+     "group_label": "The Power of"
+    }
+   ],
+   "row_geometry": {
+    "size": [
+     1120,
+     294
+    ],
+    "stroke": "2px #8E775A",
+    "padding_y": 20,
+    "gap": 30,
+    "card_back": {
+     "file": "design/assets/pages-1124/cardgame/card-back.png",
+     "box": [
+      172,
+      250
+     ],
+     "node": "3509:2221"
+    }
+   },
+   "download_button": {
+    "node": "3509:2226",
+    "text": "download template",
+    "box": [
+     592,
+     2022,
+     256,
+     52
+    ],
+    "style": "1px #6C757D · r30 · pad 20/10 · Komet 400 24/30 #212529",
+    "action": "ดาวน์โหลด PNG A4 แนวนอน (D68-5) — ดู template_a4"
+   },
+   "template_preview": {
+    "node": "3509:2229",
+    "box": [
+     420,
+     2124,
+     600,
+     852
+    ],
+    "file": "media/src/2026-11-24/(A5)draw your artefact.png",
+    "note": "ภาพเดียวกับไฟล์ (A5) 1748×2481 (fill e0269b3c) แสดง 600×852"
+   },
+   "hashtag": {
+    "node": "3509:2231",
+    "text": "#sharedheritage",
+    "box": [
+     596,
+     3026,
+     247,
+     55
+    ],
+    "style": "Komet 400 28/35 #212529 · กรอบ r30 ไม่มีเส้น/พื้น",
+    "link": null
+   },
+   "card_groups": {
+    "spirit": {
+     "count": 17,
+     "section": "3509:2540"
+    },
+    "body": {
+     "count": 14,
+     "section": "3509:2480"
+    },
+    "power": {
+     "count": 14,
+     "section": "3509:2510"
+    }
+   },
+   "cards": [
+    {
+     "group": "spirit",
+     "n": 1,
+     "node": "3509:2542",
+     "frame_node": "3509:2541",
+     "label_read_from_image": "Birds",
+     "image_ref8": "461a472c",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-01-birds.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 2,
+     "node": "3509:2544",
+     "frame_node": "3509:2543",
+     "label_read_from_image": "Hornbill",
+     "image_ref8": "98a1290b",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-02-hornbill.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 3,
+     "node": "3509:2546",
+     "frame_node": "3509:2545",
+     "label_read_from_image": "Waterbirds & Hamsa",
+     "image_ref8": "910e97b5",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-03-waterbirds-hamsa.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 4,
+     "node": "3509:2548",
+     "frame_node": "3509:2547",
+     "label_read_from_image": "Rooster",
+     "image_ref8": "078ffe86",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-04-rooster.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 5,
+     "node": "3509:2550",
+     "frame_node": "3509:2549",
+     "label_read_from_image": "Garuda",
+     "image_ref8": "2ae25b87",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-05-garuda.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 6,
+     "node": "3509:2552",
+     "frame_node": "3509:2551",
+     "label_read_from_image": "Phoenix",
+     "image_ref8": "48766a93",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-06-phoenix.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 7,
+     "node": "3509:2554",
+     "frame_node": "3509:2553",
+     "label_read_from_image": "Dragon",
+     "image_ref8": "4e43bb24",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-07-dragon.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 8,
+     "node": "3509:2556",
+     "frame_node": "3509:2555",
+     "label_read_from_image": "Elephant",
+     "image_ref8": "09ee4171",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-08-elephant.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 9,
+     "node": "3509:2558",
+     "frame_node": "3509:2557",
+     "label_read_from_image": "Buffalo",
+     "image_ref8": "42d00267",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-09-buffalo.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 10,
+     "node": "3509:2560",
+     "frame_node": "3509:2559",
+     "label_read_from_image": "Horse",
+     "image_ref8": "f145d5cf",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-10-horse.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 11,
+     "node": "3509:2562",
+     "frame_node": "3509:2561",
+     "label_read_from_image": "Deer",
+     "image_ref8": "1c6394ef",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-11-deer.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 12,
+     "node": "3509:2564",
+     "frame_node": "3509:2563",
+     "label_read_from_image": "Lion",
+     "image_ref8": "75ae4280",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-12-lion.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 13,
+     "node": "3509:2566",
+     "frame_node": "3509:2565",
+     "label_read_from_image": "Naga & Serpent",
+     "image_ref8": "2509f41f",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-13-naga-serpent.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 14,
+     "node": "3509:2568",
+     "frame_node": "3509:2567",
+     "label_read_from_image": "Makara",
+     "image_ref8": "90e0901f",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-14-makara.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 15,
+     "node": "3509:2570",
+     "frame_node": "3509:2569",
+     "label_read_from_image": "Turtle",
+     "image_ref8": "cd2462f7",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-15-turtle.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 16,
+     "node": "3509:2572",
+     "frame_node": "3509:2571",
+     "label_read_from_image": "Fish & Marine Mammals",
+     "image_ref8": "e1c91041",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-16-fish-marine-mammals.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "spirit",
+     "n": 17,
+     "node": "3509:2574",
+     "frame_node": "3509:2573",
+     "label_read_from_image": "Shells & Marine Invertebrates",
+     "image_ref8": "4a75bcdd",
+     "file": "design/assets/pages-1124/cardgame/cards/spirit-17-shells-marine-invertebrates.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 1,
+     "node": "3509:2482",
+     "frame_node": "3509:2481",
+     "label_read_from_image": "Ceramics (plate,bowl,cup)",
+     "image_ref8": "64ac5d5c",
+     "file": "design/assets/pages-1124/cardgame/cards/body-01-ceramics.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 2,
+     "node": "3509:2484",
+     "frame_node": "3509:2483",
+     "label_read_from_image": "Vessel (ewer,kendi,etc.)",
+     "image_ref8": "310e109d",
+     "file": "design/assets/pages-1124/cardgame/cards/body-02-vessel.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 3,
+     "node": "3509:2486",
+     "frame_node": "3509:2485",
+     "label_read_from_image": "Sacred Container / Reliquary",
+     "image_ref8": "3b91a5d1",
+     "file": "design/assets/pages-1124/cardgame/cards/body-03-sacred-container-reliquary.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 4,
+     "node": "3509:2488",
+     "frame_node": "3509:2487",
+     "label_read_from_image": "Textile (Songket,Ikat,Batik)",
+     "image_ref8": "6fbc1793",
+     "file": "design/assets/pages-1124/cardgame/cards/body-04-textile.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 5,
+     "node": "3509:2490",
+     "frame_node": "3509:2489",
+     "label_read_from_image": "Royal Attire/Crown /Hraddress",
+     "image_ref8": "2bede760",
+     "file": "design/assets/pages-1124/cardgame/cards/body-05-royal-attire-crown-hraddress.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 6,
+     "node": "3509:2492",
+     "frame_node": "3509:2491",
+     "label_read_from_image": "Weaponry (Kris,Rifle,Canon,etc.)",
+     "image_ref8": "cc6a7d05",
+     "file": "design/assets/pages-1124/cardgame/cards/body-06-weaponry.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 7,
+     "node": "3509:2494",
+     "frame_node": "3509:2493",
+     "label_read_from_image": "Coin/Currency /Weight",
+     "image_ref8": "b029d25c",
+     "file": "design/assets/pages-1124/cardgame/cards/body-07-coin-currency-weight.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 8,
+     "node": "3509:2496",
+     "frame_node": "3509:2495",
+     "label_read_from_image": "Statue / Pedestal",
+     "image_ref8": "7ec8ca05",
+     "file": "design/assets/pages-1124/cardgame/cards/body-08-statue-pedestal.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 9,
+     "node": "3509:2498",
+     "frame_node": "3509:2497",
+     "label_read_from_image": "Architectural Finail /Carving",
+     "image_ref8": "e8f7cc8c",
+     "file": "design/assets/pages-1124/cardgame/cards/body-09-architectural-finail-carving.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 10,
+     "node": "3509:2500",
+     "frame_node": "3509:2499",
+     "label_read_from_image": "Votive Tablet /Plaque",
+     "image_ref8": "d376f487",
+     "file": "design/assets/pages-1124/cardgame/cards/body-10-votive-tablet-plaque.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 11,
+     "node": "3509:2502",
+     "frame_node": "3509:2501",
+     "label_read_from_image": "Ornamental Jewelry (bangle,earring,torque, necklace,ring,etc.)",
+     "image_ref8": "46cc65a8",
+     "file": "design/assets/pages-1124/cardgame/cards/body-11-ornamental-jewelry.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 12,
+     "node": "3509:2504",
+     "frame_node": "3509:2503",
+     "label_read_from_image": "Amulet /Talismanic Pandant",
+     "image_ref8": "fa8064a6",
+     "file": "design/assets/pages-1124/cardgame/cards/body-12-amulet-talismanic-pandant.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 13,
+     "node": "3509:2506",
+     "frame_node": "3509:2505",
+     "label_read_from_image": "Musical Instrument (Gong,Kulintang,Gamelan)",
+     "image_ref8": "2abfc256",
+     "file": "design/assets/pages-1124/cardgame/cards/body-13-musical-instrument.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "body",
+     "n": 14,
+     "node": "3509:2508",
+     "frame_node": "3509:2507",
+     "label_read_from_image": "Manuscript",
+     "image_ref8": "daa28b7c",
+     "file": "design/assets/pages-1124/cardgame/cards/body-14-manuscript.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 1,
+     "node": "3509:2512",
+     "frame_node": "3509:2511",
+     "label_read_from_image": "Food , Home & Daily Life",
+     "image_ref8": "2254330c",
+     "file": "design/assets/pages-1124/cardgame/cards/power-01-food-home-daily-life.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 2,
+     "node": "3509:2514",
+     "frame_node": "3509:2513",
+     "label_read_from_image": "Nature’s Power Adaption & Healing",
+     "image_ref8": "6dec9fa5",
+     "file": "design/assets/pages-1124/cardgame/cards/power-02-natures-power-adaption-healing.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 3,
+     "node": "3509:2516",
+     "frame_node": "3509:2515",
+     "label_read_from_image": "Science,Technology & Innovation",
+     "image_ref8": "90d2bd60",
+     "file": "design/assets/pages-1124/cardgame/cards/power-03-science-technology-innovation.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 4,
+     "node": "3509:2518",
+     "frame_node": "3509:2517",
+     "label_read_from_image": "Belief,Rituals & Ceremonies",
+     "image_ref8": "315377e8",
+     "file": "design/assets/pages-1124/cardgame/cards/power-04-belief-rituals-ceremonies.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 5,
+     "node": "3509:2520",
+     "frame_node": "3509:2519",
+     "label_read_from_image": "Literature,Mythology & Folklore",
+     "image_ref8": "8a276103",
+     "file": "design/assets/pages-1124/cardgame/cards/power-05-literature-mythology-folklore.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 6,
+     "node": "3509:2522",
+     "frame_node": "3509:2521",
+     "label_read_from_image": "Protection from Evil",
+     "image_ref8": "a34f9194",
+     "file": "design/assets/pages-1124/cardgame/cards/power-06-protection-from-evil.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 7,
+     "node": "3509:2524",
+     "frame_node": "3509:2523",
+     "label_read_from_image": "Memory,Mourning & Ancestry",
+     "image_ref8": "8be2bcf3",
+     "file": "design/assets/pages-1124/cardgame/cards/power-07-memory-mourning-ancestry.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 8,
+     "node": "3509:2526",
+     "frame_node": "3509:2525",
+     "label_read_from_image": "Performing Arts",
+     "image_ref8": "47f8def7",
+     "file": "design/assets/pages-1124/cardgame/cards/power-08-performing-arts.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 9,
+     "node": "3509:2528",
+     "frame_node": "3509:2527",
+     "label_read_from_image": "Leisure & Games",
+     "image_ref8": "117811b3",
+     "file": "design/assets/pages-1124/cardgame/cards/power-09-leisure-games.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 10,
+     "node": "3509:2530",
+     "frame_node": "3509:2529",
+     "label_read_from_image": "Ruling , Statecraft & Diplomacy",
+     "image_ref8": "d6c629a9",
+     "file": "design/assets/pages-1124/cardgame/cards/power-10-ruling-statecraft-diplomacy.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 11,
+     "node": "3509:2532",
+     "frame_node": "3509:2531",
+     "label_read_from_image": "Law , Justice & Punishment",
+     "image_ref8": "60ee69c1",
+     "file": "design/assets/pages-1124/cardgame/cards/power-11-law-justice-punishment.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 12,
+     "node": "3509:2534",
+     "frame_node": "3509:2533",
+     "label_read_from_image": "Status & Identity",
+     "image_ref8": "cda6f053",
+     "file": "design/assets/pages-1124/cardgame/cards/power-12-status-identity.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 13,
+     "node": "3509:2536",
+     "frame_node": "3509:2535",
+     "label_read_from_image": "Trade & Navigation",
+     "image_ref8": "f7009848",
+     "file": "design/assets/pages-1124/cardgame/cards/power-13-trade-navigation.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    },
+    {
+     "group": "power",
+     "n": 14,
+     "node": "3509:2538",
+     "frame_node": "3509:2537",
+     "label_read_from_image": "Timekeeping & Astronomy",
+     "image_ref8": "5280bd1a",
+     "file": "design/assets/pages-1124/cardgame/cards/power-14-timekeeping-astronomy.png",
+     "size_px": [
+      913,
+      1310
+     ],
+     "display_box": [
+      172,
+      250
+     ]
+    }
+   ],
+   "cards_note": "ชื่อบนไพ่อยู่ใน\"ภาพ\" (ไม่ใช่ TEXT layer) — label_read_from_image อ่านจากภาพที่ 913×1310 ด้วยตา (สะกดตามภาพ รวม \"Hraddress\" \"Finail\" \"Pandant\" \"Canon\" \"Adaption\") · ใช้เป็น alt/ชื่อไฟล์เท่านั้น ห้ามพิมพ์ซ้ำเป็นข้อความหน้าเว็บ"
+  },
+  {
+   "key": "how-big-how-small",
+   "label": "5.3 How BIG? How small?",
+   "suggested_slug": "how-big-how-small",
+   "frame": "3509:2258",
+   "frame_name": "Desktop - 1639 (default) · 1640 · 1641 · 1642 · 1643 · 1645 · 1646 (6 สถานะ)",
+   "frame_size": [
+    1440,
+    1406
+   ],
+   "parent": "zone-5",
+   "hero_banner": {
+    "node": "3509:2262",
+    "file": "design/assets/pages-1124/howbig/hero-banner.png",
+    "box": [
+     160,
+     150,
+     1120,
+     705
+    ],
+    "alt": "How BIG? How small? (ข้อความอยู่ในภาพ)",
+    "same_in_all_states": true
+   },
+   "carousel": {
+    "node": "3509:2263",
+    "box": [
+     160,
+     905,
+     1120,
+     121
+    ],
+    "item_box": [
+     177,
+     121
+    ],
+    "item_x": [
+     188,
+     366,
+     543,
+     720,
+     897,
+     1074
+    ],
+    "item_stroke": "1px #000000",
+    "prev": {
+     "node": "3509:2264",
+     "box": [
+      160,
+      937,
+      28,
+      57
+     ]
+    },
+    "next": {
+     "node": "3509:2271",
+     "box": [
+      1252,
+      937,
+      28,
+      57
+     ]
+    },
+    "arrows_note": "ลูกศร prev/next ไม่มี interaction ใน Figma · 6 ชิ้นพอดีกรอบ → ไม่เลื่อน (ซ่อน/ปิดลูกศร ถ้า ≤ 6 ชิ้น)"
+   },
+   "pieces": [
+    {
+     "n": 1,
+     "frame": "3509:2283",
+     "frame_name": "Desktop - 1640",
+     "figma_node": "3509:2265",
+     "stl": "media/src/2026-11-24/3d/Zoomorphic lime container.stl",
+     "title_from_file": "Zoomorphic lime container",
+     "pairing_basis": "ดูภาพ (เต่า/กระบอกปูน) + ขนาด bbox STL 117×37×71 (กว้าง-แบน)",
+     "pairing_confidence": "high",
+     "state": "complete",
+     "carousel_normal": {
+      "node": "3509:2456",
+      "file": "design/assets/pages-1124/howbig/carousel-1-normal.png"
+     },
+     "carousel_active": {
+      "node": "3509:2457",
+      "file": "design/assets/pages-1124/howbig/carousel-1-active.png"
+     },
+     "bottom": {
+      "left": {
+       "file": "design/assets/pages-1124/howbig/piece1-bottom-left-hand-holding.png",
+       "node": "3509:2298",
+       "box": [
+        160,
+        1076,
+        560,
+        426
+       ]
+      },
+      "right": {
+       "file": "design/assets/pages-1124/howbig/piece1-bottom-right-3d-white.png",
+       "node": "3509:2300",
+       "box": [
+        720,
+        1076,
+        560,
+        426
+       ]
+      },
+      "band": {
+       "file": "design/assets/pages-1124/howbig/piece1-bottom-band-colours.png",
+       "node": "3509:2305",
+       "box": [
+        160,
+        1607,
+        1120,
+        228
+       ]
+      },
+      "caption_left": null
+     },
+     "create_text": {
+      "prefix": "Create your own ",
+      "name": "Zoomorphic lime container",
+      "suffix": " at life-size",
+      "figma_text": "Create your own SINGHA at life-size",
+      "figma_node": "3509:2302"
+     },
+     "download_link": {
+      "text": "dowload the 3D file for printing here.",
+      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "href": "media/src/2026-11-24/3d/Zoomorphic lime container.stl",
+      "figma_node": "3509:2303",
+      "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
+     }
+    },
+    {
+     "n": 2,
+     "frame": "3509:2309",
+     "frame_name": "Desktop - 1641",
+     "figma_node": "3509:2266",
+     "stl": "media/src/2026-11-24/3d/Phra Upagutta enshrined in a conch shell.stl",
+     "title_from_file": "Phra Upagutta enshrined in a conch shell",
+     "pairing_basis": "ภาพ (พระในหอยสังข์) + ชื่อไฟล์ · bbox 73×24×28",
+     "pairing_confidence": "high",
+     "state": "bottom_blank",
+     "figma_bottom": "กล่องเทา #E9E9E9 [160,1076 1120×600] (Rectangle 29 3509:2334) — D68-6: เว้นส่วนล่างไว้ จน admin ใส่",
+     "carousel_normal": {
+      "node": "3509:2459",
+      "file": "design/assets/pages-1124/howbig/carousel-2-normal.png"
+     },
+     "carousel_active": {
+      "node": "3509:2460",
+      "file": "design/assets/pages-1124/howbig/carousel-2-active.png"
+     },
+     "create_text": {
+      "prefix": "Create your own ",
+      "name": "Phra Upagutta enshrined in a conch shell",
+      "suffix": " at life-size",
+      "figma_text": "Create your own SINGHA at life-size",
+      "figma_node": null
+     },
+     "download_link": {
+      "text": "dowload the 3D file for printing here.",
+      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "href": "media/src/2026-11-24/3d/Phra Upagutta enshrined in a conch shell.stl",
+      "figma_node": null,
+      "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
+     }
+    },
+    {
+     "n": 3,
+     "frame": "3509:2338",
+     "frame_name": "Desktop - 1642",
+     "figma_node": "3509:2267",
+     "stl": null,
+     "title_from_file": null,
+     "pairing_basis": "ภาพ (ภาชนะรูปควาย) — ไม่มี STL (D68-6)",
+     "pairing_confidence": "high",
+     "state": "bottom_blank",
+     "figma_bottom": "กล่องเทา #E9E9E9 [160,1076 1120×600] (Rectangle 29 3509:2363)",
+     "alt": "Buffalo-shaped Water Container (ชื่อจาก D68-3 / D67-5)",
+     "carousel_normal": {
+      "node": "3509:2462",
+      "file": "design/assets/pages-1124/howbig/carousel-3-normal.png"
+     },
+     "carousel_active": {
+      "node": "3509:2463",
+      "file": "design/assets/pages-1124/howbig/carousel-3-active.png"
+     },
+     "create_text": {
+      "prefix": "Create your own ",
+      "name": null,
+      "suffix": " at life-size",
+      "figma_text": "Create your own SINGHA at life-size",
+      "figma_node": null
+     },
+     "download_link": {
+      "text": "dowload the 3D file for printing here.",
+      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "href": null,
+      "figma_node": null,
+      "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
+     }
+    },
+    {
+     "n": 4,
+     "frame": "3509:2367",
+     "frame_name": "Desktop - 1643",
+     "figma_node": "3509:2268",
+     "stl": "media/src/2026-11-24/3d/Rooster Tin ingots.stl",
+     "title_from_file": "Rooster Tin ingots",
+     "pairing_basis": "ดูภาพ (ไก่ตัวผู้บนฐาน) + bbox 77×63×20 (แบน สูง) — รูปทรงตรงกับ \"Tin ingots\" ที่เป็นรูปไก่",
+     "pairing_confidence": "high",
+     "state": "complete",
+     "carousel_normal": {
+      "node": "3509:2465",
+      "file": "design/assets/pages-1124/howbig/carousel-4-normal.png"
+     },
+     "carousel_active": {
+      "node": "3509:2466",
+      "file": "design/assets/pages-1124/howbig/carousel-4-active.png"
+     },
+     "bottom": {
+      "left": {
+       "file": "design/assets/pages-1124/howbig/piece4-bottom-left-person-holding.png",
+       "node": "3509:2383",
+       "box": [
+        160,
+        1076,
+        560,
+        426
+       ]
+      },
+      "right": {
+       "file": "design/assets/pages-1124/howbig/piece4-bottom-right-3d-white.png",
+       "node": "3509:2386",
+       "box": [
+        720,
+        1076,
+        560,
+        426
+       ]
+      },
+      "caption_left": null
+     },
+     "figma_dimensions_text": "Dimensions : Height 6.1 cm, Width 8.5 cm",
+     "dimensions": null,
+     "dimensions_note": "Figma ใส่ข้อความ \"Dimensions : Height 6.1 cm, Width 8.5 cm\" ซ้ำเหมือนกันทุกชิ้น (4/5/6) และไม่ตรงภาพ (ชิ้น 5 ไม้บรรทัด 17 cm) → ไม่ใช้ · PENDING P-427",
+     "create_text": {
+      "prefix": "Create your own ",
+      "name": "Rooster Tin ingots",
+      "suffix": " at life-size",
+      "figma_text": "Create your own SINGHA at life-size",
+      "figma_node": "3509:2388"
+     },
+     "download_link": {
+      "text": "dowload the 3D file for printing here.",
+      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "href": "media/src/2026-11-24/3d/Rooster Tin ingots.stl",
+      "figma_node": "3509:2389",
+      "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
+     }
+    },
+    {
+     "n": 5,
+     "frame": "3509:2395",
+     "frame_name": "Desktop - 1645",
+     "figma_node": "3509:2269",
+     "stl": "media/src/2026-11-24/3d/Kalakati.stl",
+     "title_from_file": "Kalakati",
+     "pairing_basis": "ภาพ (ที่ตัดหมาก/คีมรูปนก ยาว 17 cm ตามไม้บรรทัดในภาพ) + bbox 168×10×53 (ยาว-บาง)",
+     "pairing_confidence": "high",
+     "state": "complete",
+     "carousel_normal": {
+      "node": "3509:2468",
+      "file": "design/assets/pages-1124/howbig/carousel-5-normal.jpg"
+     },
+     "carousel_active": {
+      "node": "3509:2469",
+      "file": "design/assets/pages-1124/howbig/carousel-5-active.jpg"
+     },
+     "bottom": {
+      "left": {
+       "file": "design/assets/pages-1124/howbig/piece5-bottom-left-ruler.png",
+       "node": "3509:2411",
+       "box": [
+        160,
+        1076,
+        560,
+        426
+       ]
+      },
+      "right": {
+       "file": "design/assets/pages-1124/howbig/piece5-bottom-right-3d-white-blue.png",
+       "node": "3509:2414",
+       "box": [
+        720,
+        1076,
+        560,
+        426
+       ]
+      },
+      "caption_left": null
+     },
+     "figma_dimensions_text": "Dimensions : Height 6.1 cm, Width 8.5 cm",
+     "dimensions": null,
+     "dimensions_note": "Figma ใส่ข้อความ \"Dimensions : Height 6.1 cm, Width 8.5 cm\" ซ้ำเหมือนกันทุกชิ้น (4/5/6) และไม่ตรงภาพ (ชิ้น 5 ไม้บรรทัด 17 cm) → ไม่ใช้ · PENDING P-427",
+     "create_text": {
+      "prefix": "Create your own ",
+      "name": "Kalakati",
+      "suffix": " at life-size",
+      "figma_text": "Create your own SINGHA at life-size",
+      "figma_node": "3509:2416"
+     },
+     "download_link": {
+      "text": "dowload the 3D file for printing here.",
+      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "href": "media/src/2026-11-24/3d/Kalakati.stl",
+      "figma_node": "3509:2417",
+      "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
+     }
+    },
+    {
+     "n": 6,
+     "frame": "3509:2423",
+     "frame_name": "Desktop - 1646",
+     "figma_node": "3509:2270",
+     "stl": "media/src/2026-11-24/3d/Quail-shaped silver casket.stl",
+     "title_from_file": "Quail-shaped silver casket",
+     "pairing_basis": "ภาพ (กล่องรูปนก/นกกระทาทรงกลม) + bbox 55×60×49 (ทรงกลม)",
+     "pairing_confidence": "high",
+     "state": "complete",
+     "carousel_normal": {
+      "node": "3509:2471",
+      "file": "design/assets/pages-1124/howbig/carousel-6-normal.jpg"
+     },
+     "carousel_active": {
+      "node": "3509:2472",
+      "file": "design/assets/pages-1124/howbig/carousel-6-active.jpg"
+     },
+     "bottom": {
+      "left": {
+       "file": "design/assets/pages-1124/howbig/piece6-bottom-left-hand-holding.png",
+       "node": "3509:2439",
+       "box": [
+        160,
+        1076,
+        560,
+        426
+       ]
+      },
+      "right": {
+       "file": "design/assets/pages-1124/howbig/piece6-bottom-right-3d-white.png",
+       "node": "3509:2442",
+       "box": [
+        720,
+        1076,
+        560,
+        426
+       ]
+      },
+      "caption_left": null
+     },
+     "figma_dimensions_text": "Dimensions : Height 6.1 cm, Width 8.5 cm",
+     "dimensions": null,
+     "dimensions_note": "Figma ใส่ข้อความ \"Dimensions : Height 6.1 cm, Width 8.5 cm\" ซ้ำเหมือนกันทุกชิ้น (4/5/6) และไม่ตรงภาพ (ชิ้น 5 ไม้บรรทัด 17 cm) → ไม่ใช้ · PENDING P-427",
+     "create_text": {
+      "prefix": "Create your own ",
+      "name": "Quail-shaped silver casket",
+      "suffix": " at life-size",
+      "figma_text": "Create your own SINGHA at life-size",
+      "figma_node": "3509:2444"
+     },
+     "download_link": {
+      "text": "dowload the 3D file for printing here.",
+      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "href": "media/src/2026-11-24/3d/Quail-shaped silver casket.stl",
+      "figma_node": "3509:2445",
+      "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
+     }
+    }
+   ],
+   "state_geometry": {
+    "default_1639": {
+     "bottom": "ไม่แสดง (Frame 114496/114498 ซ่อน) · footer y=1076",
+     "frame_h": 1406,
+     "back_y": 1281
+    },
+    "piece1_1640": {
+     "bottom_y": 1076,
+     "bottom_h": 481,
+     "band_y": 1607,
+     "band_h": 228,
+     "footer_y": 1885,
+     "frame_h": 2204,
+     "back_y": 2079
+    },
+    "piece2_3_blank": {
+     "gray_block": [
+      160,
+      1076,
+      1120,
+      600
+     ],
+     "footer_y": 1726,
+     "frame_h": 2006,
+     "back_y": 1881,
+     "note": "D68-6: ไม่วางกล่องเทา — เว้นพื้นที่ (admin ใส่ภายหลัง) · ถ้าว่างให้ซ่อนส่วนล่างทั้งหมด (ห้ามโชว์ placeholder สีเทาบน public)"
+    },
+    "piece4_5_6": {
+     "bottom_y": 1076,
+     "bottom_h": 491,
+     "footer_y": 1617,
+     "frame_h": 1960,
+     "back_y": 1835
+    }
+   },
+   "text_styles": {
+    "create_line": "Komet 800 20/25 #000000 centered [720,…560×25]",
+    "link_line": "Komet 800 20/25 #00A7AD centered gap 5",
+    "dimensions": "Komet 600 20/25 #495057 centered (ชิ้น 4–6 เท่านั้น · ไม่ใช้ — P-427)",
+    "lower_image_box": [
+     560,
+     426
+    ],
+    "lower_gap": "ซ้าย/ขวาไม่มีช่องว่าง (560+560=1120) · ข้อความใต้ภาพ"
+   }
+  },
+  {
+   "key": "shared-histories",
+   "label": "5.5 Shared Histories",
+   "suggested_slug": "shared-histories",
+   "frame": "3509:2170",
+   "frame_name": "Desktop - 1644",
+   "frame_size": [
+    1440,
+    1432
+   ],
+   "parent": "zone-5",
+   "numbering_note": "Figma ไม่มี \"5.4\" (ข้ามเลข) — ใช้ 5.5 ตามต้นฉบับ",
+   "title": {
+    "node": "3509:2174",
+    "text": "Shared Histories",
+    "style": "Komet 800 36/45 letterSpacing 1.44 (4%) #413B2D centered [574,190 293×45]"
+   },
+   "hidden_body": {
+    "node": "3509:2175",
+    "visible": false,
+    "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
+    "note": "ย่อหน้า Lorem ซ่อน (visible:false) — ไม่แสดง"
+   },
+   "grid": {
+    "cols": 4,
+    "cell": [
+     250,
+     389
+    ],
+    "col_x": [
+     160,
+     450,
+     740,
+     1030
+    ],
+    "row_y": [
+     315,
+     754
+    ],
+    "col_gap": 40,
+    "row_gap": 50,
+    "image_box": [
+     250,
+     354
+    ],
+    "link_gap": 10,
+    "link_text_style": "Komet 600 20/25 #00A7AD underline centered [84×25]",
+    "shown": 7,
+    "hidden_cell": {
+     "node": "3509:2200",
+     "row": 2,
+     "col": 4,
+     "why": "opacity=0 (ซ่อน)",
+     "image_ref": "dcbeff79 (ซ้ำกับใบที่ 4)"
+    }
+   },
+   "link_text": "Dowload",
+   "link_text_note": "สะกด \"Dowload\" ตามต้นฉบับ Figma (ไม่มี hyperlink)",
+   "postcards": [
+    {
+     "n": 1,
+     "row": 1,
+     "col": 1,
+     "node": "3509:2179",
+     "image_ref8": "13d1f41e",
+     "image": "design/assets/pages-1124/sharedhist/learning-card-A-cover.jpg",
+     "title_in_image": "The World of Seashells that Travelled the World",
+     "pdf": "media/src/2026-11-24/postcards/Learning Card A.pdf",
+     "pdf_text_evidence": "Shells in Rituals and Religions",
+     "pairing_basis": "ลำดับ + หัวข้อ PDF (ข้อความหน้าแรก)",
+     "pairing_confidence": "high",
+     "link_text": "Dowload",
+     "link_href": "media/src/2026-11-24/postcards/Learning Card A.pdf"
+    },
+    {
+     "n": 2,
+     "row": 1,
+     "col": 2,
+     "node": "3509:2182",
+     "image_ref8": "21cd9256",
+     "image": "design/assets/pages-1124/sharedhist/learning-card-B-cover.jpg",
+     "title_in_image": "Pawangs: The Rice Gurus",
+     "pdf": "media/src/2026-11-24/postcards/Learning Card B.pdf",
+     "pdf_text_evidence": "Negotiating with the Unseen Spirits in the Forests · Rice, Religion, and Community",
+     "pairing_basis": "ลำดับ + หัวข้อ PDF (ข้อความหน้าแรก)",
+     "pairing_confidence": "high",
+     "link_text": "Dowload",
+     "link_href": "media/src/2026-11-24/postcards/Learning Card B.pdf"
+    },
+    {
+     "n": 3,
+     "row": 1,
+     "col": 3,
+     "node": "3509:2185",
+     "image_ref8": "7fe01c0c",
+     "image": "design/assets/pages-1124/sharedhist/learning-card-C-cover.jpg",
+     "title_in_image": "Tin Mine and Animals: The Mining World of Malaya",
+     "pdf": "media/src/2026-11-24/postcards/Learning Card C.pdf",
+     "pdf_text_evidence": "Tin Mine and Animals — The Mining World of Malaya · When Tin Took Animal Form",
+     "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
+     "pairing_confidence": "high",
+     "link_text": "Dowload",
+     "link_href": "media/src/2026-11-24/postcards/Learning Card C.pdf"
+    },
+    {
+     "n": 4,
+     "row": 1,
+     "col": 4,
+     "node": "3509:2188",
+     "image_ref8": "dcbeff79",
+     "image": "design/assets/pages-1124/sharedhist/learning-card-D-cover.jpg",
+     "title_in_image": "Arhat in a Seashell: Phra Upagutta",
+     "pdf": "media/src/2026-11-24/postcards/Learning Card D.pdf",
+     "pdf_text_evidence": "Who is an arhat?",
+     "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
+     "pairing_confidence": "high",
+     "link_text": "Dowload",
+     "link_href": "media/src/2026-11-24/postcards/Learning Card D.pdf"
+    },
+    {
+     "n": 5,
+     "row": 2,
+     "col": 1,
+     "node": "3509:2192",
+     "image_ref8": "f37e415c",
+     "image": "design/assets/pages-1124/sharedhist/learning-card-E-cover.jpg",
+     "title_in_image": "Maritime Southeast Asia: A World Without Maps",
+     "pdf": "media/src/2026-11-24/postcards/Learning Card E.pdf",
+     "pdf_text_evidence": "The Ocean Is Our Map",
+     "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
+     "pairing_confidence": "high",
+     "link_text": "Dowload",
+     "link_href": "media/src/2026-11-24/postcards/Learning Card E.pdf"
+    },
+    {
+     "n": 6,
+     "row": 2,
+     "col": 2,
+     "node": "3509:2195",
+     "image_ref8": "8272d93b",
+     "image": "design/assets/pages-1124/sharedhist/learning-card-F-cover.jpg",
+     "title_in_image": "Mahayana Buddhism in Southeast Asia",
+     "pdf": "media/src/2026-11-24/postcards/Learning Card F.pdf",
+     "pdf_text_evidence": "WHEN BUDDHISM TRAVELLED ACROSS THE SEAS",
+     "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
+     "pairing_confidence": "high",
+     "link_text": "Dowload",
+     "link_href": "media/src/2026-11-24/postcards/Learning Card F.pdf"
+    },
+    {
+     "n": 7,
+     "row": 2,
+     "col": 3,
+     "node": "3509:2198",
+     "image_ref8": "597141f8",
+     "image": "design/assets/pages-1124/sharedhist/learning-card-G-cover.jpg",
+     "title_in_image": "The Kingfisher Keris of Kelantan & Pattani",
+     "pdf": "media/src/2026-11-24/postcards/Learning Card G.pdf",
+     "pdf_text_evidence": "The Kingfisher Keris of Kelantan",
+     "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
+     "pairing_confidence": "high",
+     "link_text": "Dowload",
+     "link_href": "media/src/2026-11-24/postcards/Learning Card G.pdf"
+    }
+   ]
+  }
+ ],
+ "template_a4": {
+  "decision": "D68-5",
+  "output": {
+   "format": "PNG",
+   "orientation": "landscape",
+   "paper_mm": [
+    297,
+    210
+   ],
+   "dpi": 300,
+   "size_px": [
+    3508,
+    2480
+   ]
+  },
+  "source": {
+   "file": "media/src/2026-11-24/(A5)draw your artefact.png",
+   "size_px": [
+    1748,
+    2481
+   ],
+   "dpi_basis": "A5 148×210 mm @300dpi = 1748×2480",
+   "figma_preview": "3509:2229 (e0269b3c) = ไฟล์เดียวกัน"
+  },
+  "layout": {
+   "left_a5_x": 6,
+   "right_a5_x": 1754,
+   "y": 0,
+   "note": "2×1748=3496 → เหลือ 12px → เว้นซ้ายสุด 6px ขวาสุด 6px · ไฟล์สูง 2481 วาง y=0 ตัดล้น 1px ล่าง",
+   "cut_line": {
+    "x": 1754,
+    "y_from": 0,
+    "y_to": 2480,
+    "style": "เส้นประแนวตั้ง · [P] 3px · dash 24px gap 16px · #6C757D (Figma ไม่ระบุ — PENDING P-428)"
+   }
+  },
+  "boxes_in_a5_px": {
+   "note": "วัดจากพิกเซลไฟล์ A5 (เส้นขอบ ≈ #555 ที่ x/y ต่อไปนี้) · x,y มุมซ้ายบนของเส้นนอก",
+   "spirit": {
+    "x": 79,
+    "y": 1751,
+    "w": 510,
+    "h": 654
+   },
+   "body": {
+    "x": 623,
+    "y": 1751,
+    "w": 509,
+    "h": 654
+   },
+   "power": {
+    "x": 1166,
+    "y": 1751,
+    "w": 509,
+    "h": 654
+   },
+   "corner_radius_px": "≈ 45",
+   "box_gap_px": 35,
+   "printed_title_zone_px": "ข้อความ \"The Spirit/Body/Power of\" อยู่ที่ y ≈ 1790–1860 ในแต่ละกล่อง",
+   "outer_frame": {
+    "x": 48,
+    "y": 44,
+    "w": 1652,
+    "h": 2392,
+    "stroke_px": 4
+   },
+   "dividers_y": [
+    1327,
+    1629
+   ],
+   "other_text": [
+    "\"Draw your artefact\" ที่บนสุด",
+    "\"The artefact is called ___\" / \"And it asks people to ___\" ระหว่าง y 1329–1629",
+    "\"The object was created from\" y ≈ 1650–1700"
+   ]
+  },
+  "card_placement": {
+   "fit": "contain กึ่งกลางกล่อง (สัดส่วนไพ่ 172:250 = 0.688)",
+   "padding_px": 20,
+   "resulting_card_px": [
+    422,
+    614
+   ],
+   "card_offset_in_box_px": [
+    43,
+    20
+   ],
+   "covers_printed_title": true,
+   "same_cards_both_halves": true,
+   "note": "D68-5: ไพ่ 3 ใบที่สุ่มได้ใส่ช่อง Spirit/Body/Power ทั้งสองครึ่ง (ชุดเดียวกัน) · ใช้ภาพไพ่ต้นฉบับ 913×1310 (ย่อเหลือ 422×614) · ไพ่ทับข้อความ \"The … of\" ที่พิมพ์ (ไพ่มีหัวข้อของตัวเองในภาพ) · padding/มุมโค้งการ์ด = [P] ไม่มีใน Figma"
+  },
+  "card_files_dir": "design/assets/pages-1124/cardgame/cards/",
+  "behaviour_ref": "DESIGN-SPEC §11.9"
+ },
+ "d67": {
+  "fixes": [
+   {
+    "id": "D67-1",
+    "what": "Zone 2 ช่อง Serpent #7 (row 2 col 2) — hover ใหม่",
+    "zone": 2,
+    "order": 7,
+    "node": "3454:5704",
+    "slug": "blackened-brass-ritual-holy-water-vessel",
+    "trail": "naga",
+    "tile_ref_unchanged": "b7f8271c26ebf05e3b043bd9f0c596126f9a79eb",
+    "hover_ref_old": "b52ddbff4427209bd942f9f0855198d463405a06",
+    "hover_ref_new": "8bc22ced9d12def42af012fd83052d55ee2be4d3",
+    "hover_component": "3377:5826 (Serpent&Naga 1 · Property 1=Frame 114436 · 210×210 · FILL)",
+    "hover_file": "design/assets/pages-1124/d67/zone2-serpent-hover-blackened-brass-ritual-holy-water-vessel.png",
+    "hover_file_size": [
+     1378,
+     1378
+    ],
+    "also_changes": [
+     "trails.json naga tiles[1] (3377:4980) tile_image_hover_ref",
+     "objects.json blackened-brass-ritual-holy-water-vessel tiles_by_trail.naga.tile_image_hover_ref",
+     "zones-2026-11-17.json zone 2 order 7 hover_ref (+ Final page copy 3467:4791 · hover set ใน page Final 3153:734)"
+    ],
+    "evidence": "ref เปลี่ยน b52ddbff→8bc22ced ใน component เดียวกัน (id เดิม) · ช่องอื่น/ภาพช่อง ไม่เปลี่ยน"
+   },
+   {
+    "id": "D67-2",
+    "what": "Zone 3 ช่อง Sulang (Chicken 9) — ภาพก่อน hover ใหม่",
+    "zone": 3,
+    "order": 57,
+    "node": "3454:5823",
+    "slug": "sulang",
+    "trail": "rooster",
+    "tile_ref_old": "c4ba0162275740d045a4e79d6251ee071bb00e9d",
+    "tile_ref_new": "7291ca4a157342b0ae06e240029b119f4b16b875",
+    "tile_file": "design/assets/pages-1124/d67/zone3-sulang-tile-nonhover.jpg",
+    "tile_file_size": [
+     1063,
+     1063
+    ],
+    "display_box": [
+     184,
+     184
+    ],
+    "fill": "FILL (ภาพสี่เหลี่ยมจัตุรัส → ไม่ครอป)",
+    "hover_ref_unchanged": "ea5de1ab090da995c938e1be19e97eed45ec9f4a",
+    "component": "3377:5583 (Materials › Chicken · Property 1=Frame 114435)",
+    "meaning": "ภาพใหม่ = ภาพเดียวกับช่อง Sulang ของ trail hornbill (7291ca4a — ช่อง \"ขวา\" ที่เจ้าของอ้าง) → วัตถุในภาพเล็กลงเท่ากัน · ใช้ไฟล์ objects-1117/7291ca4a….jpg ที่มีอยู่ได้",
+    "also_changes": [
+     "objects.json sulang tiles_by_trail.rooster.tile_image_ref (trail ไก่ ช่อง #9 · node 3377:4677 · component เดียวกัน)",
+     "zones-2026-11-17.json zone 3 order 57 tile_ref"
+    ]
+   },
+   {
+    "id": "D67-3",
+    "what": "ลบปืน flintlock ของ Serpent (naga) ถาวร",
+    "slug": "flintlock-firearm",
+    "trail_variant_to_delete": "naga",
+    "keep": "dragon (Figma ยังมี Zone 3 #68 · trail Dragon #8 · detail 1120:1918)",
+    "zone3_slot_deleted": {
+     "order_old": 69,
+     "row": 14,
+     "col": 4,
+     "node_old": "3454:5437 (copy grid 3454:5754 · ไม่มีใน Figma ใหม่)",
+     "tile_ref": "f334cbddd17a33ae042f5d4e13d0ca2ca1bf9236",
+     "hover_ref": "4a15d17cb92b7d0c57c27715d6111520c6a22191"
+    },
+    "grid_after": {
+     "tiles": 82,
+     "rows": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      2
+     ],
+     "changes": [
+      {
+       "order_new": 69,
+       "slug": "betel-box-set-of-sultan-abdul-samad",
+       "was_order": 70
+      },
+      {
+       "order_new": 70,
+       "slug": "kalimantan-war-helmet",
+       "was_order": 83,
+       "new_node": "3498:4847 (copy grid) / 3498:4851 (Final page grid)",
+       "pos": "row 14 col 5 (x=1096,y=3042 ในกริด)"
+      },
+      {
+       "order_new": "71–82",
+       "note": "เหมือนเดิม (seed 71–82)"
+      }
+     ],
+     "last_row": "แถว 17 เหลือ 2 ช่อง (siwaih · bas-relief…) — ช่อง #83 หายไป (ใน Final grid 3467:4836 ยังเหลือ node 3467:4936 แต่ visible:false)"
+    },
+    "trail_naga_after": {
+     "tiles_old": 13,
+     "tiles_new": 12,
+     "figma_tile_deleted": "3377:4993 (+ hover set 3377:5857 / 3377:5859 · Final 3159:1273)",
+     "reorder": "naga-headed-walking-stick order 13 → 12 · gold-naga-earrings/balinese-naga-corbels ไม่เปลี่ยน (ก่อนหน้า #12)"
+    },
+    "detail_frame_deleted": {
+     "node": "1205:4177",
+     "name": "Desktop - 1607",
+     "section": "Serpent (1200:3710)",
+     "note": "ไม่มีใน Figma ใหม่ (ลบแล้ว)"
+    },
+    "zone4_slide": {
+     "node": "3472:3308",
+     "name": "Serpent & Naga 12 (Flintlock Firearm)",
+     "status": "ยังอยู่ใน Section 55 (Page : Detail Zone4 ALL) — Figma ไม่ได้ลบ · timeline-slides.json naga items[11] (order 12)",
+     "pending": "P-426"
+    },
+    "media": "hero_video_by_trail.naga = Serpent/Flintlock Firearm.webm เลิกใช้ (ไฟล์ media-dev)",
+    "pending_scope": "P-424 (ลบเฉพาะตัวแปร naga · dragon คง)"
+   },
+   {
+    "id": "D67-6",
+    "what": "Dragon \"Cannon with dragon motif\" — ภาพล่างสุด",
+    "slug": "bedil-cannon-with-dragon-motif",
+    "trail": "dragon",
+    "frame": "1113:1812",
+    "frame_name": "Desktop - 1528",
+    "node": "3504:4856",
+    "figma_name": "Cannon with Dragon Motif 1",
+    "box": [
+     160,
+     2384,
+     1120,
+     602
+    ],
+    "file": "design/assets/pages-1124/d67/dragon-cannon-bottom-1120x602.png",
+    "file_size": [
+     2240,
+     1204
+    ],
+    "source_ref": "e5f347d3d2fcbc65dcbbd6afd3e5fce1321dddf2 (4096×2304 · ครอป y 62..2264 ตาม imageTransform ty 0.027 d 0.9556)",
+    "position": "layoutPositioning ABSOLUTE ในแผง Frame 12758 [0,960 1440×2173 · พื้น #F1ADA0]: x=160 (ขอบ container) · ใต้คอลัมน์ข้อความ (text 160,1020 ถึง y 2344) ห่าง 40 · ล่างภาพ y=2986 · Back y=3034 (ห่าง 48) · ความสูงเฟรม 1440×3133 (เดิม 2302)",
+    "text_in_image": "\"Across East and Southeast Asia, the dragon symbolized power, prosperity, and divine command over cosmic forces.\" + ภาพปืนใหญ่ 101.7 cm เทียบคน 160/180 cm — อยู่ในภาพ (ไม่ใช่ TEXT layer)",
+    "note": "caption TEXT 1113:1825 เหลือบรรทัดว่างท้ายน้อยลง 1 บรรทัด (สูง 1128→1104) — เนื้อความเหมือนเดิม"
+   }
+  ],
+  "full_diff_vs_1117_outside_d67": [
+   "Zone 5: 22 imageRef ที่เปลี่ยนทั้งไฟล์ — นอก D67: Passport placeholder 3105:1466 (Final page · ใช้ 20c3b70d แทน 017888d9) · Seashell hover 2 ช่อง (dc3709ea/5e9b806b — ทำไปแล้ว §8.8) · Chicken&Rooster Desktop-1581 ezgif frame 1179:4436 (e303842c→a93cb623 = เฟรม hero GIF ของหน้า detail Sulang (Desktop - 1581) — น่าจะเกี่ยวกับ D67-4 WebM ใหม่ (อนุมาน))",
+   "Zone 1/2/3 กริด (เทียบ seed zones-2026-11-17): เปลี่ยนเฉพาะ D67-1 (Zone 2 #7 hover) · D67-2 (Zone 3 #57) · D67-3 (Zone 3 ลบ #69 + เลื่อน) + hover ที่เปลี่ยนไปแล้วจาก §8.8 (Zone 3 #41 kalung · #77 incense tray: seed zones ยังเป็น ref เก่า — objects.json ถูกแล้ว)",
+   "ข้อความ detail: Phoenix 1574 / Bird 1509 (pending belt buckle) — แก้ตั้งแต่ fb-1117 (เทียบ cache 03:50 จึงเห็น) · Dragon caption บรรทัดว่างหนึ่งบรรทัด",
+   "Serpent: Desktop - 1607 ถูกลบ (D67-3) · Page 5 / Section 55 (Zone 4 slide) เพิ่ม/ย้าย node จำนวนมาก (D62 slide, ไม่แตะ)",
+   "ตามเจ้าของ: ลิสต์ไว้เฉยๆ ไม่ทำ (เจ้าของสั่งเฉพาะ slide 4–9)"
+  ]
+ },
+ "pending_refs": {
+  "P-424": "D67-3 ขอบเขตการลบ flintlock",
+  "P-425": "Museums: ไม่มี H1 + โลโก้เทา",
+  "P-426": "Zone 4 slide Serpent&Naga 12 ยังอยู่ใน Figma",
+  "P-427": "How BIG: Dimensions ซ้ำ/ผิด",
+  "P-428": "Template A4: เส้นตัด/ไพ่/ไม่ได้สุ่ม",
+  "P-429": "คำสะกด Dowload/dowload + ตัวสะกดในภาพไพ่",
+  "P-430": "interaction ที่ Figma ไม่วาด (Back · carousel · ผลสุ่ม)"
+ }
+}
