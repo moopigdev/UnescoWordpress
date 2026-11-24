@@ -154,6 +154,8 @@
 	grid-template-columns: minmax(0, 549fr) minmax(0, 551fr);
 	column-gap: 20px;
 	align-items: start;
+
+	min-height: 416px; /* Figma Frame 114493 [160,785 1120×416] → 10 covers start y=1251 */
 }
 
 .sh-pp__text {
@@ -203,6 +205,8 @@
 	flex-direction: column;
 	gap: 20px;
 	max-width: 739px;
+
+	min-height: 281px; /* Figma text block [160,699 1120×281] (incl. the hidden gif slot) → rows start y=1030 */
 }
 
 .sh-cg__rows {
@@ -477,6 +481,7 @@
 
 .sh-sh__title {
 	margin: 0;
+	padding-bottom: 40px; /* Frame 12683 [160,150 1120×125] pad 40/40 → grid at y=315 */
 	font: var(--sh-type-page-title); /* Komet 800 36/45 */
 	letter-spacing: 1.44px;          /* Figma 4% */
 	color: #413b2d;
@@ -555,6 +560,11 @@
 @media (max-width: 767px) {
 	.sh-p1124 {
 		--sh-p1124-gap: 30px;
+	}
+
+	.sh-cg__text,
+	.sh-pp__row {
+		min-height: 0;
 	}
 
 	.sh-p1124__title {

@@ -316,6 +316,75 @@ function sh_p1124_upload_mimes( $mimes ) {
 add_filter( 'upload_mimes', 'sh_p1124_upload_mimes' );
 
 /**
+ * True when the file really is an STL: binary (80-byte header + uint32 triangle count N, size exactly 84 + 50·N)
+ * or ASCII ("solid …" with facets, ending "endsolid"). Reads at most the first 2 KB and the last 256 bytes.
+ *
+ * @param string $file Path of the uploaded file.
+ */
+function sh_p1124_is_stl( string $file ): bool {
+	$size = is_readable( $file ) ? (int) filesize( $file ) : 0;
+	if ( $size < 15 ) {
+		return false;
+	}
+	$fh = fopen( $file, 'rb' ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fopen
+	if ( ! $fh ) {
+		return false;
+	}
+	$head = (string) fread( $fh, 2048 ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fread
+	$tail = '';
+	if ( $size > 256 ) {
+		fseek( $fh, -256, SEEK_END );
+		$tail = (string) fread( $fh, 256 ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fread
+	}
+	fclose( $fh ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fclose
+	if ( $size >= 84 && strlen( $head ) >= 84 ) {
+		$n = unpack( 'V', substr( $head, 80, 4 ) );
+		if ( is_array( $n ) && $n[1] > 0 && 84 + 50 * (int) $n[1] === $size ) {
+			return true;
+		}
+	}
+	$tail = '' === $tail ? $head : $tail;
+	return 1 === preg_match( '/\A\s*solid\b/i', $head ) && 1 === preg_match( '/\bfacet\s+normal\b/i', $head ) && false !== stripos( $tail, 'endsolid' ) && false === strpos( $head, "\0" ) && false === strpos( $head, '<' );
+}
+
+/**
+ * Upload check of .stl (WordPress cannot recognise it: binary STL reads as application/octet-stream, ASCII as text/plain,
+ * both refused for the declared type model/stl). A user who may upload (upload_mimes allows stl for them) can add a file
+ * named .stl only when its content is an STL; HTML / PHP / anything else named .stl stays refused. No new capability.
+ *
+ * @param array<string, mixed>|mixed $data      ext / type / proper_filename (false when refused).
+ * @param string                     $file      Temporary file.
+ * @param string                     $filename  Original name.
+ * @param array<string, string>|null $mimes     Allowed types for this user.
+ * @param string|false               $real_mime Content type read by WordPress.
+ * @return array<string, mixed>|mixed
+ */
+function sh_p1124_check_stl( $data, $file, $filename, $mimes, $real_mime = false ) {
+	if ( ! is_array( $data ) || 'stl' !== strtolower( pathinfo( (string) $filename, PATHINFO_EXTENSION ) ) ) {
+		return $data;
+	}
+	$allowed = is_array( $mimes ) ? $mimes : get_allowed_mime_types();
+	if ( ! isset( $allowed['stl'] ) ) {
+		return $data; // This user may not add .stl at all.
+	}
+	$real = is_string( $real_mime ) ? strtolower( $real_mime ) : '';
+	$bad  = '' !== $real && 1 === preg_match( '#^(text/(html|x-php|javascript|css)|application/(x-httpd-php|x-php|javascript|xml|xhtml\+xml|x-sh|x-msdownload)|image/svg)#', $real );
+	if ( $bad || ! sh_p1124_is_stl( (string) $file ) ) {
+		return array(
+			'ext'             => false,
+			'type'            => false,
+			'proper_filename' => false,
+		);
+	}
+	return array(
+		'ext'             => 'stl',
+		'type'            => 'model/stl',
+		'proper_filename' => false,
+	);
+}
+add_filter( 'wp_check_filetype_and_ext', 'sh_p1124_check_stl', 10, 5 );
+
+/**
  * Read API: an attachment's file URL ('' when none / not a file of this site).
  *
  * @param int $post_id Page id.
