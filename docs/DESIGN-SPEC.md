@@ -1598,3 +1598,144 @@ Figma `3339:5227` (Desktop - 1634): `3339:5267` "Your animal guide is..." **30px
 
 ### 10.5 แถบ ZONE 1–5 กดได้ (สไลด์หน้า 8 · BACKLOG #40)
 **หลักฐาน prototype: ไม่มี** — แถบ `Frame 12684` ทุกหน้า (zone 1–3 `1013:1291/1342/1368` · zone 5 `3117:3964`) = กรอบ + `Rectangle 1` ภาพ raster ใบเดียว (ref `413791d6` / `e5dbe735` / `172ff28b` / `82bf391e`) · **ไม่มี `interactions` ใน node กรอบ/ภาพ/พี่น้อง** · ทั้ง section Zone 5 `3140:1356` มี interaction เฉพาะ `ON_HOVER` ปุ่ม Back + การ์ด Cover/History · Home `3339:5227` มี `ON_HOVER` ของการ์ด Zone 1–5 (ไม่ใช่ CLICK) → Figma **ไม่ได้กำหนดว่าแถบต้องกดได้ ทั้ง zone 5 และ zone 1–3** · ที่ต้องกดได้ = คำสั่งเจ้าของจากสไลด์ (P-387) · ไม่มี hotspot ใน Figma → ใช้เรขาคณิตที่ธีมใช้แล้ว (`template-parts/zone4/zone-bar.php`: hotspot โปร่งใส 5 ช่อง x = 0/20/40/60/80 % · แถวแท็บเริ่ม y ≥ 74.1 % ของภาพแถบ) · live: แถบ Zone 5 กดได้แล้ว · Zone 1–3 ยัง
+
+---
+
+## 11. รอบ 2026-11-24 — D67 (ภาพแก้ slide 4–9) · D68 (หน้าใหม่ Museums · Index · Zone 5.1/5.2/5.3/5.5) · task `design1124`
+**ที่มา:** `design/figma-file.json` **`lastModified 2026-11-24T07:11:37Z`** (ดึงโดย `figma1124-extract` · ไม่ดึงซ้ำ) · เทียบกับ `design/frames/2026-11-24/figma-file-1117.json` (lastModified 2026-11-17T03:50:23Z) + seed ปัจจุบัน · ภาพต้นฉบับ: `GET /files/:key/images` ×1 (4,282 ref) · ภาพที่ใช้ → `design/assets/pages-1124/` (104 ไฟล์ · **ไม่ commit** · `design/tools/build-pages1124.py [--no-write]`) · seed: `content/seed/pages-1124.json` (D68 + บล็อก `d67`) · ค่ามาจาก node จริง ข้าม `visible:false` · ป้าย `[N]` node Figma · `[D]` คำตัดสินเจ้าของ (D67/D68) · `[P]` ข้อเสนอ (Figma/เจ้าของไม่ระบุ — ตัดสินเองตามรูปแบบเดิม) · **P-424…P-430 = PENDING ของรอบนี้**
+**id node ใน tree ใหม่:** Zone 5 = SECTION `3509:2086` ใน page `3117:3314` · หน้าหลัก `3509:2112` · 5.1 `3509:2141` · 5.2 `3509:2206` · 5.3 `3509:2258/2283/2309/2338/2367/2395/2423` · 5.5 `3509:2170` · Museums `3509:2932` · Index `3509:2964` (id `3117:39xx` ของรอบ 11-11 **ไม่มีแล้ว**) · ภาพประกอบ: `design/frames/2026-11-24/*.png` (24 ภาพ scale 1)
+
+### 11.0 ค่าร่วมของหน้าใหม่ทั้ง 6 (Museums · Index · 5.1 · 5.2 · 5.3 · 5.5)
+| ส่วน | ค่า `[N]` |
+|---|---|
+| frame | 1440 กว้าง · พื้น `#FFFFFF` · container x=160…1280 (1120) · ช่วงเนื้อหาเริ่ม y=150 (ใต้ Header #1 86 + #02 64) |
+| Header | **เหมือน §9.1 ทุกอย่าง** (โลโก้ SH 220×77 · เมนู 6 รายการ · Header #1 ในหน้าเหล่านี้ **มีเส้นล่าง `#AACFD8`** stroke 1 · ไม่เหมือน Home ใหม่ — ตามค่าต่อหน้าเดิม P-276) · เมนู "Museums and Partnership" → หน้า Museums · "Index" → หน้า Index `[D]` D68-1/2 · รายการที่เหลือคงเดิม |
+| ช่วงเนื้อหา | auto-layout แนวตั้ง `Frame 114484` [160,150] **gap 50** ทุกบล็อก (ยกเว้นระบุ) |
+| H1 หน้าย่อย | Komet **800 36/45** `#212529` left (5.5 = centered + letterSpacing 1.44 · `#413B2D`) |
+| ย่อหน้า | Komet 500 **18/22** `#000000` **justified** · กว้าง 549 (5.1) · 739 (5.2) |
+| Footer (UNESCO + Temasek) | instance `Footer ` [160,y 1120×95] padding 260/5 gap 30 ชิดซ้าย (UNESCO 283×60 + Temasek 208×85) — **= §9.1 footer เดิม** (ใช้ partial `footer.php`; Figma วาดในเฟรมทุกหน้าจึงอยู่ใน flow ไม่ใช่ fixed) |
+| Back | ปุ่มเดิม §3.5 (115×50) · x=160 · ระยะใต้ Footer **ไม่คงที่ใน Figma (23–123 px)** → ใช้ **110** `[P]` (เท่า §4.11a) · ปลายทาง = หน้า Zone 5 หลัก `[P]` P-430 |
+| responsive | ไม่มีใน Figma (D5) → ตาม CONVENTIONS เดิม · ตาราง/แถวภาพ/กริด → เรียงลงเมื่อ < 1024/768 `[P]` |
+
+### 11.1 D67 — ภาพแก้ + ลบ (ข้อมูลเต็มใน seed `pages-1124.json` → `d67`)
+| ข้อ | ผลการเทียบ (id/ref จริง) | ต้องทำ (wp-dev · refresh step เฉพาะค่าที่ยังเป็นของ importer · admin แก้แล้วไม่ทับ) |
+|---|---|---|
+| **D67-1 Zone 2 ช่อง Serpent** | ช่อง **#7 (แถว 2 คอลัมน์ 2)** instance `Ele 16` **`3454:5704`** (Final copy `3467:4791`) · ภาพช่องเดิม `b7f8271c` · **hover** component `3377:5826` (Serpent&Naga 1 · 210×210 FILL): ref **`b52ddbff…` → `8bc22ced9d12def42af012fd83052d55ee2be4d3`** (1378×1378 PNG) = การ์ด "Blackened Brass Ritual Holy Water Vessel" (หัวมังกรที่จับ · ข้อความมุมซ้ายบน · ไอคอนดาว) · slug **`blackened-brass-ritual-holy-water-vessel`** · เป็น component เดียวกับ trail Serpent ช่อง #1 (`3377:4980`) → เปลี่ยนที่นั่นด้วย | อัปเดต `tile_image_hover_ref` ของ objects/trails (naga #1) + zones zone 2 #7 · ไฟล์ `assets/pages-1124/d67/zone2-serpent-hover-….png` |
+| **D67-2 Zone 3 ช่อง Sulang** | **#57 (แถว 12 คอลัมน์ 2)** `Ele 17` **`3454:5823`** (Final `3467:4905`) slug **`sulang`** (trail rooster #9) · ภาพก่อน hover **`c4ba0162…` → `7291ca4a157342b0ae06e240029b119f4b16b875`** (JPG **1063×1063** จัตุรัส · ช่อง 184×184 `FILL` → **ไม่ครอป** · ที่ 2× = 368) · hover `ea5de1ab` ไม่เปลี่ยน · ความหมาย "ให้เท่าช่องขวา": ภาพใหม่ **ตรง ref กับช่อง Sulang ของ trail hornbill (#5)** อยู่แล้วใน `objects-1117/7291ca4a….jpg` — วัตถุในภาพเล็กลง/มีขอบพื้นเขียวมากขึ้น | อัปเดต `tiles_by_trail.rooster.tile_image_ref` ของ sulang (node `3377:4677` component `3377:5583` เดียวกัน) + zones zone 3 #57 · ไม่ต้องสร้างไฟล์ใหม่ |
+| **D67-3 ปืนตัวที่ 2 (Serpent)** | **ลบ:** Zone 3 **#69** (แถว 14 คอลัมน์ 4 · seed `figma_node 3454:5437`) slug **`flintlock-firearm`** ตัวแปร **trail `naga`** (tile `f334cbdd…` / hover `4a15d17c…` · trail Serpent ช่อง #12 `3377:4993` · detail **`Desktop - 1607` `1205:4177`** ถูกลบจาก Figma แล้ว) · **คง:** `flintlock-firearm` ของ **dragon** (Zone 3 #68 · trail Dragon #8 · detail `1120:1918`) **ยังอยู่ใน Figma** → ลบเฉพาะตัวแปร naga (ไม่ลบ slug) · **P-424** | ลบ: tile naga (trails.json/objects `tiles_by_trail.naga` · `trail_order.naga` · `variants_by_trail.naga` · `figma[1205:4177]` · `hero_video_by_trail.naga`) · Zone 3 ช่อง #69 · Serpent trail 13→12 วัตถุ (`naga-headed-walking-stick` order 13→12) · slide Zone 4 `Serpent & Naga 12` ยังอยู่ใน Figma `3472:3308` → **P-426** |
+| **Zone 3 กริดหลังลบ** | 82 ช่อง (แถว 17 แถว: 5×16 + **2**) · **ไม่มีช่องว่าง**: `betel-box-set-of-sultan-abdul-samad` เลื่อน #70→**#69** · `kalimantan-war-helmet` ย้ายจาก #83 → **#70** (แถว 14 คอลัมน์ 5 · node ใหม่ `3498:4847` ที่ x=1096,y=3042 ในกริด) · #71–#82 **เหมือนเดิม** · แถว 17 เหลือ siwaih · bas-relief… (2 ช่อง) | เรียงใหม่ตามนี้ (กริด 15 ช่อง/แถว pitch 234 เหมือนเดิม · ความสูงกริด 3928 ไม่เปลี่ยน) |
+| **D67-6 Dragon "Cannon with dragon motif"** | frame `1113:1812` (Desktop - 1528) · **RECTANGLE `3504:4856`** `Cannon with Dragon Motif 1` **[160,2384 1120×602]** (`layoutPositioning ABSOLUTE` ในแผง `Frame 12758` [0,960 1440×2173] พื้น `#F1ADA0`) · ภาพ `e5f347d3d2fcbc65dcbbd6afd3e5fce1321dddf2` 4096×2304 STRETCH ครอป y 62…2264 → **`d67/dragon-cannon-bottom-1120x602.png` 2240×1204** (2×) · **ระยะ:** ใต้คอลัมน์ข้อความ (ข้อความ [160,1020] สูง 1324 → 2344) **ห่าง 40** · ล่างภาพ 2986 → Back y=3034 **ห่าง 48** · เฟรมสูง 3133 (เดิม 2302) · ข้อความในภาพ "Across East and Southeast Asia, the dragon symbolized power, prosperity, and divine command over cosmic forces." + ปืนใหญ่ 101.7 cm เทียบคน 160/180 cm (อยู่ใน**ภาพ**) · caption TEXT เหมือนเดิม (ตัดบรรทัดว่างท้าย 1 บรรทัด) | ใช้ pattern "ภาพล่างสุดของแผง detail" แบบกว้าง 1120 (กลางแผง · ไม่อยู่ในคอลัมน์ภาพ 359) · slug `bedil-cannon-with-dragon-motif` · ฟิลด์ใหม่ `sh_detail_bottom_image` (ให้ core ยก) |
+**diff ทั้งไฟล์ (เทียบ cache 11-17 03:50 + เทียบ seed ราย tile) — ลิสต์เฉยๆ ไม่ทำ:** (1) กริด Zone 1/2/3 เทียบ `zones-2026-11-17.json`: เปลี่ยนเฉพาะข้างบน (D67-1/2/3) + hover ที่เปลี่ยนไปแล้วจาก §8.8 (Zone 3 #41 kalung → `5e9b806b` · #77 incense tray → `dc3709ea` — seed zones ยังเป็น ref เก่า แต่ objects.json ถูกแล้ว) · Zone 1: ไม่มีอะไรเปลี่ยน · Zone 2: ช่อง #7 เท่านั้น (2) imageRef ที่เปลี่ยน 22 node ทั้งไฟล์ = Chicken(Sulang) component+instances (D67-2) · Serpent hover (D67-1) · Seashell hover 2 (§8.8) · Passport placeholder ใน page Final (`3105:1466`) · `1179:4436` (เฟรม GIF ของ detail Sulang `Desktop - 1581` — น่าเกี่ยวกับ WebM ใหม่ D67-4) (3) ข้อความ: Phoenix 1574 / Bird 1509 (pending belt buckle) = แก้แล้วใน fb-1117 · Dragon caption (บรรทัดว่าง) · **Zone 4 Section 55 (D62 slide) ไม่ได้ตรวจ** (ไม่อยู่ในขอบเขต slide 4–9) · Page 5 (Liturgical…) ไม่เกี่ยว
+
+### 11.2 Museums and Partnership — `3509:2932` (Frame 114541 · เนื้อหาเฟรม `Desktop - 1641` `3509:2935` 1440×3512) · seed `museums_partnership`
+**ป้ายหัวเฟรม** `3509:2933/2934` "Museums and Partnership" (Komet 600 55px ขาว บนกรอบเส้น `#DEDCC3`) = **ป้ายของนักออกแบบ ไม่ใช่เนื้อหา** → หน้าไม่มี H1 ที่มองเห็น · ชื่อหน้า = "Museums and Partnership" (title ของ page/เมนู · แสดงเป็น H1 ซ่อนด้วย `screen-reader-text` `[P]` P-425)
+| # | ส่วน | node · [x,y w×h] ในเฟรมเนื้อหา | ค่า |
+|---|---|---|---|
+| 1 | แถวโลโก้ 1 | `3509:2938` [160,190 1120×95] pad 260/5 gap 30 · **จัดกึ่งกลาง** (UNESCO+Temasek รวม 521 → x=299.5 · ต่างจาก footer ท้ายหน้าอื่นที่ชิดซ้าย 260) | UNESCO vector 283×60 + "With the Support of" (Komet 500 14/17.5 `#49176D`) + Temasek 208×60 · = asset ของ footer เดิม §9.1 |
+| 2 | แถวโลโก้ 2 | `3509:2947` [160,325 1120×144] pad 60 gap 35 กึ่งกลาง | 5 ภาพ: **144·144·144·144·204** กว้าง สูง 144 · ซ้ายสุด x=100 ในคอนเทนเนอร์ |
+| 3 | แถวโลโก้ 3 | `3509:2953` [160,509 1120×144] gap 35 กึ่งกลาง | **144·144·237·177·237** · ซ้ายสุด 20.5 · ช่องที่ 5 = **placeholder เทา** (`3509:5854` 237×144 · fill `#000000` opacity 0.2 → ≈ `#CCCCCC`) `[D]` D68-1 (admin เปลี่ยนเป็นโลโก้จริงภายหลัง) |
+| 4 | แถวโลโก้ 4 | `3509:2958` [160,693 1120×144] pad 260 gap 35 กึ่งกลาง | **311·311** (FILL) · ซ้ายสุด 231.5 |
+| 5 | ข้อความรายชื่อ | `Title` `3509:2961` [160,877 1120×2550] | Komet **500 20/25** `#212529` **center** · ตัวหนา 700 = หัวกลุ่ม (ชื่อพิพิธภัณฑ์/องค์กร + หัวใหญ่ CURATORIAL TEAM · PRINCIPAL CURATOR… · EDITORIAL ASSOCIATE · VISUALIZERS · TEMASEK FOUNDATION · UNESCO REGIONAL OFFICE IN BANGKOK) · ตัวปกติ = รายชื่อ · 16 หัวกลุ่ม · 68 รายการ · 3,079 อักขระ · **ไม่มี hyperlink** · ใน seed แยก `groups[{heading,kind,entries}]` + `text_raw` (คัดลอกตรง รวม U+2028 ที่ตัดบรรทัดกลางรายการ "Professor Suthiwong…" และช่องว่างซ้อน — ไม่แก้) |
+| — | ท้ายหน้า | 'Your animal guide' [160,150 1120×3317] pad บน/ล่าง 40 gap 50 · เฟรมสูง 3512 (เหลือใต้ข้อความ 45) | **ไม่มี Back/Footer แยก** (footer = แถวโลโก้ 1 อยู่บนสุด) → ไม่ต้องมี Back `[P]` |
+**โลโก้ 12 ช่อง** (อ่านชื่อจากภาพ · layer ชื่อ "2. Temasek Foundation original N" ทุกตัว): แถว 2 = Jabatan Muzium-Muzium Brunei · Maritime Museum Brunei · baba&nyonya Heritage Museum · Ada Guna Museum · Indonesian Heritage Agency + Museum Nasional Indonesia (`3509:2948–2952`) · แถว 3 = Institute for Southern Thai Studies · ACM · Jabatan Muzium Malaysia · NUS Lee Kong Chian NHM · **[เทา]** (`3509:2954–2957`, `5854`) · แถว 4 = "(Research Playground, 2024)" · city connext (`3509:2959/2960`) · ไฟล์ `assets/pages-1124/museums/logo-*.png` (11 ไฟล์ · crop ตาม transform แล้ว · 2×) · ไม่มีลิงก์ (Figma ไม่กำหนด) · ช่องเทา สันนิษฐาน = The National Museum Bangkok (มีใน credits แต่ไม่มีโลโก้ — ไม่ยืนยัน) · **P-425**
+
+### 11.3 Index — `3509:2964` (Frame 114542 · เนื้อหา `Desktop - 1641` `3509:2967` 1440×7191) · seed `index`
+| ส่วน | node · [x,y w×h] | ค่า |
+|---|---|---|
+| หัวข้อ | `3509:2969` [160,190 1120×43] | **"Bibliography"** Komet **700 34/42.5** `#212529` left |
+| ข้อความ | `Title` `3509:2970` [160,243 1120×6900] (gap หัว→ข้อความ 10) | Komet **500 20/25** `#212529` left · **147 รายการอ้างอิง** เรียงตัวอักษร ไม่มีหัวกลุ่มย่อย · 24,148 อักขระ · เฟรมสูง 7191 (ใต้ข้อความ 48) |
+| **URL 59 รายการ** | ช่วงตัวอักษรใน `Title` (seed `entries[].links[]` ครบ `text`·`href`·`start`·`end`) | ข้อความ URL เต็ม = href เดียวกัน (59/59 ตรวจแล้ว · ไม่รวมจุดท้ายประโยค) · สไตล์ลิงก์ใน Figma = **ตัวหนา 700 + ขีดเส้นใต้** · **สีเดิม `#212529`** (ไม่เปลี่ยนสี) · **เปิด new tab** `[D]` D68-2 → `target="_blank" rel="noopener noreferrer"` · ลิงก์สุดท้าย `uhpress.hawaii.edu/…/asia-pacific/` ครอบ `\n` ท้าย — ตัดออกใน seed |
+ไม่มี Back/Footer (เหมือน Museums) `[P]` · `l1nq.com` ×2 = ลิงก์ย่อ (คงตามต้นฉบับ)
+
+### 11.4 Zone 5 หน้าหลัก `3509:2112` (Desktop - 1514 · 1440×**2168**) — ต่างจากที่ live
+เนื้อหา/ภาพ **เหมือนที่ live ทุก imageRef + ข้อความ** (§4.11a ใช้ต่อได้ · asset `design/assets/zone5/` เดิม) · **ต่าง 4 จุด:** (1) **การ์ด 1 → 5.1 · การ์ด 2 → 5.2 · การ์ด 3 → 5.3 · แบนเนอร์ History → 5.5** `[D]` D68-3 (เดิม การ์ด 1–2 = `soon:true`, 3/History ไม่ลิงก์) — Figma **ไม่มี ON_CLICK** (มีแต่ hover) ปลายทางมาจาก D68 ล้วน · (2) **การ์ด 4 ไม่ลิงก์** (`soon:false` · admin ใส่ลิงก์ได้ `sh_page_card_4_link`) `[D]` (3) มี **Footer** `Footer ` [160,1880 1120×95] ต่อจาก History (ห่าง 25 · อยู่ใน Frame 114484 สูง 1825 เดิม 1705) (4) Back y **2043** (เดิม 1965) · เฟรมสูง 2168 (เดิม 2090) · hover 5 ตัว (card `3095:739/748/742/745` + History `3095:801`) ref เดิมทุกตัว (`b842bc29` `71d361cd` `f730fc5f` `ed2e9ab8` `d8bec706`)
+
+### 11.5 5.1 Museum Passport — `3509:2141` (Desktop - 1515 · 1440×1962) · seed `pages[museum-passport]`
+| # | ส่วน | node · [x,y w×h] | ค่า |
+|---|---|---|---|
+| 1 | แบนเนอร์ | `3509:2145` [160,150 1120×585] | ภาพ `8f855ec0` 4096×2136 (≈ identity) = "MUSEUM PASSPORT · ALONG ANIMAL TRAILS" (ข้อความในภาพ · พื้นม่วงชมพู) → `passport/hero-banner.png` · `object-fit: fill` |
+| 2 | แถวข้อความ | `Frame 114493` [160,785 1120×416] แนวนอน gap 20 | ซ้าย 549×325 (pad-top 40 gap 20): **H1 "Museum Passport"** [160,825 549×45] 36/45 800 · ย่อหน้า [160,890 549×220] **Lorem Ipsum ทั้งย่อหน้า** `[D]` D68-8 (คัดลอกตรงใน seed · admin แก้ได้) |
+| 3 | ช่องปก | `3509:2151` [729,785 551×384] (FIT) | **`Passport-fix.gif`** `[D]` D68-4 · `media/src/2026-11-24/Passport-fix.gif` **1240×1748 · 10 เฟรม · 330 ms/เฟรม (3.3 s) · loop ไม่จำกัด** · contain กึ่งกลางช่อง (สูง 384 → กว้าง ≈272) · fallback/poster `passport/cover-static-brown.png` (ปกน้ำตาล `20c3b70d` · ภาพนิ่งเดิมใน Figma) สำหรับ `prefers-reduced-motion` `[P]` · ข้อความ `.gif animate of 10 color cover.` `3509:2153` = **หมายเหตุนักออกแบบ → ไม่แสดง** |
+| 4 | ปก 10 สี | `Frame 114472` [160,1251 1120×418] gap 50 · 2 แถว × 5 · แถวละ 184 · x=160/394/628/862/1096 (space-between) · แถว 2 y=1485 | ครอปจากภาพเดียว `baaf8990` 4096×2136 (STRETCH transform: กว้าง 0.1387 × สูง 0.2659 ที่ x=0.0957+0.168·c · y=0.1835/0.5506) → ไฟล์ **`passport/cover-color-01…10.png` 368×368** (หัวปก "SCALES, FEATHERS & FINS : Creatures and Trails that Bind Southeast Asia" 10 สี) · ไม่มี hover/click |
+| 5 | Footer / Back | `3509:2167` [160,1719 1120×95] · Back [160,1837] | §11.0 |
+
+### 11.6 5.2 Card-and-Art Game — `3509:2206` (Desktop - 1516 · 1440×3394) + Section 59 `3509:2479` · seed `pages[card-and-art-game]`
+| # | ส่วน | node · [x,y w×h] | ค่า |
+|---|---|---|---|
+| 1 | แบนเนอร์ไพ่ 4 ใบ | `3509:2210` [160,150 1120×499] | ภาพเดียว `49118c0d` (ช้าง♠ · กวาง♥ · นก♦ · ม้า♥) → `cardgame/hero-4-cards.png` |
+| 2 | ข้อความ | [160,699 1120×281] · ซ้าย 739×241 gap 20 | H1 "Card-and-Art Game" [160,699 739×45] · ย่อหน้า Lorem [160,764 739×176] 18/22 justified · ช่อง gif ขวา `3509:2215` **opacity 0 → ไม่แสดง** |
+| 3 | **3 แถว** | `Frame 114544` [160,1030 1120×942] gap 30 · แถว `3509:2220/2222/2224` ที่ **y=1030 / 1354 / 1678** | แถวละ 1120×294 · เส้น **2px `#8E775A`** (ไม่มีพื้น/มุมโค้ง) · pad บน/ล่าง 20 · **หลังไพ่** 172×250 `1ff49559` (883×1288) กึ่งกลาง (x=634) · แถว 1 = The Spirit of · 2 = The Body of · 3 = The Power of `[D]` D68-5 |
+| 4 | ปุ่ม | `3509:2226` [592,2022 256×52] | กรอบ r30 เส้น 1px `#6C757D` · pad 20/10 · "download template" Komet 400 24/30 `#212529` · **ดาวน์โหลด PNG A4** ตาม §11.9 |
+| 5 | ตัวอย่าง template | `3509:2229` [420,2124 600×852] | ภาพ A5 (ไฟล์ `(A5)draw your artefact.png` เดียวกัน) แสดง 600×852 · ไม่มีกรอบ/เงา |
+| 6 | `#sharedheritage` | `3509:2231` [596,3026 247×55] | Komet 400 28/35 `#212529` center · ไม่ลิงก์ |
+| 7 | Footer / Back | [160,3131 1120×95] · Back [160,3269] | §11.0 |
+**ไพ่ 45 ใบ** (Section 59 · ทุกใบ 172×250 ในภาพ → ไฟล์ **913×1310** · `cardgame/cards/<group>-NN-<slug>.png`): **The Spirit of 17** (`3509:2541–2573`) · **The Body of 14** (`3509:2481–2507`) · **The Power of 14** (`3509:2511–2537`) · ชื่อแต่ละใบ **อยู่ในภาพ** (ไม่ใช่ TEXT) → seed `cards[].label_read_from_image` (อ่านจากภาพ · สะกดตามภาพ):
+- **Spirit:** Birds · Hornbill · Waterbirds & Hamsa · Rooster · Garuda · Phoenix · Dragon · Elephant · Buffalo · Horse · Deer · Lion · Naga & Serpent · Makara · Turtle · Fish & Marine Mammals · Shells & Marine Invertebrates
+- **Body:** Ceramics (plate,bowl,cup) · Vessel (ewer,kendi,etc.) · Sacred Container / Reliquary · Textile (Songket,Ikat,Batik) · Royal Attire/Crown /Hraddress · Weaponry (Kris,Rifle,Canon,etc.) · Coin/Currency /Weight · Statue / Pedestal · Architectural Finail /Carving · Votive Tablet /Plaque · Ornamental Jewelry (bangle,earring,torque, necklace,ring,etc.) · Amulet /Talismanic Pandant · Musical Instrument (Gong,Kulintang,Gamelan) · Manuscript
+- **Power:** Food , Home & Daily Life · Nature’s Power Adaption & Healing · Science,Technology & Innovation · Belief,Rituals & Ceremonies · Literature,Mythology & Folklore · Protection from Evil · Memory,Mourning & Ancestry · Performing Arts · Leisure & Games · Ruling , Statecraft & Diplomacy · Law , Justice & Punishment · Status & Identity · Trade & Navigation · Timekeeping & Astronomy
+(คำสะกด "Hraddress/Finail/Pandant/Canon/Adaption" **อยู่ในภาพ** แก้ไม่ได้ → P-429)
+**พฤติกรรม `[D]` D68-5 + `[P]`:** คลิกแถว → **สุ่มไพ่ 1 ใบจากกลุ่มของแถวนั้น** (แถว 1 → Spirit 17 · 2 → Body 14 · 3 → Power 14) · Figma ไม่วาดสถานะ "หลังสุ่ม" → `[P]` เปลี่ยนหลังไพ่ในแถวเป็นหน้าไพ่ที่สุ่ม (flip 0.4 s) · คลิกซ้ำ = สุ่มใหม่ (ไม่ซ้ำใบเดิมติดกัน) · ปุ่ม "download template" รวมไพ่ที่สุ่มไว้ (ดู §11.9) · ไม่มี backend (JS ฝั่งผู้ใช้)
+
+### 11.7 5.3 How BIG? How small? — 7 frame (`Desktop - 1639/1640/1641/1642/1643/1645/1646`) + Section 57 `3509:2454` · seed `pages[how-big-how-small]`
+**โครงเหมือนกันทุก frame:** (1) แบนเนอร์หัว `Frame 114495` [160,150 1120×705] ภาพ `441ed885` (4096×2579 · "How BIG? How small?" + เต่าสีขาว + เส้นชี้ · **เหมือนกันทุกสถานะ — ไม่เปลี่ยนตามชิ้น**) → `howbig/hero-banner.png` · (2) **carousel** [160,905 1120×121] (gap 50 ใต้แบนเนอร์) : ลูกศรซ้าย [160,937 28×57] + **6 ชิ้น** กล่อง **177×121** ที่ x=188/366/543/720/897/1074 (ติดกัน ไม่มี gap · เส้นรอบ 1px `#000`) + ลูกศรขวา [1252,937 28×57] (vector 17×30 `#000`) · (3) ส่วนล่างตามชิ้น (ใต้ carousel ห่าง 50 · y=1076) · (4) Footer · Back
+**6 สถานะ = เลือกชิ้น 1–6; 1639 = ไม่เลือก (default · ส่วนล่างซ่อน)** · ชิ้นที่เลือก = ภาพ **Active** ใน carousel (ภาพลายเส้น `halftone` → ภาพถ่ายสี · Section 57: 6 ชุด × {ปกติ, Active} = **12 ภาพ** `3509:2456…2472` 280×182 ≈ identity → `howbig/carousel-N-normal|active.(png|jpg)`) · hover ชิ้น (Figma `ON_HOVER → CHANGE_TO Active`) → แสดงภาพ Active ชั่วคราว `[N]` · คลิก = เลือกชิ้น (ส่วนล่างเปลี่ยน) `[D]` D68-6 + `[P]`
+| ชิ้น | frame | ไฟล์ 3D `media/src/2026-11-24/3d/` (**จับคู่ด้วยการดูภาพ + ขนาด bbox ของ STL**) | ชื่อใน "Create your own ___ at life-size" `[D]` (ตามชื่อไฟล์ 3D) | ส่วนล่าง |
+|---|---|---|---|---|
+| 1 | 1640 `3509:2283` | `Zoomorphic lime container.stl` (117×37×71) | Zoomorphic lime container | ซ้าย [160,1076 560×426] ภาพ `7f5b5257` (มือถือวัตถุสีเข้ม · FIT/STRETCH) · ขวา [720,1076 560×426] `1dab347e` (3D ขาว FIT) + 2 บรรทัดข้อความ [720,1502 560×55] · **แถบ "สีต่างๆ"** `e2d15b2a` [160,1607 1120×228] FIT (เต่าขาว/น้ำเงิน/แดง — **เฉพาะชิ้น 1**) · footer y=1885 · Back 2079 · เฟรมสูง 2204 |
+| 2 | 1641 `3509:2309` | `Phra Upagutta enshrined in a conch shell.stl` (73×24×28) | Phra Upagutta enshrined in a conch shell | **เว้นว่าง** (Figma = กล่องเทา `#E9E9E9` [160,1076 1120×600] `3509:2334`) `[D]` D68-6 · footer y=1726 · Back 1881 · สูง 2006 |
+| 3 | 1642 `3509:2338` | **ไม่มี STL** | — (ไม่มีชื่อ · alt "Buffalo-shaped Water Container" จาก D68-3/D67-5) | **เว้นว่าง** (กล่องเทา `3509:2363`) |
+| 4 | 1643 `3509:2367` | `Rooster Tin ingots.stl` (77×63×20) | Rooster Tin ingots | ซ้าย `37ff818a` (คนถือ/ชี้) · ขวา `db448b60` (3D ขาว) · footer y=1617 · Back 1835 · สูง 1960 |
+| 5 | 1645 `3509:2395` | `Kalakati.stl` (168×10×53 · ภาพมีไม้บรรทัด 17 cm) | Kalakati | ซ้าย `92e3e5db` (ถ่ายคู่ไม้บรรทัด) · ขวา `9616eda7` (3D ขาว+น้ำเงิน) |
+| 6 | 1646 `3509:2423` | `Quail-shaped silver casket.stl` (55×60×49) | Quail-shaped silver casket | ซ้าย `0f799178` (มือถือ) · ขวา `35fcbff7` (3D ขาว) |
+(ความมั่นใจการจับคู่ทุกชิ้น = สูง: รูปทรง + สัดส่วน bbox สอดคล้องภาพ · ชิ้น 2 ใช้ชื่อไฟล์ + ภาพพระในหอยสังข์ · ชิ้น 3 ภาชนะควาย = ไม่มี STL ตาม D68)
+**ข้อความส่วนล่าง `[N]`:** บรรทัด 1 "Create your own **SINGHA** at life-size" → ใช้ **"Create your own `<ชื่อไฟล์ 3D>` at life-size"** `[D]` (Figma ใส่ SINGHA ซ้ำทุกชิ้น = คัดลอกผิด) Komet **800 20/25** `#000000` center · บรรทัด 2 **"dowload the 3D file for printing here."** (สะกดตาม Figma) Komet 800 20/25 **`#00A7AD`** center (ไม่ขีดเส้นใต้) · gap 5 · = ลิงก์ดาวน์โหลด **STL** `[D]` (Figma ไม่มี hyperlink) · "Dimensions : Height 6.1 cm, Width 8.5 cm" (Komet 600 20/25 `#495057` center ใต้ภาพซ้าย · ชิ้น 4–6) = **ข้อความเดียวกันทุกชิ้น ไม่ตรงภาพ → ไม่ใช้** P-427
+**ไฟล์ภาพล่างที่ดึงแล้ว:** `howbig/piece{1,4,5,6}-bottom-{left,right}-….png` (+ `piece1-bottom-band-colours`) · ภาพบางชิ้นเป็น JPG ต้นฉบับ (carousel 5–6) · ไม่มีภาพล่างของชิ้น 2/3
+
+### 11.8 5.5 Shared Histories — `3509:2170` (Desktop - 1644 · 1440×1432) · seed `pages[shared-histories]`
+| # | ส่วน | node · [x,y w×h] | ค่า |
+|---|---|---|---|
+| 1 | หัวข้อ | `Frame 12683` [160,150 1120×125] pad 40/40 center · H1 `3509:2174` [574,190 293×45] | **"Shared Histories"** Komet **800 36/45** letterSpacing **1.44** (4%) **`#413B2D`** center · ย่อหน้า Lorem `3509:2175` **visible:false → ไม่แสดง** |
+| 2 | กริดโปสการ์ด | `Frame 114472` [160,315 1120×828] gap 50 · แถว `Frame 114471` y=315 · `Frame 114476` y=754 (สูง 389) | **4 คอลัมน์ × 2 แถว** · ช่อง **250×389** gap 40 · x=160/450/740/1030 · ภาพ **250×354** + ลิงก์ "**Dowload**" [84×25] Komet **600 20/25 `#00A7AD` ขีดเส้นใต้** center (gap 10 · สะกดตามต้นฉบับ P-429) · **แสดง 7 ใบ** (ช่องที่ 8 แถว 2 ขวาสุด `3509:2200` opacity 0) → แถว 2 มี 3 ใบชิดซ้าย |
+| 3 | Footer / Back | [160,1183 1120×95] · Back [160,1307] | §11.0 |
+**Download = PDF ตามไฟล์ `[D]` D68-7** → 7 ใบ ↔ `Learning Card A–G.pdf` (A4 portrait 595×842 pt · 2 หน้า · 1.7–3.2 MB · ดาวน์โหลด/เปิด new tab `[P]` ปล่อยให้ browser `download` attr):
+| ใบที่ | node (ภาพ) | ชื่อในภาพ (อ่านจากภาพ) | PDF | หลักฐาน (หน้า 1 ของ PDF) |
+|---|---|---|---|---|
+| 1 | `3509:2179` | The World of Seashells that Travelled the World | **A** | "Shells in Rituals and Religions" |
+| 2 | `3509:2182` | Pawangs: The Rice Gurus | **B** | "Negotiating with the Unseen Spirits in the Forests · Rice, Religion, and Community" |
+| 3 | `3509:2185` | Tin Mine and Animals: The Mining World of Malaya | **C** | "Tin Mine and Animals · The Mining World of Malaya · When Tin Took Animal Form" |
+| 4 | `3509:2188` | Arhat in a Seashell: Phra Upagutta | **D** | "Who is an arhat?" |
+| 5 | `3509:2192` | Maritime Southeast Asia: A World Without Maps | **E** | "The Ocean Is Our Map" |
+| 6 | `3509:2195` | Mahayana Buddhism in Southeast Asia | **F** | "WHEN BUDDHISM TRAVELLED ACROSS THE SEAS" |
+| 7 | `3509:2198` | The Kingfisher Keris of Kelantan & Pattani | **G** | "The Kingfisher Keris of Kelantan" |
+(จับคู่ = ลำดับซ้าย→ขวา · บน→ล่าง ตรง A–G **และ** หัวข้อในภาพตรงกับข้อความ PDF ทุกใบ — ความมั่นใจสูง · ภาพ `sharedhist/learning-card-X-cover.jpg` 7 ไฟล์)
+
+### 11.9 Template A4 (D68-5) — สเปกการวาง
+**ผลลัพธ์:** PNG **A4 แนวนอน 297×210 mm @300dpi = 3508×2480 px** (สร้างฝั่งผู้ใช้ด้วย canvas · ชื่อไฟล์เสนอ `shared-heritage-draw-your-artefact-a4.png` `[P]`) · **ต้นทาง** `media/src/2026-11-24/(A5)draw your artefact.png` **1748×2481** (A5 148×210 mm @300dpi · ตรงกับภาพ Figma `e0269b3c`)
+| ชิ้น | ค่า (px ของผลลัพธ์ 3508×2480) |
+|---|---|
+| A5 ซ้าย | วางที่ x=**6**, y=0 (1748×2481 · ตัดล้น 1px ด้านล่าง) |
+| A5 ขวา | x=**1754**, y=0 |
+| เส้นประตัดกลาง | แนวตั้ง x=**1754** (ตะเข็บ A5 ทั้งสอง) · y 0→2480 · `[P]` เส้น 3 px · dash 24 / gap 16 · `#6C757D` (Figma ไม่ระบุสไตล์ — P-428) |
+| เหตุผล 6px | 2×1748 = 3496 ← A4 3508 เหลือ 12 → ขอบซ้าย/ขวาข้างละ 6 |
+**กล่อง Spirit / Body / Power ในไฟล์ A5 (วัดจากพิกเซลไฟล์จริง · x,y = มุมซ้ายบนของเส้นกล่อง · มุมโค้ง ≈ 45px · เส้น ≈ 2px เทา):**
+| กล่อง | x | y | กว้าง | สูง | ขวา (x+w) | ล่าง (y+h) |
+|---|---|---|---|---|---|---|
+| The Spirit of | **79** | **1751** | **510** | **654** | 589 | 2405 |
+| The Body of | **623** | **1751** | **509** | **654** | 1132 | 2405 |
+| The Power of | **1166** | **1751** | **509** | **654** | 1675 | 2405 |
+(ช่องไฟระหว่างกล่อง 35 · กรอบนอกทั้งใบ x 48–1699 · y 44–2435 หนา 4 · เส้นแบ่ง y=1327 และ y=1629 · ข้อความ "The Spirit/Body/Power of" พิมพ์ที่ y≈1790–1860 ในแต่ละกล่อง · กล่องซ้อนบนโลโก้/ข้อความอื่นไม่ได้ — อยู่ใต้เส้นแบ่ง y=1629)
+**การวางไพ่ `[P]` (ค่า Figma ไม่มี):** ไพ่ 172:250 (0.688) · **contain กึ่งกลางกล่อง padding 20px** → ไพ่ **422×614 px** ที่ offset (43,20) ในกล่อง = A5 ซ้าย: Spirit **(122,1771)** · Body **(666,1771)** · Power **(1209,1771)** (+ 1748 สำหรับ A5 ขวา · +6 offset หน้า → ในผลลัพธ์ A4: ซ้าย x=128/672/1215 · ขวา x=1876/2420/2963 · y=1771) · ไพ่ทับข้อความ "The … of" ที่พิมพ์ (หัวไพ่มีข้อความเดียวกันในภาพอยู่แล้ว) · ไพ่ **ชุดเดียวกันทั้งสองครึ่ง** `[D]` D68-5 · ใช้ภาพไพ่ 913×1310 (ย่อเป็น 422×614) · **ยังไม่สุ่มบางกลุ่ม** → เว้นกล่องว่าง (template เปล่า) `[P]` P-428
+**ลำดับ:** Spirit=ซ้าย Body=กลาง Power=ขวา (ตามกล่องในไฟล์) = แถว 1/2/3 ของเว็บ
+
+### 11.10 ฟิลด์ที่หน้าใช้ (รอบนี้) — ⛔ ไม่แก้ CONTENT-MODEL · เสนอให้ core ยก (หน้าทั้ง 6 เป็น `page` ธรรมดา + ฟิลด์/เนื้อหา · seed `content/seed/pages-1124.json`)
+| หน้า | ฟิลด์ (เสนอชื่อ) | ชนิด | node | ตัวอย่าง |
+|---|---|---|---|---|
+| Museums | `sh_mp_logo_rows` (repeater ต่อแถว → `image` · `name`(alt) · `placeholder`(bool)) · `sh_mp_credits` (แยกกลุ่ม: `heading` + `entries` หรือ WYSIWYG ตัวหนา/ตัวปกติ centered) | repeater · rich text | `3509:2947…2960` · `2961` | โลโก้ 11 + 1 placeholder เทา · "CURATORIAL TEAM…" |
+| Index | `sh_index_heading` · `sh_index_body` (WYSIWYG · ลิงก์ `target=_blank rel=noopener` · ตัวหนา+ขีดเส้นใต้) | text · rich text | `3509:2969/2970` | "Bibliography" · 147 รายการ/59 ลิงก์ |
+| Zone 5 หน้าหลัก | **ใช้ที่มีอยู่** `sh_page_card_<1..3>_link` · `sh_page_history_link` (ใหม่ = 4 ลิงก์) · `_soon` ของการ์ด 1–2 → false | page link | `3509:2124…2137` | การ์ด 1→5.1 · 2→5.2 · 3→5.3 · History→5.5 |
+| 5.1 | `sh_pp_hero` · body (post_content) · `sh_pp_cover_gif` (file) · `sh_pp_cover_poster` · `sh_pp_colors` (gallery 10) | image · file | `3509:2145/2149/2151/2156…2166` | `Passport-fix.gif` · `cover-color-01…10` |
+| 5.2 | `sh_cg_hero` · body · `sh_cg_card_back` · `sh_cg_cards` (repeater 45: `group`∈spirit/body/power · `image` · `label`) · `sh_cg_template_a5` (file) · `sh_cg_download_label` · `sh_cg_hashtag` | repeater · file · text | `3509:2210/2214/2221/2541…/2226/2229/2231` | 45 ใบ · "download template" · "#sharedheritage" |
+| 5.3 | `sh_hb_hero` · `sh_hb_pieces` (repeater 6: `carousel_image` · `carousel_image_active` · `title` (ชื่อชิ้น/ชื่อไฟล์ 3D) · `left_image` · `right_image` · `band_image` · `stl_file` · `link_label`) | repeater | `3509:2456…2472` · `2298…2442` | 6 ชิ้น (ชิ้น 2–3 ภาพล่างว่าง · ชิ้น 3 ไม่มี STL) |
+| 5.5 | body ซ่อน (ไม่ import Lorem นี้) · `sh_sh_cards` (repeater 7: `image` · `title`(alt จากภาพ) · `pdf` · `link_label`="Dowload") | repeater · file | `3509:2179…2198` | 7 ใบ ↔ Learning Card A–G |
+| detail Dragon | `sh_detail_bottom_image` (ภาพกว้าง 1120 ล่างสุดของแผง) | image | `3504:4856` | `dragon-cannon-bottom-1120x602.png` |
+ทุกข้อความ Lorem Ipsum ใส่ตามที่อยู่ใน Figma แล้ว admin แก้ได้ (D10 · D68-8)
