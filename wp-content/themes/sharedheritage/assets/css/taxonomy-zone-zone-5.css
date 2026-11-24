@@ -9,8 +9,8 @@
 .sh-z5 {
 	--sh-z5-gap: 25px;           /* Frame 114484 itemSpacing */
 	--sh-zbar-gap: var(--sh-z5-gap);
-	--sh-z5-back-gap: 110px;     /* History bottom y=1855.3 → Back y=1965 */
-	--sh-z5-bottom: 75px;        /* Back bottom y=2015 → page end y=2090 */
+	--sh-z5-back-gap: 68px;      /* §11.4: Footer bottom y=1975 → Back y=2043 */
+	--sh-z5-bottom: 75px;        /* Back bottom y=2093 → page end y=2168 */
 	--sh-zbar-strip: 840px;      /* mobile: bar image width (labels ≈ 15px) */
 }
 
@@ -169,7 +169,8 @@ a.sh-z5__card-box:focus-visible {
 	}
 }
 
-a.sh-z5__card-box:focus-visible .sh-z5__card__img--hover {
+a.sh-z5__card-box:focus-visible .sh-z5__card__img--hover,
+.sh-z5__history-link:focus-visible .sh-z5__history__img--hover {
 	opacity: 1;
 }
 
@@ -224,6 +225,23 @@ a.sh-z5__card-box:focus-visible .sh-z5__card__img--hover {
 	aspect-ratio: 1120 / 453;
 	margin-top: var(--sh-z5-gap);
 	overflow: hidden;
+}
+
+/* D68(3): History links to 5.5 — the link fills the panel. */
+.sh-z5__history-link {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+.sh-z5__history-link:focus-visible {
+	outline: 2px solid var(--sh-color-neutral-800);
+	outline-offset: -2px;
+}
+
+/* ---- Footer logos in the flow (§11.4 Footer [160,1880 1120×95], 25 under History) — row styles: base.css .sh-footer__row ---- */
+.sh-z5__footer {
+	margin-top: var(--sh-z5-gap);
 }
 
 /* ---- Back + page end ---- */
