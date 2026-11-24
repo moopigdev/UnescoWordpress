@@ -379,3 +379,5 @@ dev/reviewer จดที่นี่แทนการทำเพิ่มห�
 - 2026-11-19 [reviewer footerfit-1119 r1] no-JS desktop หน้า slide สัตว์ (เช่น naga): เนื้อหาชิ้น 1 ต่ำกว่าแถวโลโก้ footer (base −64 → branch −53) เพราะ fallback --stage-h 779 ไม่รู้ความสูงจริงของชิ้น · มีเดิม
 - 2026-11-19 [reviewer slidecard-1119 r1] attachment ว่างเดิม (key asset:slide-84b02bb48f6f-516ccad5 · badau-card.webp 360 B) คงไว้ใน media library prod โดยตั้งใจ · เจ้าของ/UNESCO ลบเองได้หลังยืนยัน /timeline/hornbill/ ชิ้น 7
 - 2026-11-19 [reviewer slidecard-1119 r1] refresh 2026-11-19-badau-card: ถ้า sh_thumbnail ว่าง ข้อความ kept_admin เขียนว่า "site attachment 0 is not the one…" — พฤติกรรมถูก แต่ถ้อยคำอาจทำให้คนอ่านรายงาน prod งง
+- 2026-11-24 [reviewer media1124 r1] manifest drive-1124 ไฟล์ดาวน์โหลด 4 ไฟล์ (STL 3 + learning-card-a.pdf) ขนาดเกิน limit_bytes 3,000,000 แต่ตั้ง within_limit:true · ยังไม่มีโค้ดอ่านฟิลด์นี้
+- 2026-11-24 [reviewer media1124 r1] zone5/passport-fix.webp (ฟิลด์ `alt`) ไม่อยู่ในรายการของ scripts/import/bundle-files.php (อ่านแค่ out/poster/fallback) ถ้า wp-dev จะใช้ animated WebP ต้องให้ deploy รวมฟิลด์ alt ด้วย
