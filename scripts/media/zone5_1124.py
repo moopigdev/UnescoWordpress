@@ -23,9 +23,9 @@ MEDIA_ROOT = os.path.dirname(OUT)
 PREFIX = "drive-1124/"
 SOURCE = "drive-2026-11-24"
 
-# (ไฟล์ต้นฉบับ, object_slug ใน content/seed/objects.json, trail_slug, out slug, key ของ entry เดิมที่ถูกแทน)
+# (ไฟล์ต้นฉบับ, object_slug ใน content/seed/objects.json (Sulang = None โดยตั้งใจ: ผูก rooster ผ่าน replaces_key ไม่ใช่ object_slug — ดู MEDIA.md), trail_slug, out slug, key ของ entry เดิมที่ถูกแทน)
 VIDEOS = [
-    ("Sulang.webM.webm", "sulang", "rooster", "sulang-1124", "drive-1117/Chicken&Rooster/Sulang.webm"),
+    ("Sulang.webM.webm", None, "rooster", "sulang-1124", "drive-1117/Chicken&Rooster/Sulang.webm"),
     ("Buffalo(Buffalo-shaped Water Container).webm", "buffalo-shaped-water-container", "buffalo",
      "buffalo-shaped-water-container-1124", "drive-1117/Buffalo/Buffalo-shaped water container.webm"),
 ]

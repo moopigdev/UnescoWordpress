@@ -6633,7 +6633,7 @@
       "key_normalized": "drive-1124/Sulang.webM.webm",
       "trail": "Chicken&Rooster",
       "trail_slug": "rooster",
-      "object_slug": "sulang",
+      "object_slug": null,
       "source": "drive-2026-11-24",
       "kind": "video",
       "usage": "object-hero",
