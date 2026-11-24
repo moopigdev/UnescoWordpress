@@ -9,7 +9,8 @@
   "figma_lastModified": "2026-11-24T07:11:37Z",
   "assets_dir": "design/assets/pages-1124/",
   "note": "ข้อความคัดลอกตรงจาก Figma (รวมคำสะกดผิดต้นฉบับ เช่น \"dowload\") · Lorem Ipsum ใส่ตามนั้น admin แก้ได้ (D68-8) · ไฟล์ภาพทั้งหมดอยู่ใน design/assets/pages-1124/ (ไม่ commit) สร้างด้วย design/tools/build-pages1124.py · ไฟล์ media (gif/STL/PDF/A5 png) อยู่ใน media/src/2026-11-24/ — อ้างชื่อไฟล์ ไม่คัดลอก",
-  "media_dir": "media/src/2026-11-24/"
+  "media_dir": "media/src/2026-11-24/",
+  "media_manifest": "content/media-manifest.json — entries drive-1124/* (encode ผลที่ media/out/zone5/ · D68) · ฟิลด์ *_manifest_key คู่กับ path media/src"
  },
  "museums_partnership": {
   "node": "3509:2932",
@@ -1484,7 +1485,9 @@
     "gif_loop": "infinite",
     "fit": "contain (FIT) กึ่งกลางกรอบ — gif สูง 384 กว้าง ≈272",
     "static_fallback": "design/assets/pages-1124/passport/cover-static-brown.png",
-    "static_fallback_note": "ภาพนิ่งเดิมใน Figma (ปกสีน้ำตาล · fill 20c3b70d) — ใช้เป็น poster/fallback เมื่อปิด animation (prefers-reduced-motion)"
+    "static_fallback_note": "ภาพนิ่งเดิมใน Figma (ปกสีน้ำตาล · fill 20c3b70d) — ใช้เป็น poster/fallback เมื่อปิด animation (prefers-reduced-motion)",
+    "gif_file_manifest_key": "drive-1124/Passport-fix.gif",
+    "gif_manifest_key": "drive-1124/Passport-fix.gif"
    },
    "designer_note_not_displayed": {
     "node": "3509:2153",
@@ -1683,7 +1686,9 @@
      852
     ],
     "file": "media/src/2026-11-24/(A5)draw your artefact.png",
-    "note": "ภาพเดียวกับไฟล์ (A5) 1748×2481 (fill e0269b3c) แสดง 600×852"
+    "note": "ภาพเดียวกับไฟล์ (A5) 1748×2481 (fill e0269b3c) แสดง 600×852",
+    "file_manifest_key": "drive-1124/(A5)draw your artefact.png",
+    "manifest_key": "drive-1124/(A5)draw your artefact.png"
    },
    "hashtag": {
     "node": "3509:2231",
@@ -2609,7 +2614,8 @@
       "href": "media/src/2026-11-24/3d/Zoomorphic lime container.stl",
       "figma_node": "3509:2303",
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
-     }
+     },
+     "stl_manifest_key": "drive-1124/3d/Zoomorphic lime container.stl"
     },
     {
      "n": 2,
@@ -2643,7 +2649,8 @@
       "href": "media/src/2026-11-24/3d/Phra Upagutta enshrined in a conch shell.stl",
       "figma_node": null,
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
-     }
+     },
+     "stl_manifest_key": "drive-1124/3d/Phra Upagutta enshrined in a conch shell.stl"
     },
     {
      "n": 3,
@@ -2737,7 +2744,8 @@
       "href": "media/src/2026-11-24/3d/Rooster Tin ingots.stl",
       "figma_node": "3509:2389",
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
-     }
+     },
+     "stl_manifest_key": "drive-1124/3d/Rooster Tin ingots.stl"
     },
     {
      "n": 5,
@@ -2796,7 +2804,8 @@
       "href": "media/src/2026-11-24/3d/Kalakati.stl",
       "figma_node": "3509:2417",
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
-     }
+     },
+     "stl_manifest_key": "drive-1124/3d/Kalakati.stl"
     },
     {
      "n": 6,
@@ -2855,7 +2864,8 @@
       "href": "media/src/2026-11-24/3d/Quail-shaped silver casket.stl",
       "figma_node": "3509:2445",
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
-     }
+     },
+     "stl_manifest_key": "drive-1124/3d/Quail-shaped silver casket.stl"
     }
    ],
    "state_geometry": {
@@ -2976,7 +2986,9 @@
      "pairing_basis": "ลำดับ + หัวข้อ PDF (ข้อความหน้าแรก)",
      "pairing_confidence": "high",
      "link_text": "Dowload",
-     "link_href": "media/src/2026-11-24/postcards/Learning Card A.pdf"
+     "link_href": "media/src/2026-11-24/postcards/Learning Card A.pdf",
+     "pdf_manifest_key": "drive-1124/postcards/Learning Card A.pdf",
+     "link_href_manifest_key": "drive-1124/postcards/Learning Card A.pdf"
     },
     {
      "n": 2,
@@ -2991,7 +3003,9 @@
      "pairing_basis": "ลำดับ + หัวข้อ PDF (ข้อความหน้าแรก)",
      "pairing_confidence": "high",
      "link_text": "Dowload",
-     "link_href": "media/src/2026-11-24/postcards/Learning Card B.pdf"
+     "link_href": "media/src/2026-11-24/postcards/Learning Card B.pdf",
+     "pdf_manifest_key": "drive-1124/postcards/Learning Card B.pdf",
+     "link_href_manifest_key": "drive-1124/postcards/Learning Card B.pdf"
     },
     {
      "n": 3,
@@ -3006,7 +3020,9 @@
      "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
      "pairing_confidence": "high",
      "link_text": "Dowload",
-     "link_href": "media/src/2026-11-24/postcards/Learning Card C.pdf"
+     "link_href": "media/src/2026-11-24/postcards/Learning Card C.pdf",
+     "pdf_manifest_key": "drive-1124/postcards/Learning Card C.pdf",
+     "link_href_manifest_key": "drive-1124/postcards/Learning Card C.pdf"
     },
     {
      "n": 4,
@@ -3021,7 +3037,9 @@
      "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
      "pairing_confidence": "high",
      "link_text": "Dowload",
-     "link_href": "media/src/2026-11-24/postcards/Learning Card D.pdf"
+     "link_href": "media/src/2026-11-24/postcards/Learning Card D.pdf",
+     "pdf_manifest_key": "drive-1124/postcards/Learning Card D.pdf",
+     "link_href_manifest_key": "drive-1124/postcards/Learning Card D.pdf"
     },
     {
      "n": 5,
@@ -3036,7 +3054,9 @@
      "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
      "pairing_confidence": "high",
      "link_text": "Dowload",
-     "link_href": "media/src/2026-11-24/postcards/Learning Card E.pdf"
+     "link_href": "media/src/2026-11-24/postcards/Learning Card E.pdf",
+     "pdf_manifest_key": "drive-1124/postcards/Learning Card E.pdf",
+     "link_href_manifest_key": "drive-1124/postcards/Learning Card E.pdf"
     },
     {
      "n": 6,
@@ -3051,7 +3071,9 @@
      "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
      "pairing_confidence": "high",
      "link_text": "Dowload",
-     "link_href": "media/src/2026-11-24/postcards/Learning Card F.pdf"
+     "link_href": "media/src/2026-11-24/postcards/Learning Card F.pdf",
+     "pdf_manifest_key": "drive-1124/postcards/Learning Card F.pdf",
+     "link_href_manifest_key": "drive-1124/postcards/Learning Card F.pdf"
     },
     {
      "n": 7,
@@ -3066,7 +3088,9 @@
      "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
      "pairing_confidence": "high",
      "link_text": "Dowload",
-     "link_href": "media/src/2026-11-24/postcards/Learning Card G.pdf"
+     "link_href": "media/src/2026-11-24/postcards/Learning Card G.pdf",
+     "pdf_manifest_key": "drive-1124/postcards/Learning Card G.pdf",
+     "link_href_manifest_key": "drive-1124/postcards/Learning Card G.pdf"
     }
    ]
   }
@@ -3093,7 +3117,9 @@
     2481
    ],
    "dpi_basis": "A5 148×210 mm @300dpi = 1748×2480",
-   "figma_preview": "3509:2229 (e0269b3c) = ไฟล์เดียวกัน"
+   "figma_preview": "3509:2229 (e0269b3c) = ไฟล์เดียวกัน",
+   "file_manifest_key": "drive-1124/(A5)draw your artefact.png",
+   "manifest_key": "drive-1124/(A5)draw your artefact.png"
   },
   "layout": {
    "left_a5_x": 6,
@@ -3289,11 +3315,11 @@
     "zone4_slide": {
      "node": "3472:3308",
      "name": "Serpent & Naga 12 (Flintlock Firearm)",
-     "status": "ยังอยู่ใน Section 55 (Page : Detail Zone4 ALL) — Figma ไม่ได้ลบ · timeline-slides.json naga items[11] (order 12)",
-     "pending": "P-426"
+     "status": "คงไว้ตาม D69 (ยังอยู่ใน Figma Section 55) · timeline-slides.json naga items[11] ไม่แตะ",
+     "pending": "ปิดตาม D69 — คงไว้ ไม่ลบ"
     },
     "media": "hero_video_by_trail.naga = Serpent/Flintlock Firearm.webm เลิกใช้ (ไฟล์ media-dev)",
-    "pending_scope": "P-424 (ลบเฉพาะตัวแปร naga · dragon คง)"
+    "pending_scope": "ปิดตาม D69"
    },
    {
     "id": "D67-6",
@@ -3330,12 +3356,11 @@
   ]
  },
  "pending_refs": {
-  "P-424": "D67-3 ขอบเขตการลบ flintlock",
   "P-425": "Museums: ไม่มี H1 + โลโก้เทา",
-  "P-426": "Zone 4 slide Serpent&Naga 12 ยังอยู่ใน Figma",
   "P-427": "How BIG: Dimensions ซ้ำ/ผิด",
   "P-428": "Template A4: เส้นตัด/ไพ่/ไม่ได้สุ่ม",
   "P-429": "คำสะกด Dowload/dowload + ตัวสะกดในภาพไพ่",
-  "P-430": "interaction ที่ Figma ไม่วาด (Back · carousel · ผลสุ่ม)"
+  "P-431": "interaction ที่ Figma ไม่วาด (Back · carousel · ผลสุ่ม)",
+  "P-424/P-426": "ปิดตาม D69 (ลบเฉพาะ naga · slide Zone 4 คงไว้)"
  }
 }
