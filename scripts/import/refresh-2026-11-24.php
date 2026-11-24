@@ -26,7 +26,8 @@
  *   switched off only together with a link the step set or that already is the D68 page · card 4 untouched (D68(3)).
  *   A page that is not on the site yet = the step is not recorded as done (no warning) and runs again on the next import.
  *
- * Bundle: sh_import_1124_files() lists the two new design/assets files (pages-1124/d67/) for bundle-files.php.
+ * Bundle: sh_import_1124_files() lists the two new design/assets files (pages-1124/d67/) + the images of the 6 new pages
+ * (step 2026-11-24-pages of pages1124 · P-440 · sh_import_pages1124_images()) for bundle-files.php.
  *
  * @package sharedheritage-core
  */
@@ -114,6 +115,96 @@ function sh_import_1124_images( array $p ): array {
 }
 
 /**
+ * The design/assets images step 2026-11-24-pages (pages1124 · content-2026-11-24-pages.php sh_p1124_import_run()) reads from
+ * pages-1124.json — same fields, same web spec (null = copied as is) · P-440. Keep in step with that function.
+ *
+ * @param array<string, mixed> $p pages-1124.json.
+ * @return array<int, array{value:string,spec:array<string,mixed>|null}>
+ */
+function sh_import_pages1124_images( array $p ): array {
+	$out  = array();
+	$add  = static function ( $value, ?array $spec ) use ( &$out ): void {
+		if ( is_string( $value ) && '' !== trim( $value ) ) {
+			$out[] = array(
+				'value' => trim( $value ),
+				'spec'  => $spec,
+			);
+		}
+	};
+	$page = static function ( string $key ) use ( $p ): array {
+		foreach ( (array) ( $p['pages'] ?? array() ) as $pg ) {
+			if ( is_array( $pg ) && ( $pg['key'] ?? '' ) === $key ) {
+				return $pg;
+			}
+		}
+		return array();
+	};
+	foreach ( (array) ( $p['museums_partnership']['logo_rows'] ?? array() ) as $row ) {
+		if ( ! is_array( $row ) || ! is_array( $row['items'] ?? null ) || (int) ( $row['row'] ?? 0 ) < 2 ) {
+			continue; // Row 1 = the footer logos (Settings).
+		}
+		foreach ( $row['items'] as $it ) {
+			if ( is_array( $it ) && empty( $it['placeholder'] ) ) {
+				$add( $it['file'] ?? null, null );
+			}
+		}
+	}
+	$pg = $page( 'museum-passport' );
+	$add( $pg['hero_banner']['file'] ?? null, sh_import_spec( 1120, 585 ) );
+	$add( $pg['cover_slot']['static_fallback'] ?? null, sh_import_spec( 272, 384 ) );
+	foreach ( (array) ( $pg['cover_colors'] ?? array() ) as $c ) {
+		$add( is_array( $c ) ? ( $c['file'] ?? null ) : null, null );
+	}
+	$pg = $page( 'card-and-art-game' );
+	$add( $pg['hero_banner']['file'] ?? null, sh_import_spec( 1120, 499 ) );
+	$add( $pg['row_geometry']['card_back']['file'] ?? null, sh_import_spec( 172, 250 ) );
+	foreach ( (array) ( $pg['cards'] ?? array() ) as $c ) {
+		$add( is_array( $c ) ? ( $c['file'] ?? null ) : null, null );
+	}
+	$pg = $page( 'how-big-how-small' );
+	$add( $pg['hero_banner']['file'] ?? null, sh_import_spec( 1120, 705 ) );
+	foreach ( (array) ( $pg['pieces'] ?? array() ) as $pc ) {
+		if ( ! is_array( $pc ) ) {
+			continue;
+		}
+		$add( $pc['carousel_normal']['file'] ?? null, sh_import_spec( 177, 121 ) );
+		$add( $pc['carousel_active']['file'] ?? null, sh_import_spec( 177, 121 ) );
+		if ( ! empty( $pc['bottom'] ) && is_array( $pc['bottom'] ) ) {
+			$add( $pc['bottom']['left']['file'] ?? null, sh_import_spec( 560, 426 ) );
+			$add( $pc['bottom']['right']['file'] ?? null, sh_import_spec( 560, 426 ) );
+			$add( $pc['bottom']['band']['file'] ?? null, sh_import_spec( 1120, 228 ) );
+		}
+	}
+	$pg = $page( 'shared-histories' );
+	foreach ( (array) ( $pg['postcards'] ?? array() ) as $c ) {
+		$add( is_array( $c ) ? ( $c['image'] ?? null ) : null, sh_import_spec( 250, 354 ) );
+	}
+	return $out;
+}
+
+/**
+ * A pages-1124 file value ("design/assets/pages-1124/<sub>/<file>") as a path under design/assets · '' when unsafe / not there.
+ * Sub-folders = sh_import_pages1124_subdirs() (the same list deploy.sh accepts).
+ *
+ * @param mixed  $value Seed value.
+ * @param string $dir   design/assets directory.
+ */
+function sh_import_pages1124_file( $value, string $dir ): string {
+	$v    = is_string( $value ) ? trim( $value ) : '';
+	$v    = str_starts_with( $v, 'design/assets/' ) ? substr( $v, strlen( 'design/assets/' ) ) : $v;
+	$name = basename( $v );
+	if ( ! in_array( dirname( $v ), sh_import_pages1124_subdirs(), true ) || '' === $name || '.' === $name[0] || ! preg_match( '/^[A-Za-z0-9._-]+$/', $name ) ) {
+		return '';
+	}
+	return is_file( $dir . '/' . $v ) ? $v : '';
+}
+
+/** Folders under design/assets of the 2026-11-24 pages (deploy.sh accepts one file level under each). */
+function sh_import_pages1124_subdirs(): array {
+	return array( 'pages-1124/museums', 'pages-1124/passport', 'pages-1124/cardgame', 'pages-1124/cardgame/cards', 'pages-1124/howbig', 'pages-1124/sharedhist' );
+}
+
+/**
  * Bundle list (CLI · bundle-files.php): file under design/assets => box "WxH" (2× display) · missing = labels.
  *
  * @param array<string, mixed> $p   pages-1124.json.
@@ -132,6 +223,23 @@ function sh_import_1124_files( array $p, string $dir ): array {
 			continue;
 		}
 		$out['refs'][ $file ] = implode( 'x', sh_web_image_bundle_box( $im['spec'] ) );
+	}
+	// P-440: the images of the 6 new pages (step 2026-11-24-pages). One file with two uses: the larger box · no spec = as is.
+	foreach ( sh_import_pages1124_images( $p ) as $im ) {
+		$file = sh_import_pages1124_file( $im['value'], $dir );
+		if ( '' === $file ) {
+			$out['missing'][] = "1124 pages: {$im['value']}";
+			continue;
+		}
+		$box = null === $im['spec'] ? '' : implode( 'x', sh_web_image_bundle_box( $im['spec'] ) );
+		if ( isset( $out['refs'][ $file ] ) && ( '' === $out['refs'][ $file ] || '' === $box ) ) {
+			$box = '';
+		} elseif ( isset( $out['refs'][ $file ] ) ) {
+			$a   = explode( 'x', $out['refs'][ $file ] );
+			$b   = explode( 'x', $box );
+			$box = max( (int) $a[0], (int) $b[0] ) . 'x' . max( (int) $a[1], (int) $b[1] );
+		}
+		$out['refs'][ $file ] = $box;
 	}
 	return $out;
 }

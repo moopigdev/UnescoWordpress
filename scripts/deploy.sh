@@ -149,8 +149,10 @@ if [ "$IMPORT" != 0 ]; then
         # sub-folder ที่ยอม = รายชื่อตายตัว (refs.php sh_import_asset_subdirs() + lineart/ ของ timeline · P-164) · ชื่อไฟล์ชั้นเดียวใต้ folder นั้น
         case "$f" in
           .*|*/.*|*..*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
-          lineart/*/*|zone-banners-2026-11/*/*|zone4-animals/*/*|zone5/*/*|objects-1117/*/*|pages-1117/fills/*/*|pages-1117/guides/*/*|pages-1117/intro-icons/*/*|pages-1124/d67/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
-          lineart/?*|zone-banners-2026-11/?*|zone4-animals/?*|zone5/?*|objects-1117/?*|pages-1117/fills/?*|pages-1117/guides/?*|pages-1117/intro-icons/?*|pages-1124/d67/?*) ;;   # pages-1124/d67 = core1124 D67 (refresh-2026-11-24.php)
+          pages-1124/cardgame/cards/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
+          pages-1124/cardgame/cards/?*) ;;   # ไพ่ 45 ใบ (pages1124 · P-440)
+          lineart/*/*|zone-banners-2026-11/*/*|zone4-animals/*/*|zone5/*/*|objects-1117/*/*|pages-1117/fills/*/*|pages-1117/guides/*/*|pages-1117/intro-icons/*/*|pages-1124/d67/*/*|pages-1124/museums/*/*|pages-1124/passport/*/*|pages-1124/cardgame/*/*|pages-1124/howbig/*/*|pages-1124/sharedhist/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
+          lineart/?*|zone-banners-2026-11/?*|zone4-animals/?*|zone5/?*|objects-1117/?*|pages-1117/fills/?*|pages-1117/guides/?*|pages-1117/intro-icons/?*|pages-1124/d67/?*|pages-1124/museums/?*|pages-1124/passport/?*|pages-1124/cardgame/?*|pages-1124/howbig/?*|pages-1124/sharedhist/?*) ;;   # pages-1124 = core1124 D67 + หน้า D68 (refresh-2026-11-24.php sh_import_1124_files · P-440)
           */*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
         esac
         [ -f "$ASSETS/$f" ] || sh_die "ไม่พบ $ASSETS/$f"
