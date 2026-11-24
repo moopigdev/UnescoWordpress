@@ -197,6 +197,28 @@
 	margin-top: calc(var(--sh-d-back-gap, 22) * var(--sh-d-u));
 }
 
+/* D67(6) bottom image (DESIGN-SPEC §11.1 D67-6): [160,y 1120×602] · 40 under the text column · Back 48 under it. */
+.sh-detail__bottom {
+	width: calc(1120 * var(--sh-d-u));
+	margin: calc(40 * var(--sh-d-u)) 0 0;
+}
+
+.sh-detail__bottom-img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.sh-detail__panel--bottom .sh-detail__back {
+	margin-top: calc(48 * var(--sh-d-u));
+}
+
+/* The frame with the bottom image (1113:1812 · 1440×3133) hugs the text column (1324 = its content) — the min-height of the
+   layout's older frame (text_col 1348) would push the image 24 lower. */
+.sh-detail__panel--bottom .sh-detail__text {
+	min-height: 0;
+}
+
 .sh-detail__panel--dark .sh-detail__back:not(:hover):not(:focus-visible) {
 	background: color-mix(in srgb, var(--sh-color-white) 10%, transparent); /* Button Back fill #FFFFFF@10% (964:2114) */
 }
@@ -355,7 +377,13 @@
 		margin-top: var(--sh-space-30);
 	}
 
-	.sh-detail__back {
+	.sh-detail__back,
+	.sh-detail__panel--bottom .sh-detail__back {
+		margin-top: var(--sh-space-30);
+	}
+
+	.sh-detail__bottom {
+		width: 100%;
 		margin-top: var(--sh-space-30);
 	}
 }

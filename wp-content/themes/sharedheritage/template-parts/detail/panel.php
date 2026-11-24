@@ -124,11 +124,17 @@ foreach ( $sh_vars as $sh_var => $sh_val ) {
 	$sh_style .= $sh_var . ':' . $sh_val . ';';
 }
 
+// D67(6): one wide image under the columns, above Back (sh_detail_bottom_image · DESIGN-SPEC §11.1 D67-6: 1120 wide ·
+// 40 under the text column · Back 48 under it). Object field (every trail version shows it) · empty = none.
+$sh_bottom = absint( sh_get( 'sh_detail_bottom_image', $sh_id ) );
+$sh_bottom = $sh_bottom && wp_attachment_is_image( $sh_bottom ) ? $sh_bottom : 0;
+
 $sh_panel_cls = 'sh-detail__panel'
 	. ( '' !== $sh_panel_bg ? ' sh-detail__panel--fill' : '' )
 	. ( $sh_dark ? ' sh-detail__panel--dark' : '' )
 	. ( $sh_two_cols ? ' sh-detail__panel--cols' : '' )
-	. ( (int) ( $sh_geo['text_nodes'] ?? 0 ) > 1 ? ' sh-detail__panel--meta-lg' : '' );
+	. ( (int) ( $sh_geo['text_nodes'] ?? 0 ) > 1 ? ' sh-detail__panel--meta-lg' : '' )
+	. ( $sh_bottom ? ' sh-detail__panel--bottom' : '' );
 
 // Back: history back (base.js) when the visitor came from this site — i.e. from the trail they clicked, also for an
 // object that sits in several trails; fallback href = the object's main trail (the one that is not listed in its
@@ -194,6 +200,24 @@ if ( '' !== $sh_from ) {
 			}
 			?>
 		</div>
+
+		<?php if ( $sh_bottom ) : ?>
+			<figure class="sh-detail__bottom">
+				<?php
+				echo wp_get_attachment_image( // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core escapes.
+					$sh_bottom,
+					'full',
+					false,
+					array(
+						'class'    => 'sh-detail__bottom-img',
+						'loading'  => 'lazy',
+						'decoding' => 'async',
+						'sizes'    => '(min-width: 1440px) 1120px, (min-width: 1024px) 78vw, 100vw',
+					)
+				);
+				?>
+			</figure>
+		<?php endif; ?>
 
 		<?php
 		get_template_part(

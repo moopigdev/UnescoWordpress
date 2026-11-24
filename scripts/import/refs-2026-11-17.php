@@ -511,13 +511,44 @@ function sh_import_spec_logo_header( array $seed ): array {
 }
 
 /**
- * Manifest entry by key (media-1117: "drive-1117/<path>" · "intro-1117/<path>") or null.
+ * Manifest entry by key (media-1117: "drive-1117/<path>" · "intro-1117/<path>") or null. An entry whose `replaces_key` is
+ * that key (media1124 · D67(4): "drive-1124/Sulang.webM.webm" replaces "drive-1117/Chicken&Rooster/Sulang.webm") wins over
+ * the entry itself — the newer file is the one in use; the old entry stays in the manifest (and in the bundle) so a site that
+ * still holds the old attachment is recognised by the refresh step (sh_import_manifest_by_key_raw()). Chains are followed.
  *
  * @param array<string, mixed> $manifest content/media-manifest.json.
  * @param string               $key      Key.
  * @return array<string, mixed>|null
  */
 function sh_import_manifest_by_key( array $manifest, string $key ): ?array {
+	$entry = sh_import_manifest_by_key_raw( $manifest, $key );
+	$seen  = array( $key => true );
+	for ( $i = 0; $i < 8; $i++ ) {
+		$next = null;
+		foreach ( (array) ( isset( $manifest['files'] ) ? $manifest['files'] : array() ) as $f ) {
+			if ( is_array( $f ) && isset( $f['replaces_key'], $f['key'] ) && $f['replaces_key'] === $key && ! isset( $seen[ (string) $f['key'] ] ) ) {
+				$next = $f;
+				break;
+			}
+		}
+		if ( null === $next ) {
+			break;
+		}
+		$entry = $next;
+		$key   = (string) $next['key'];
+		$seen[ $key ] = true;
+	}
+	return $entry;
+}
+
+/**
+ * Manifest entry with exactly this key (`replaces_key` not followed) or null.
+ *
+ * @param array<string, mixed> $manifest content/media-manifest.json.
+ * @param string               $key      Key.
+ * @return array<string, mixed>|null
+ */
+function sh_import_manifest_by_key_raw( array $manifest, string $key ): ?array {
 	foreach ( (array) ( isset( $manifest['files'] ) ? $manifest['files'] : array() ) as $f ) {
 		if ( is_array( $f ) && isset( $f['key'] ) && ( $f['key'] === $key || ( isset( $f['key_normalized'] ) && $f['key_normalized'] === $key ) ) ) {
 			return $f;
