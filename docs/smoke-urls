@@ -105,3 +105,9 @@
 /card-and-art-game/
 /how-big-how-small/
 /shared-histories/
+# core1124 (D67 · D69): Serpent flintlock removed (a forged/old ?sh_trail=naga = the Dragon look) · Sulang rooster WebM · Buffalo WebM · Cannon bottom image
+/object/flintlock-firearm/?sh_trail=naga
+/object/sulang/?sh_trail=rooster
+/object/sulang/?sh_trail=hornbill
+/object/buffalo-shaped-water-container/
+/object/bedil-cannon-with-dragon-motif/
