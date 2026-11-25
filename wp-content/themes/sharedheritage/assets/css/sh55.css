@@ -28,7 +28,7 @@ html:has(body.sh55-page) { scroll-padding-top: 88px; }
 }
 
 .sh55 :focus-visible { outline: 3px solid var(--sh55-ink); outline-offset: 3px; }
-.sh55 [id] { scroll-margin-top: 88px; }
+.sh55 [id] { scroll-margin-top: calc(88px + var(--wp-admin--admin-bar--height, 0px)); }
 :where(.sh55) img { display: block; max-width: 100%; height: auto; }
 
 .sh55-wrap {
@@ -69,7 +69,7 @@ html:has(body.sh55-page) { scroll-padding-top: 88px; }
 /* ---- Sticky section menu (§13.3) ---- */
 .sh55-menu {
 	position: sticky;
-	top: 0;
+	top: var(--wp-admin--admin-bar--height, 0px);
 	z-index: 20;
 	height: 48px;
 	background: var(--sh-color-white);
@@ -243,6 +243,8 @@ html:has(body.sh55-page) { scroll-padding-top: 88px; }
 .sh55-quote figcaption { margin-top: 12px; font: var(--sh-fw-komet-regular) 16px/22px var(--sh-font-komet); color: var(--sh-color-neutral-600); }
 .sh55-text--project { margin-top: 60px; }
 .sh55-text--project > .sh55-h3 { margin-bottom: 20px; }
+.sh55-text--project p + .sh55-h4--lg { margin-top: 30px; } /* Official Endorsements (§13.5: 20/25 sub-heading) */
+.sh55-text--project .sh55-h4--lg + p { margin-top: 12px; }
 .sh55-text .sh55-h4--lg { margin-bottom: 0; }
 
 .sh55-link {

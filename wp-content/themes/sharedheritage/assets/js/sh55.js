@@ -66,6 +66,21 @@
 			}
 		}
 	} );
+	menu.addEventListener( 'focusin', function ( ev ) { // keyboard / click back into an item re-opens its drop-down
+		var item = ev.target.closest ? ev.target.closest( '.sh55-menu__item--has-sub' ) : null;
+		if ( item && ev.target !== item.querySelector( '.sh55-menu__link' ) ) {
+			item.classList.remove( 'is-closed' );
+		}
+	} );
+	menu.addEventListener( 'keydown', function ( ev ) {
+		if ( 'Escape' === ev.key ) {
+			return;
+		}
+		var item = ev.target.closest ? ev.target.closest( '.sh55-menu__item--has-sub' ) : null;
+		if ( item && ( 'ArrowDown' === ev.key || 'Enter' === ev.key || ' ' === ev.key ) ) {
+			item.classList.remove( 'is-closed' );
+		}
+	} );
 	menu.addEventListener( 'mouseleave', function () {
 		Array.prototype.forEach.call( menu.querySelectorAll( '.is-closed' ), function ( i ) {
 			i.classList.remove( 'is-closed' );

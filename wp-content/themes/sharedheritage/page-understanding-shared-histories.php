@@ -120,7 +120,7 @@ foreach ( $sh_units as $sh_n => $sh_u ) {
 					</figure>
 				<?php endif; ?>
 				<?php echo $sh_ps( sh55_p( $sh_id, 'project_body' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
-				<?php if ( '' !== sh55_t( $sh_id, 'endorse_h' ) ) : ?><h4 class="sh55-h4"><?php echo esc_html( sh55_t( $sh_id, 'endorse_h' ) ); ?></h4><?php endif; ?>
+				<?php if ( '' !== sh55_t( $sh_id, 'endorse_h' ) ) : ?><h4 class="sh55-h4 sh55-h4--lg"><?php echo esc_html( sh55_t( $sh_id, 'endorse_h' ) ); ?></h4><?php endif; ?>
 				<?php echo $sh_ps( sh55_p( $sh_id, 'endorse_text' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 				<?php echo $sh_li( sh55_lines( $sh_id, 'endorse_items' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 			</div>
