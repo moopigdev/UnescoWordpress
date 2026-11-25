@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # media1125 (D75): WebM ใหม่ของ Dragon-shaped incense tray (trail Dragon) -> media/out/objects-1125/dragon + entry `drive-1125/*` ใน content/media-manifest.json
-# ใช้: bash scripts/media/encode-1125.sh   env: FORCE=1 LIMIT_BYTES
+# ใช้: bash scripts/media/encode-1125-dragon.sh   env: FORCE=1 LIMIT_BYTES
 # ต้องมี content/media-manifest.json เดิม · HEVC-alpha ไม่ถูกสร้างใหม่ถ้ามีอยู่แล้ว (videotoolbox ไม่ deterministic ระดับไบต์)
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

@@ -240,7 +240,7 @@ bash scripts/media/encode-1124.sh          # → scripts/media/zone5_1124.py · 
 ต้นฉบับ (เจ้าของอนุญาตดาวน์โหลด · อ่านอย่างเดียว): `Unesco/media/src/2026-11-25/dragon/Dragon-Shaped Mother-of-Pearl Inlaid Incense Tray.webm` → ผล `Unesco/media/out/objects-1125/dragon/` (ไม่ commit) · manifest: เพิ่ม 1 entry `drive-1125/dragon/…` ท้ายไฟล์ (178 entry เดิมไม่เปลี่ยนไบต์ · `git diff` = +46 บรรทัดล้วน)
 
 ```bash
-bash scripts/media/encode-1125.sh     # → scripts/media/dragon_1125.py · FORCE=1 ทำใหม่ · รันซ้ำแล้ว manifest `cmp` ตรงกัน
+bash scripts/media/encode-1125-dragon.sh     # → scripts/media/dragon_1125.py · FORCE=1 ทำใหม่ · รันซ้ำแล้ว manifest `cmp` ตรงกัน
 ```
 
 | | ก่อน (`drive-1117/Dragon/Dragon-shaped incense tray.webm`) | ใหม่ |
