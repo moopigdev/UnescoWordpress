@@ -702,7 +702,9 @@ function sh_import_refresh_links_1124( array $seed ): bool {
 			}
 		}
 		if ( ! empty( $p['zone5_home']['history_banner']['target'] ) ) {
-			$links['sh_page_history_link'] = array( (string) $p['zone5_home']['history_banner']['target'], '' );
+			// sh55 (owner 2026-11-25): page 5.5 is paused — while it is not on the site the History banner keeps the pre-D74 page.
+			$hist = (string) $p['zone5_home']['history_banner']['target'];
+			$links['sh_page_history_link'] = array( sh_import_1124_page( $hist ) ? $hist : 'shared-histories', '' );
 		}
 		foreach ( $links as $key => $l ) {
 			list( $path, $soon ) = $l;

@@ -27,6 +27,7 @@ require __DIR__ . '/slides.php';
 require __DIR__ . '/refresh-2026-11-24.php'; // core1124: pure part (sh_import_1124_files) — the WordPress part is never called here.
 require __DIR__ . '/refresh-2026-11-25-howbig.php'; // typo1125: spec helpers of the D72 / D73 pictures (pure part).
 require __DIR__ . '/refresh-2026-11-25.php'; // core1125: pure part (sh_import_1125_files) — the WordPress part is never called here.
+require __DIR__ . '/refresh-2026-11-25-sh55.php'; // sh55: sh_import_media_not_bundled() — the paused 5.5 PDFs stay out of the bundle.
 
 $sh_repo   = dirname( __DIR__, 2 );
 $sh_dir    = rtrim( isset( $argv[1] ) ? (string) $argv[1] : '', '/' );

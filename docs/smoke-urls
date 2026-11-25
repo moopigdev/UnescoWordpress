@@ -113,3 +113,6 @@
 /object/bedil-cannon-with-dragon-motif/
 # core1125 (D70): Garuda sculpture detail = layout photo_top (still picture on top · animation under it)
 /object/garuda-sculptures/
+# sh55 (D75): Dragon incense tray — object hero = the new Dragon animation (HEVC-alpha source first, then WebM) · seashell version keeps its own file
+/object/dragon-shaped-mother-of-pearl-inlaid-incense-tray/
+/object/dragon-shaped-mother-of-pearl-inlaid-incense-tray/?sh_trail=seashell
