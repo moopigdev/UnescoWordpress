@@ -8,7 +8,7 @@
   "figma_file": "EhcqSXTMEArlrfSGUQVCwl",
   "figma_lastModified": "2026-11-24T07:11:37Z",
   "assets_dir": "design/assets/pages-1124/",
-  "note": "ข้อความคัดลอกตรงจาก Figma (รวมคำสะกดผิดต้นฉบับ เช่น \"dowload\") · Lorem Ipsum ใส่ตามนั้น admin แก้ได้ (D68-8) · ไฟล์ภาพทั้งหมดอยู่ใน design/assets/pages-1124/ (ไม่ commit) สร้างด้วย design/tools/build-pages1124.py · ไฟล์ media (gif/STL/PDF/A5 png) อยู่ใน media/src/2026-11-24/ — อ้างชื่อไฟล์ ไม่คัดลอก",
+  "note": "ข้อความคัดลอกตรงจาก Figma (ยกเว้นคำสะกดผิด \"dowload\"/\"Dowload\" ที่แก้เป็น \"download\"/\"Download\" ตาม D71) · Lorem Ipsum ใส่ตามนั้น admin แก้ได้ (D68-8) · ไฟล์ภาพทั้งหมดอยู่ใน design/assets/pages-1124/ (ไม่ commit) สร้างด้วย design/tools/build-pages1124.py · ไฟล์ media (gif/STL/PDF/A5 png) อยู่ใน media/src/2026-11-24/ — อ้างชื่อไฟล์ ไม่คัดลอก",
   "media_dir": "media/src/2026-11-24/",
   "media_manifest": "content/media-manifest.json — entries drive-1124/* (encode ผลที่ media/out/zone5/ · D68) · ฟิลด์ *_manifest_key คู่กับ path media/src",
   "figma_lastModified_museums_update": "2026-11-25T04:33:31Z",
@@ -2743,8 +2743,8 @@
       "figma_node": "3509:2302"
      },
      "download_link": {
-      "text": "dowload the 3D file for printing here.",
-      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "text": "download the 3D file for printing here.",
+      "text_note": "Figma สะกด \"dowload\" · แก้เป็น \"download\" ตาม D71",
       "href": "media/src/2026-11-24/3d/Zoomorphic lime container.stl",
       "figma_node": "3509:2303",
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
@@ -2777,8 +2777,8 @@
       "figma_node": "3533:2253"
      },
      "download_link": {
-      "text": "dowload the 3D file for printing here.",
-      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "text": "download the 3D file for printing here.",
+      "text_note": "Figma สะกด \"dowload\" · แก้เป็น \"download\" ตาม D71",
       "href": "media/src/2026-11-24/3d/Phra Upagutta enshrined in a conch shell.stl",
       "figma_node": "3533:2254",
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
@@ -2865,8 +2865,8 @@
       "figma_node": null
      },
      "download_link": {
-      "text": "dowload the 3D file for printing here.",
-      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "text": "download the 3D file for printing here.",
+      "text_note": "Figma สะกด \"dowload\" · แก้เป็น \"download\" ตาม D71",
       "href": null,
       "figma_node": null,
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
@@ -2927,8 +2927,8 @@
       "figma_node": "3509:2388"
      },
      "download_link": {
-      "text": "dowload the 3D file for printing here.",
-      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "text": "download the 3D file for printing here.",
+      "text_note": "Figma สะกด \"dowload\" · แก้เป็น \"download\" ตาม D71",
       "href": "media/src/2026-11-24/3d/Rooster Tin ingots.stl",
       "figma_node": "3509:2389",
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
@@ -2987,8 +2987,8 @@
       "figma_node": "3509:2416"
      },
      "download_link": {
-      "text": "dowload the 3D file for printing here.",
-      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "text": "download the 3D file for printing here.",
+      "text_note": "Figma สะกด \"dowload\" · แก้เป็น \"download\" ตาม D71",
       "href": "media/src/2026-11-24/3d/Kalakati.stl",
       "figma_node": "3509:2417",
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
@@ -3047,8 +3047,8 @@
       "figma_node": "3509:2444"
      },
      "download_link": {
-      "text": "dowload the 3D file for printing here.",
-      "text_note": "สะกด \"dowload\" ตามต้นฉบับ Figma",
+      "text": "download the 3D file for printing here.",
+      "text_note": "Figma สะกด \"dowload\" · แก้เป็น \"download\" ตาม D71",
       "href": "media/src/2026-11-24/3d/Quail-shaped silver casket.stl",
       "figma_node": "3509:2445",
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
@@ -3167,8 +3167,8 @@
      "image_ref": "dcbeff79 (ซ้ำกับใบที่ 4)"
     }
    },
-   "link_text": "Dowload",
-   "link_text_note": "สะกด \"Dowload\" ตามต้นฉบับ Figma (ไม่มี hyperlink)",
+   "link_text": "Download",
+   "link_text_note": "Figma สะกด \"Dowload\" · แก้เป็น \"Download\" ตาม D71 (ไม่มี hyperlink)",
    "postcards": [
     {
      "n": 1,
@@ -3182,7 +3182,7 @@
      "pdf_text_evidence": "Shells in Rituals and Religions",
      "pairing_basis": "ลำดับ + หัวข้อ PDF (ข้อความหน้าแรก)",
      "pairing_confidence": "high",
-     "link_text": "Dowload",
+     "link_text": "Download",
      "link_href": "media/src/2026-11-24/postcards/Learning Card A.pdf",
      "pdf_manifest_key": "drive-1124/postcards/Learning Card A.pdf",
      "link_href_manifest_key": "drive-1124/postcards/Learning Card A.pdf"
@@ -3199,7 +3199,7 @@
      "pdf_text_evidence": "Negotiating with the Unseen Spirits in the Forests · Rice, Religion, and Community",
      "pairing_basis": "ลำดับ + หัวข้อ PDF (ข้อความหน้าแรก)",
      "pairing_confidence": "high",
-     "link_text": "Dowload",
+     "link_text": "Download",
      "link_href": "media/src/2026-11-24/postcards/Learning Card B.pdf",
      "pdf_manifest_key": "drive-1124/postcards/Learning Card B.pdf",
      "link_href_manifest_key": "drive-1124/postcards/Learning Card B.pdf"
@@ -3216,7 +3216,7 @@
      "pdf_text_evidence": "Tin Mine and Animals — The Mining World of Malaya · When Tin Took Animal Form",
      "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
      "pairing_confidence": "high",
-     "link_text": "Dowload",
+     "link_text": "Download",
      "link_href": "media/src/2026-11-24/postcards/Learning Card C.pdf",
      "pdf_manifest_key": "drive-1124/postcards/Learning Card C.pdf",
      "link_href_manifest_key": "drive-1124/postcards/Learning Card C.pdf"
@@ -3233,7 +3233,7 @@
      "pdf_text_evidence": "Who is an arhat?",
      "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
      "pairing_confidence": "high",
-     "link_text": "Dowload",
+     "link_text": "Download",
      "link_href": "media/src/2026-11-24/postcards/Learning Card D.pdf",
      "pdf_manifest_key": "drive-1124/postcards/Learning Card D.pdf",
      "link_href_manifest_key": "drive-1124/postcards/Learning Card D.pdf"
@@ -3250,7 +3250,7 @@
      "pdf_text_evidence": "The Ocean Is Our Map",
      "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
      "pairing_confidence": "high",
-     "link_text": "Dowload",
+     "link_text": "Download",
      "link_href": "media/src/2026-11-24/postcards/Learning Card E.pdf",
      "pdf_manifest_key": "drive-1124/postcards/Learning Card E.pdf",
      "link_href_manifest_key": "drive-1124/postcards/Learning Card E.pdf"
@@ -3267,7 +3267,7 @@
      "pdf_text_evidence": "WHEN BUDDHISM TRAVELLED ACROSS THE SEAS",
      "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
      "pairing_confidence": "high",
-     "link_text": "Dowload",
+     "link_text": "Download",
      "link_href": "media/src/2026-11-24/postcards/Learning Card F.pdf",
      "pdf_manifest_key": "drive-1124/postcards/Learning Card F.pdf",
      "link_href_manifest_key": "drive-1124/postcards/Learning Card F.pdf"
@@ -3284,7 +3284,7 @@
      "pdf_text_evidence": "The Kingfisher Keris of Kelantan",
      "pairing_basis": "ลำดับใน Figma (ซ้าย→ขวา · บน→ล่าง) = A–G + หัวข้อในภาพตรงกับข้อความหน้าแรกของ PDF",
      "pairing_confidence": "high",
-     "link_text": "Dowload",
+     "link_text": "Download",
      "link_href": "media/src/2026-11-24/postcards/Learning Card G.pdf",
      "pdf_manifest_key": "drive-1124/postcards/Learning Card G.pdf",
      "link_href_manifest_key": "drive-1124/postcards/Learning Card G.pdf"
@@ -3556,7 +3556,7 @@
   "P-425": "Museums: ไม่มี H1 + โลโก้เทา",
   "P-427": "How BIG: Dimensions ซ้ำ/ผิด",
   "P-428": "Template A4: เส้นตัด/ไพ่/ไม่ได้สุ่ม",
-  "P-429": "คำสะกด Dowload/dowload + ตัวสะกดในภาพไพ่",
+  "P-429": "ตัวสะกดในภาพไพ่ (ส่วนคำ Dowload/dowload ปิดตาม D71)",
   "P-431": "interaction ที่ Figma ไม่วาด (Back · carousel · ผลสุ่ม)",
   "P-424/P-426": "ปิดตาม D69 (ลบเฉพาะ naga · slide Zone 4 คงไว้)"
  }

@@ -156,7 +156,7 @@ function sh_import_pages1124_images( array $p ): array {
 		$add( is_array( $c ) ? ( $c['file'] ?? null ) : null, null );
 	}
 	$pg = $page( 'card-and-art-game' );
-	$add( $pg['hero_banner']['file'] ?? null, sh_import_spec( 1120, 499 ) );
+	$add( $pg['hero_banner']['file'] ?? null, sh_import_cardgame_spec_hero() ); // D73: cover crop.
 	$add( $pg['row_geometry']['card_back']['file'] ?? null, sh_import_spec( 172, 250 ) );
 	foreach ( (array) ( $pg['cards'] ?? array() ) as $c ) {
 		$add( is_array( $c ) ? ( $c['file'] ?? null ) : null, null );
@@ -167,11 +167,11 @@ function sh_import_pages1124_images( array $p ): array {
 		if ( ! is_array( $pc ) ) {
 			continue;
 		}
-		$add( $pc['carousel_normal']['file'] ?? null, sh_import_spec( 177, 121 ) );
-		$add( $pc['carousel_active']['file'] ?? null, sh_import_spec( 177, 121 ) );
+		$add( $pc['carousel_normal']['file'] ?? null, sh_import_howbig_spec_thumb() ); // D72: 213×146.
+		$add( $pc['carousel_active']['file'] ?? null, sh_import_howbig_spec_thumb() );
 		if ( ! empty( $pc['bottom'] ) && is_array( $pc['bottom'] ) ) {
-			$add( $pc['bottom']['left']['file'] ?? null, sh_import_spec( 560, 426 ) );
-			$add( $pc['bottom']['right']['file'] ?? null, sh_import_spec( 560, 426 ) );
+			$add( $pc['bottom']['left']['file'] ?? null, sh_import_howbig_spec_bottom( (int) ( $pc['n'] ?? 0 ), 'left' ) );
+			$add( $pc['bottom']['right']['file'] ?? null, sh_import_howbig_spec_bottom( (int) ( $pc['n'] ?? 0 ), 'right' ) );
 			$add( $pc['bottom']['band']['file'] ?? null, sh_import_spec( 1120, 228 ) );
 		}
 	}

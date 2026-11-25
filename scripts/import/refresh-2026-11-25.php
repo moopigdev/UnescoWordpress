@@ -57,6 +57,7 @@ function sh_import_d70_old_visualizers(): array {
 function sh_import_refresh_steps_2026_11_25(): array {
 	return array(
 		'2026-11-25-d70' => 'D70: Museums and Partnership — VISUALIZERS block (only while it is the 11-24 import\'s) + the grey logo slot → National Museum Bangkok logo (only while empty / the importer\'s placeholder) · Garuda sculpture detail: sh_detail_layout = photo_top (only while never set) + sh_detail_top_image (only while empty) · an admin\'s value stays: kept_admin',
+		'2026-11-25-typo' => 'D71: Zone 5 link labels — How BIG page sh_hb_link_label "dowload the 3D file for printing here." → "download the 3D file for printing here." · Shared Histories sh_sh_link_label "Dowload" → "Download" (each only while it is exactly the importer\'s old typo · an admin\'s value stays: kept_admin)',
 	);
 }
 
@@ -122,6 +123,9 @@ function sh_import_d70_spec(): array {
  */
 function sh_import_refresh_2026_11_25( string $step, array $seed ): bool {
 	unset( $seed );
+	if ( '2026-11-25-typo' === $step ) {
+		return sh_import_typo_1125();
+	}
 	if ( '2026-11-25-d70' !== $step ) {
 		return true;
 	}
@@ -300,5 +304,40 @@ function sh_import_d70_object( array $patch ): bool {
 	}
 	sh_imp_meta( 'post', $id, array( 'sh_detail_layout' => $layout ) );
 	sh_imp_count( 'updated', 'd70_detail_layout' );
+	return $ok;
+}
+
+/**
+ * D71: the two Zone 5 link labels the 11-24 import wrote with the Figma typos. A value is replaced only while it is exactly the
+ * old importer word (an admin's label = kept_admin · already the new word = nothing). Returns false when a page is not on the site.
+ */
+function sh_import_typo_1125(): bool {
+	$fixes = array(
+		array( 'howbig', 'how-big-how-small', 'sh_hb_link_label', 'dowload the 3D file for printing here.', 'download the 3D file for printing here.' ),
+		array( 'histories', 'shared-histories', 'sh_sh_link_label', 'Dowload', 'Download' ),
+	);
+	$ok    = true;
+	foreach ( $fixes as $f ) {
+		list( $key, $slug, $meta, $old, $new ) = $f;
+		$id = sh_imp_find_post( 'page', 'page:p1124-' . $key );
+		if ( ! $id ) {
+			$page = get_page_by_path( $slug, OBJECT, 'page' );
+			$id   = $page instanceof WP_Post ? (int) $page->ID : 0;
+		}
+		if ( ! $id ) {
+			$ok = false; // pages1124 not imported yet: again next import.
+			continue;
+		}
+		$have = (string) get_post_meta( $id, $meta, true );
+		if ( $have === $new ) {
+			continue;
+		}
+		if ( $have === $old ) {
+			sh_imp_meta( 'post', $id, array( $meta => $new ) );
+			sh_imp_count( 'updated', 'typo_' . $meta );
+		} else {
+			sh_imp_keep( "page:$slug $meta (edited on the site · D71 spelling not applied)" );
+		}
+	}
 	return $ok;
 }
