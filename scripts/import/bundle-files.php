@@ -25,6 +25,7 @@ require __DIR__ . '/refs.php';
 require __DIR__ . '/refs-2026-11-17.php';
 require __DIR__ . '/slides.php';
 require __DIR__ . '/refresh-2026-11-24.php'; // core1124: pure part (sh_import_1124_files) — the WordPress part is never called here.
+require __DIR__ . '/refresh-2026-11-25.php'; // core1125: pure part (sh_import_1125_files) — the WordPress part is never called here.
 
 $sh_repo   = dirname( __DIR__, 2 );
 $sh_dir    = rtrim( isset( $argv[1] ) ? (string) $argv[1] : '', '/' );
@@ -99,6 +100,15 @@ foreach ( $sh_1124['refs'] as $sh_f => $sh_b ) {
 	$sh_box[ $sh_f ] = $sh_b;
 }
 $sh_res['missing'] = array_merge( $sh_res['missing'], $sh_1124['missing'] );
+// 2026-11-25 (core1125 · D70): the Garuda still picture (objects-1125/) · seed d70-1125.json.
+$sh_1125 = sh_import_1125_files( $sh_json( $sh_cont . '/seed/d70-1125.json' ), $sh_dir );
+foreach ( $sh_1125['refs'] as $sh_f => $sh_b ) {
+	if ( ! in_array( $sh_f, $sh_res['refs'], true ) ) {
+		$sh_res['refs'][] = $sh_f;
+	}
+	$sh_box[ $sh_f ] = $sh_b;
+}
+$sh_res['missing'] = array_merge( $sh_res['missing'], $sh_1125['missing'] );
 sort( $sh_res['refs'] );
 $sh_res['missing'] = array_merge( $sh_res['missing'], '' !== $sh_media ? $sh_1117['missing'] : array_values( array_filter( $sh_1117['missing'], static fn( $m ) => ! str_starts_with( $m, 'media ' ) ) ) );
 

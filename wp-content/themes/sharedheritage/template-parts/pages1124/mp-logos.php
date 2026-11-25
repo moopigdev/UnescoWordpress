@@ -51,8 +51,8 @@ ksort( $sh_rows );
 		</div>
 	<?php endif; ?>
 </div>
-<?php foreach ( $sh_rows as $sh_slots ) : ?>
-	<ul class="sh-mp__row" role="list">
+<?php foreach ( $sh_rows as $sh_row_no => $sh_slots ) : ?>
+	<ul class="sh-mp__row sh-mp__row--<?php echo (int) $sh_row_no; ?>" role="list">
 		<?php
 		foreach ( $sh_slots as $sh_n ) :
 			$sh_logo = sh_p1124_img( $sh_id, "sh_mp_logo_{$sh_n}_image", array( 'class' => 'sh-mp__logo' ) );

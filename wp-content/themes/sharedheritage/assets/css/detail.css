@@ -289,6 +289,26 @@
 	font: var(--sh-type-caption-bold);
 }
 
+/* D70(2) layout "photo on top" (DESIGN-SPEC §12.2 · Figma 3521:5337): the whole picture [160,150 1120×500] centred (FIT, not cropped), the
+   hero animation directly under it, the panel without a side image (no gap between the three). Used only with sh_detail_layout=photo_top. */
+.sh-detail__still {
+	--sh-d-u: min(calc(100cqw / 1440), 1px);
+
+	display: flex;
+	justify-content: center;
+	width: calc(1120 * var(--sh-d-u));
+	height: calc(500 * var(--sh-d-u));
+	margin: 0 auto;
+}
+
+.sh-detail__still-img {
+	display: block;
+	width: auto;
+	max-width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
 /* ---- Below the 1024 frame range: hero keeps its ratio · one column (D5 / DOD B1b) ---- */
 @media (max-width: 1023px) {
 	.sh-detail__hero {
@@ -385,6 +405,18 @@
 	.sh-detail__bottom {
 		width: 100%;
 		margin-top: var(--sh-space-30);
+	}
+
+	/* D70(2) photo on top: the picture keeps its ratio (max 500 high · never wider than the screen margins), the animation follows. */
+	.sh-detail__still {
+		width: 100%;
+		height: auto;
+		padding-inline: var(--sh-tablet-margin);
+	}
+
+	.sh-detail__still-img {
+		height: auto;
+		max-height: 500px;
 	}
 }
 

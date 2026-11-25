@@ -69,7 +69,13 @@ if ( $sh_ver && ! empty( $sh_ver['images'] ) ) { // D59: a side image the admin 
 	}
 }
 $sh_placed = $sh_items && $sh_media_col;
-if ( ! $sh_items ) {
+$sh_photo  = ! empty( $sh_geo['photo_top'] ); // D70(2): the picture is above the animation · no side image in the panel (the panel image fields are kept, not shown).
+if ( $sh_photo ) {
+	$sh_items     = array();
+	$sh_placed    = false;
+	$sh_media_col = null;
+}
+if ( ! $sh_items && ! $sh_photo ) {
 	foreach ( array_filter( sh_object_extra_images( $sh_id ), 'wp_attachment_is_image' ) as $sh_aid ) {
 		$sh_items[] = array(
 			'id'  => (int) $sh_aid,
@@ -134,7 +140,8 @@ $sh_panel_cls = 'sh-detail__panel'
 	. ( $sh_dark ? ' sh-detail__panel--dark' : '' )
 	. ( $sh_two_cols ? ' sh-detail__panel--cols' : '' )
 	. ( (int) ( $sh_geo['text_nodes'] ?? 0 ) > 1 ? ' sh-detail__panel--meta-lg' : '' )
-	. ( $sh_bottom ? ' sh-detail__panel--bottom' : '' );
+	. ( $sh_bottom ? ' sh-detail__panel--bottom' : '' )
+	. ( $sh_photo ? ' sh-detail__panel--photo-top' : '' );
 
 // Back: history back (base.js) when the visitor came from this site — i.e. from the trail they clicked, also for an
 // object that sits in several trails; fallback href = the object's main trail (the one that is not listed in its

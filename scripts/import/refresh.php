@@ -21,6 +21,7 @@
  * Step 2026-11-18-home-hero (refresh-2026-11-18.php): Home hero image → Figma 88d09cb8 only while the importer's attachment of the old image.
  * Step 2026-11-18-zone4-slides (slides.php · D62): the 16 animals' slides (timeline_item key timeline:<trail>:<n>) + Reflection of each trail — creates what is missing, fills only empty fields, never touches the elephant.
  * Step 2026-11-19-badau-card (refresh-2026-11-19.php · slidecard-1119): Hornbill 7 card image → the bake of the rotated Figma image only while the importer's (blank) attachment of the old baker.
+ * Step 2026-11-25-d70 (refresh-2026-11-25.php · core1125 · D70): see that file (Museums VISUALIZERS block + logo slot · Garuda sh_detail_layout / sh_detail_top_image — only while the importer's value / empty, else kept_admin).
  * Steps 2026-11-24-fixes / 2026-11-24-links (refresh-2026-11-24.php · core1124 · D67 · D68 · D69): see that file (fixes only while the importer's value · D69 removal as ordered · links wait for the new pages).
  * Re-run a step on purpose: SH_IMPORT_REFRESH=<id>[,<id>] (or "all").
  *
@@ -35,6 +36,7 @@ require_once __DIR__ . '/refresh-2026-11-18.php'; // 2026-11-18 round (elephantt
 require_once __DIR__ . '/refresh-2026-11-19.php'; // 2026-11-19 round (slidecard-1119): the blank Hornbill 7 card image, only while it is the importer's.
 require_once __DIR__ . '/content-2026-11-24-pages.php'; // 2026-11-24 round (pages1124 · D68): the 6 new pages, fills only empty fields.
 require_once __DIR__ . '/refresh-2026-11-24.php'; // 2026-11-24 round (core1124 · D67 · D68 · D69): image/WebM fixes · Serpent flintlock removed · links to the new pages.
+require_once __DIR__ . '/refresh-2026-11-25.php'; // 2026-11-25 round (core1125 · D70): Museums VISUALIZERS + National Museum Bangkok logo · Garuda detail layout photo_top.
 // slides.php (zone4slides-1118 · D62) is loaded by import.php: sh_import_refresh_steps_slides() · sh_import_refresh_slides().
 
 /**
@@ -56,7 +58,7 @@ function sh_import_refresh_steps(): array {
 		'2026-11-11-timeline-images' => 'timeline_item sh_thumbnail cards 5/7 (only while still the old imported file) · sh_below_image from seed below_ref (only where empty)',
 		// timeline-swap 2026-11-11 (D45): cards 1·7·9 swap the image on the line (+ mini-map) and the one under the line.
 		'2026-11-11-timeline-swap'   => 'timeline_item cards 1·7·9 on/under the line swapped (only while every field is still the imported image of that card)',
-	) + sh_import_refresh_steps_2026_11_17() + sh_import_refresh_steps_2026_11_18() + sh_import_refresh_steps_slides() + sh_import_refresh_steps_2026_11_19() + sh_import_refresh_steps_pages_1124() + sh_import_refresh_steps_2026_11_24();
+	) + sh_import_refresh_steps_2026_11_17() + sh_import_refresh_steps_2026_11_18() + sh_import_refresh_steps_slides() + sh_import_refresh_steps_2026_11_19() + sh_import_refresh_steps_pages_1124() + sh_import_refresh_steps_2026_11_24() + sh_import_refresh_steps_2026_11_25();
 }
 
 /**
@@ -495,6 +497,15 @@ function sh_import_refresh( array $seed, array $map, array $manifest, array $obj
 				$done[ $step ] = gmdate( 'c' );
 			} else {
 				unset( $done[ $step ] ); // A file / a new page is missing: try again on the next import.
+			}
+			continue;
+		}
+		if ( array_key_exists( $step, sh_import_refresh_steps_2026_11_25() ) ) {
+			$ran[] = $step;
+			if ( sh_import_refresh_2026_11_25( $step, $seed ) ) {
+				$done[ $step ] = gmdate( 'c' );
+			} else {
+				unset( $done[ $step ] ); // A file / the page / the object is missing: try again on the next import.
 			}
 			continue;
 		}

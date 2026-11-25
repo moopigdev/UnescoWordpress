@@ -79,6 +79,11 @@
 	list-style: none;
 }
 
+/* D70(1): the second logo row (Figma row 3 · the slot after the grey box is now the National Museum Bangkok logo) has a 32 gap, the others 35. */
+.sh-mp__row--2 {
+	gap: 32px;
+}
+
 .sh-mp__cell {
 	height: 144px;
 }

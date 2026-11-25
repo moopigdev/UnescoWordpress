@@ -277,6 +277,22 @@ function sh_core_field_groups(): array {
 				$img( 'sh_extra_image_5', 'Panel image 5' ),
 				$img( 'sh_extra_image_6', 'Panel image 6' ),
 				$img( 'sh_detail_bottom_image', 'Bottom image (1120 wide)', 'Detail page: one wide image under the text, above Back (e.g. Cannon with dragon motif). Empty = none.' ),
+				sh_f(
+					'sh_detail_layout',
+					'select',
+					'Detail page layout',
+					array(
+						'instructions'  => 'Default = the usual panel (text + side image). Photo on top = the still picture above the animation, the panel has no side image and the text uses the full width (Garuda sculpture · D70). Photo on top needs the "Top image" below, otherwise the default layout is shown.',
+						'choices'       => array(
+							'default'   => 'Default',
+							'photo_top' => 'Photo on top',
+						),
+						'default_value' => 'default',
+						'allow_null'    => 0,
+						'ui'            => 0,
+					)
+				),
+				$img( 'sh_detail_top_image', 'Top image (whole picture, not cropped)', 'Used only when the layout is "Photo on top": the still picture above the animation, shown whole (max 500 high). Does not change the panel images above.' ),
 				sh_tab( 'Tiles in other trails' ),
 				$trail( 'sh_trail_tile_1_trail', 'Other trail 1', 'An object in several trails can have its own tile in another trail (the tile background colour is part of the image). Empty = that trail uses the tiles above.' ),
 				$img( 'sh_trail_tile_1_image', 'Other trail 1: tile (184×184)' ),
