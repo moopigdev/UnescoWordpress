@@ -1,32 +1,40 @@
 {
  "_meta": {
-  "task": "design55",
+  "task": "design55b",
   "decisions": [
    "D74",
+   "D76",
    "D10",
    "D47",
    "D11"
   ],
-  "source_docx": "media/src/2026-11-25/shared-histories/5.4 Web text Shared Histories SEA.docx",
-  "source_note": "ข้อความคัดลอกตรงจาก docx (ไม่แก้คำสะกด/อักขระ รวม U+00A0 ใน \"honai\"/\"tongkonan\" · ตัดช่องว่างหัวท้ายย่อหน้า) · ไม่มี Figma (D74-2) · สร้างด้วย design/tools/build-sh55.py (python3 -I) · แกะ docx ใน memory ไม่รันอะไรจากไฟล์",
-  "assets_dir": "design/assets/sh55/ (ไม่ commit)",
-  "media_dir": "media/src/2026-11-25/shared-histories/",
-  "doc_structure": "docx = เว็บเดียวที่มีเมนู 6 ข้อ (ตารางบนสุด) แล้วต่อด้วย ABOUT · TEACHER'S GUIDE · UNITS(1–4) · TRANSLATIONS(4) · APPS · CHILDREN'S BOOKS · ไม่มีส่วน \"Lessons\" แยก — Lessons/Structure อยู่ใต้แต่ละ Unit และใต้ Introductory Lesson",
-  "duplicates_collapsed": "หัวส่วนที่ doc พิมพ์ซ้ำ 2 บรรทัด (TEACHER’S GUIDE ×2 para 76/77 · APPS ×2 para 438/439 · CHILDREN’S BOOKS ×2 para 458/459 — ตัวหลังแบ่งรันเป็น \"CHILDREN’S \" + \"BOOKS\") ยุบเป็น H2 เดียว",
+  "source_docx": "media/src/2026-11-26/5.4 Web text Shared Histories SEA PV.docx",
+  "replaces": "media/src/2026-11-25/shared-histories/5.4 Web text Shared Histories SEA.docx (381→189 ย่อหน้าไม่ว่าง)",
+  "source_note": "ข้อความคัดลอกตรงจาก docx PV (ไม่แก้คำสะกด/อักขระ รวม U+00A0 ใน \"honai\"/\"tongkonan\" · ตัดช่องว่างหัวท้ายย่อหน้า) · ไม่มี Figma · สร้างด้วย design/tools/build-sh55pv.py (python3 -I) · แกะ docx ใน memory",
+  "assets_dir": "design/assets/sh55/ (ไม่ commit · 15 ไฟล์ ไบต์เดียวกับรอบ D74 — ไม่ได้เขียนซ้ำ)",
+  "media_dir": "media/src/2026-11-25/shared-histories/ (PDF 28 ไฟล์ยังอยู่ที่เดิม · ไม่มีไฟล์ใหม่ใน 2026-11-26)",
+  "doc_structure": "docx PV = เว็บเดียว ไม่มีตารางเมนู/ไม่มีหัว ABOUT/ไม่มีส่วน TRANSLATIONS · ลำดับ: Hero → repository+การ์ด Unit 1–4 → ABOUT THE PROJECT → TEACHER’S GUIDE (+Introductory Lesson) → UNITS 1–4 (แต่ละ unit มีปุ่ม DOWNLOAD IN 4 ภาษา) → APPS → CHILDREN’S BOOKS",
+  "duplicates_collapsed": "หัวส่วนที่ doc พิมพ์ซ้ำ (page break): TEACHER’S GUIDE ×3 (para 45/46/70) · UNITS ×4 (93/122/156/185) · APPS ×2 (210/211) · CHILDREN’S BOOKS ×2 (230/231) ยุบเป็น H2 เดียวต่อส่วน",
   "counts": {
-   "paragraphs": 477,
-   "comments": 17,
-   "highlighted_runs": 16,
-   "download_anchors_total": 19,
+   "paragraphs_raw": 249,
+   "paragraphs_nonempty": 189,
+   "comments": 13,
+   "highlighted_runs_with_text": 17,
+   "highlighted_buttons": 10,
+   "download_anchors_comment_or_highlight": 15,
    "matched_to_pdf": 13,
-   "unmatched": 4,
    "external_app_links": 2,
-   "distinct_pdf_targets_named_in_doc": 12,
-   "distinct_pdf_matched": 8,
-   "pdf_files_in_folder": 28,
-   "pdf_files_not_referenced_by_doc_comments": 20,
-   "media_images": 15,
-   "total_pdf_bytes": 495381965
+   "unmatched": 0,
+   "language_buttons_mapped_D76": 16,
+   "pdf_used": 24,
+   "pdf_unused": 4,
+   "pdf_unused_ids": [
+    "id-teacher-guide",
+    "km-teacher-guide",
+    "th-teacher-guide",
+    "vi-teacher-guide"
+   ],
+   "media_images": 15
   }
  },
  "page": {
@@ -36,7 +44,7 @@
   "parent": "zone-5",
   "menu_title": "Understanding Shared Histories",
   "menu_title_note": "ชื่อตาม D74(2) · ชื่อเมนู/breadcrumb · ไม่ใช่ข้อความใน doc",
-  "linked_from": "zone-5 หน้าหลัก → แบนเนอร์ History (D74-1) · เดิมชี้ shared-histories",
+  "linked_from": "zone-5 หน้าหลัก → แบนเนอร์ History (D74-1 · D76 เมื่อหน้าพร้อม)",
   "h1": "UNDERSTANDING SHARED HISTORIES",
   "subtitle": "A Teaching Package for Southeast Asia",
   "opening_quote": {
@@ -53,16 +61,19 @@
   {
    "id": "about",
    "label": "ABOUT",
+   "label_source": "[P] ไม่มีใน doc PV (carry-over จาก doc เดิม · P-521)",
    "anchor": "#about",
    "children": []
   },
   {
    "id": "teachers-guide",
    "label": "TEACHER’S GUIDE",
+   "label_source": "doc para 45",
    "anchor": "#teachers-guide",
    "children": [
     {
      "label": "Introductory Lesson",
+     "label_source": "[P] ย่อจากหัว para 71",
      "anchor": "#introductory-lesson"
     }
    ]
@@ -70,58 +81,42 @@
   {
    "id": "units",
    "label": "UNITS",
+   "label_source": "doc para 93",
    "anchor": "#units",
    "children": [
     {
      "label": "1 People and Places",
+     "label_source": "[P] จาก para 94",
      "anchor": "#unit-1"
     },
     {
      "label": "2 Early Centres of Power",
+     "label_source": "[P] จาก para 123",
      "anchor": "#unit-2"
     },
     {
      "label": "3 Rice and Spice",
+     "label_source": "[P] จาก para 157",
      "anchor": "#unit-3"
     },
     {
      "label": "4 Envisioning Southeast Asia",
+     "label_source": "[P] จาก para 186-187",
      "anchor": "#unit-4"
-    }
-   ]
-  },
-  {
-   "id": "translations",
-   "label": "TRANSLATIONS",
-   "anchor": "#translations",
-   "children": [
-    {
-     "label": "Indonesian",
-     "anchor": "#translations-indonesian"
-    },
-    {
-     "label": "Khmer",
-     "anchor": "#translations-khmer"
-    },
-    {
-     "label": "Thai",
-     "anchor": "#translations-thai"
-    },
-    {
-     "label": "Vietnamese",
-     "anchor": "#translations-vietnamese"
     }
    ]
   },
   {
    "id": "apps",
    "label": "APPS",
+   "label_source": "doc para 210",
    "anchor": "#apps",
    "children": []
   },
   {
    "id": "childrens-books",
    "label": "CHILDREN’S BOOKS",
+   "label_source": "doc para 230",
    "anchor": "#childrens-books",
    "children": []
   }
@@ -130,6 +125,8 @@
   "about": {
    "id": "about",
    "heading": "ABOUT",
+   "heading_in_doc": false,
+   "heading_note": "ไม่มีหัว \"ABOUT\" ใน doc PV — carry-over จาก doc เดิม [P] (P-521)",
    "repository": {
     "heading": "A UNESCO Lesson Repository for Shared Histories of Southeast Asia",
     "paragraphs": [
@@ -219,7 +216,7 @@
    "id": "teachers-guide",
    "heading": "TEACHER’S GUIDE",
    "cover_image": "teachers-guide-cover.png",
-   "cover_note": "image5.png 180×255 px เท่านั้น (ต้นฉบับเล็ก) · ใน doc ลิงก์ไป docx ภายนอก — ดู external_links",
+   "cover_note": "image5.png 180×255 px เท่านั้น (ต้นฉบับเล็ก) · ใน doc ลิงก์ภาพไป docx ภายนอก (1 ที่ · P-501 ไม่ทำเป็นลิงก์)",
    "objective": {
     "heading": "Objective of the Guide",
     "text": "This guide aims to assist educators in using the four teaching units in the Shared Histories of Southeast Asia: ‘People and Places’, ’Early Centres of Power’, ‘Rice and Spice’, and ‘Envisioning Southeast Asia’. It provides information and tips on how to utilize or customize these materials to maximize their teaching practices."
@@ -234,6 +231,7 @@
     "file_name": "Teacher Guide EN.pdf",
     "meta": "PDF · 15 MB"
    },
+   "download_note": "ใน doc PV ปุ่มนี้อยู่ท้ายบล็อก STRUCTURE/INTRO LESSON · ดีไซน์คงตำแหน่งเดิม (ใต้ Who…) [P]",
    "structure": {
     "heading": "STRUCTURE",
     "parts": [
@@ -351,6 +349,40 @@
       "file_name": "Unit 1_People and Places EN.pdf",
       "meta": "PDF · 43 MB"
      },
+     "lang_downloads": [
+      {
+       "label": "DOWNLOAD IN INDONESIA",
+       "lang": "id",
+       "file_id": "id-unit-1",
+       "file_name": "Unit 1_Indonesian.pdf",
+       "meta": "PDF · 5.5 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN KHMER",
+       "lang": "km",
+       "file_id": "km-unit-1",
+       "file_name": "Unit 1_Khmer.pdf",
+       "meta": "PDF · 7.9 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN THAI",
+       "lang": "th",
+       "file_id": "th-unit-1",
+       "file_name": "Unit 1_Thai.pdf",
+       "meta": "PDF · 7.5 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN VIETNAMESE",
+       "lang": "vi",
+       "file_id": "vi-unit-1",
+       "file_name": "Unit 1_Vietnamese.pdf",
+       "meta": "PDF · 6.5 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      }
+     ],
      "structure_label": "STRUCTURE",
      "lessons": [
       {
@@ -418,6 +450,40 @@
       "file_name": "Unit 2_Early Centres of Power EN.pdf",
       "meta": "PDF · 54 MB"
      },
+     "lang_downloads": [
+      {
+       "label": "DOWNLOAD IN INDONESIA",
+       "lang": "id",
+       "file_id": "id-unit-2",
+       "file_name": "Unit 2_Indonesian.pdf",
+       "meta": "PDF · 1.8 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN KHMER",
+       "lang": "km",
+       "file_id": "km-unit-2",
+       "file_name": "Unit 2_Khmer.pdf",
+       "meta": "PDF · 3.9 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN THAI",
+       "lang": "th",
+       "file_id": "th-unit-2",
+       "file_name": "Unit 2_Thai.pdf",
+       "meta": "PDF · 4.1 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN VIETNAMESE",
+       "lang": "vi",
+       "file_id": "vi-unit-2",
+       "file_name": "Unit 2_Vietnamese.pdf",
+       "meta": "PDF · 6.1 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      }
+     ],
      "structure_label": "Structure",
      "lessons": [
       {
@@ -473,6 +539,40 @@
       "file_name": "Unit 3_Rice and Spice EN.pdf",
       "meta": "PDF · 129 MB"
      },
+     "lang_downloads": [
+      {
+       "label": "DOWNLOAD IN INDONESIA",
+       "lang": "id",
+       "file_id": "id-unit-3",
+       "file_name": "Unit 3_Indonesian.pdf",
+       "meta": "PDF · 3.7 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN KHMER",
+       "lang": "km",
+       "file_id": "km-unit-3",
+       "file_name": "Unit 3_Khmer.pdf",
+       "meta": "PDF · 6.2 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN THAI",
+       "lang": "th",
+       "file_id": "th-unit-3",
+       "file_name": "Unit 3_Thai.pdf",
+       "meta": "PDF · 6.7 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN VIETNAMESE",
+       "lang": "vi",
+       "file_id": "vi-unit-3",
+       "file_name": "Unit 3_Vietnamese.pdf",
+       "meta": "PDF · 5.8 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      }
+     ],
      "structure_label": "STRUCTURE",
      "lessons": [
       {
@@ -532,6 +632,40 @@
       "file_name": "Unit 4_Envisioning Southeast Asia EN.pdf",
       "meta": "PDF · 21 MB"
      },
+     "lang_downloads": [
+      {
+       "label": "DOWNLOAD IN INDONESIA",
+       "lang": "id",
+       "file_id": "id-unit-4",
+       "file_name": "Unit 4_Indonesian.pdf",
+       "meta": "PDF · 3.5 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN KHMER",
+       "lang": "km",
+       "file_id": "km-unit-4",
+       "file_name": "Unit 4_Khmer.pdf",
+       "meta": "PDF · 4.9 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN THAI",
+       "lang": "th",
+       "file_id": "th-unit-4",
+       "file_name": "Unit 4_Thai.pdf",
+       "meta": "PDF · 3.8 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      },
+      {
+       "label": "DOWNLOAD IN VIETNAMESE",
+       "lang": "vi",
+       "file_id": "vi-unit-4",
+       "file_name": "Unit 4_Vietnamese.pdf",
+       "meta": "PDF · 4.9 MB",
+       "mapping": "D76: ปุ่มไม่มีคอมเมนต์/ลิงก์/ไฮไลต์ใน doc → PDF แปลของ Unit นั้น (ชื่อไฟล์ตรง)"
+      }
+     ],
      "structure_label": "Structure",
      "lessons": [
       {
@@ -568,376 +702,6 @@
        "number": 7,
        "label": "LESSON 7",
        "title": "Southeast Asia, film, and empire"
-      }
-     ]
-    }
-   ]
-  },
-  "translations": {
-   "id": "translations",
-   "heading": "TRANSLATIONS",
-   "languages": [
-    {
-     "id": "indonesian",
-     "heading": "INDONESIAN",
-     "lang": "id",
-     "font_note": "Latin",
-     "title": "Memahami Sejarah Bersama",
-     "subtitle": "Paket Pengajaran untuk Asia Tenggara",
-     "intro": [
-      "Materi pengajaran ini adalah hasil dari sebuah proyek komprehensif yang dilakukan dari tahun 2013 sampai 2019 oleh UNESCO dengan dukungan finansial dari Republik Korea.",
-      "Proyek ini mengumpulkan para sejarawan dan pendidik, kementerian dan sekolah, guru dan siswa dari Asia Tenggara. Tujuan utamanya adalah untuk mempresentasikan pendidikan sejarah tentang kawasan ini dalam cara yang berbeda; memfokuskan pada masa lalu yang sama untuk membangun identitas regional di masa depan.",
-      "Unit-unit ini disusun oleh tim multidisiplin yang terdiri dari para sejarawan dan pendidik. Mereka kemudian diujikan di tujuh negara percontohan (Brunei Darussalam, Kamboja, Indonesia, Malaysia, Filipina, Thailand dan Vietnam) dengan lebih dari 4.000 siswa. Semua materi yang disajikan di sini menyatukan umpan balik dari berbagai percontohan tersebut untuk menyusun materi yang lebih relevan dan mudah digunakan.",
-      "Semua materi dari keempat unit pengajaran dirancang terutama untuk guru sejarah dan ilmu pengetahuan sosial, tetapi juga dapat digunakan pada mata pelajaran lain seperti kelas bahasa atau kelas seni."
-     ],
-     "intro_bold_last": "Isi panduan dirancang untuk tingkat sekolah menengah pertama dan juga dapat disesuaikan untuk tingkat yang lebih tinggi atau lebih rendah.",
-     "doc_download_label": "DOWNLOAD",
-     "doc_download_comment": "Link to file SharedHisSEA_Indonesian.pdf",
-     "teacher_guide": {
-      "cover_image": "teachers-guide-cover.png",
-      "title": "Panduan Guru",
-      "text": "Panduan ini bertujuan untuk membantu pendidik dalam menggunakan keempat unit pengajaran dalam Sejarah Bersama Asia Tenggara. Panduan ini menyediakan informasi dan tips tentang cara memanfaatkan atau menyesuaikan materi untuk memaksimalkan praktik mengajar mereka.",
-      "file_id": "id-teacher-guide"
-     },
-     "units": [
-      {
-       "unit": 1,
-       "label": "Unit 1",
-       "title": "Masyarakat dan Tempat",
-       "cover_image": "unit-1-people-and-places-cover.png",
-       "file_id": "id-unit-1",
-       "lines": [
-        "Pendahuluan",
-        "Pelajaran 1: Dataran banjir dan sistem sungai – Kasus Irrawaddy dan Kerajaan Bagan (atau Pagan)",
-        "Pelajaran 2: Cara hidup dan pertanian beras di lahan basah di dataran rendah; kasus Jawa",
-        "Pelajaran 3: Dataran tinggi dan pertanian; kasus Kerajaan Lanna",
-        "Pelajaran 4: Rumah-rumah dataran tinggi; Honai dan Tongkonan",
-        "Pelajaran 5: Pantai Barat Semenanjung Malaysia, Kerajaan Melaka",
-        "Pelajaran 6: Hidup di daerah pesisir – Kasus Sama/Bajau di Coral Triangle"
-       ]
-      },
-      {
-       "unit": 2,
-       "label": "Unit 2",
-       "title": "Pusat-Pusat Kekuatan Awal",
-       "cover_image": "unit-2-early-centres-of-power-cover.png",
-       "file_id": "id-unit-2",
-       "lines": [
-        "Pendahuluan",
-        "Pelajaran 1: Bagaimana orang-orang Zaman Perunggu berinteraksi di Asia?",
-        "Pelajaran 2: Bagaimana kerajaan-kerajaan kuno terorganisir?",
-        "Pelajaran 3: Apa hubungan antara para penguasa dan rakyat mereka pada zaman dulu?",
-        "Pelajaran 4: Seberapa besar kerajaan-kerajaan kuno?",
-        "Pelajaran 5: Bagaimana kebudayaan bercampur pada era Asia Tenggara kuno?"
-       ]
-      },
-      {
-       "unit": 3,
-       "label": "Unit 3",
-       "title": "Beras dan Rempah-Rempah",
-       "cover_image": "unit-3-rice-and-spice-cover.png",
-       "file_id": "id-unit-3",
-       "lines": [
-        "Pendahuluan",
-        "Pelajaran 1: Pengantar tentang budaya beras – Seberapa penting beras dalam budaya Asia Tenggara?",
-        "Pelajaran 2: Budaya makanan dan masakan Asia Tenggara; bagaimana kedudukan rempah-rempah dan produk ikan fermentasi di negara Asia Tenggara?",
-        "Pelajaran 3: Makanan, kesehatan dan penyembuhan",
-        "Pelajaran 4: Spiritualitas, mitos dan legenda",
-        "Pelajaran 5: Sejarah rempah-rempah, beras dan perekonomian Asia Tenggara",
-        "Pelajaran 6: Perdagangan rempah-rempah, dominasi Eropa dan reaksi kawasan",
-        "Pelajaran 7: Beras, modal, utang, dan kesengsaraan pedesaan di Asia Tenggara dari abad kesembilan belas hingga kedua puluh"
-       ]
-      },
-      {
-       "unit": 4,
-       "label": "Unit 4",
-       "title": "Membangun Visi Asia Tenggara",
-       "cover_image": "unit-4-envisioning-southeast-asia-cover.png",
-       "file_id": "id-unit-4",
-       "lines": [
-        "Pendahuluan",
-        "Pelajaran 1: ASEAN",
-        "Pelajaran 2: Southeast Asian Games – Sejarah, olahraga dan pembangunan masyarakat di Asia Tenggara",
-        "Pelajaran 3: Dari sejarah yang terpisah-pisah menjadi sejarah bersama – Sepak takraw",
-        "Pelajaran 4: Warisan budaya/alam Asia Tenggara – Mengapa warisan budaya penting bagi kita?",
-        "Pelajaran 5: Seni kontemporer Asia Tenggara",
-        "Pelajaran 6: Musik populer di Asia Tenggara – Antara kebudayaan global dan lokal",
-        "Pelajaran 7: Asia Tenggara, film, dan kerajaan"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "khmer",
-     "heading": "KHMER",
-     "lang": "km",
-     "font_note": "Khmer",
-     "title": "ការស្វែងយល់អំពីប្រវត្តិសាស្រ្តរួម៖",
-     "subtitle": "កញ្ចប់ឯកសារបង្រៀនសម្រាប់អាស៊ីអាគ្នេយ៍",
-     "intro": [
-      "ឯកសារគរុកោសល្យនេះគឺជាលទ្ធផលកើតចេញពីគម្រោងគ្រប់ជ្រុងជ្រោយដែលបានធ្វើឡើងចាប់ពីឆ្នាំ២០១៣ ដល់ឆ្នាំ២០១៩ ដោយអង្គការយូណេស្កូ ដោយទទួលបានការឧបត្ថម្ភគាំទ្រហិរញ្ញប្បទានពីសំណាក់សាធារណរដ្ឋកូរ៉េ។",
-      "គម្រោងនេះបានប្រមូលផ្ដុំនូវប្រវត្តិវិទូ និងបុគ្គលិកអប់រំ ក្រសួងស្ថាប័ន និងសាលារៀន គ្រូបង្រៀន និងសិស្សមកពីប្រទេសអាស៊ីអាគ្នេយ៍។ គម្រោងនេះមានគោលបំណងចម្បងបង្ហាញអំពីការអប់រំប្រវត្តិសាស្រ្តនៅក្នុងតំបន់ទៅតាមលក្ខណៈផ្សេងៗគ្នា ដោយផ្ដោតទៅលើអតីតកាលរួមដើម្បីកសាងអត្តសញ្ញាណក្នុងតំបន់នៅអនាគត។",
-      "ជំពូកទាំងនេះបានបង្កើតឡើងដោយក្រុមប្រវត្តិវិទូ និងបុគ្គលិកអប់រំពហុវិស័យជាច្រើន។ បន្ទាប់មក ជំពូកទាំងនេះ ត្រូវបានធ្វើតេស្ដនៅក្នុងប្រទេសសាកល្បងចំនួនប្រាំពីរ (ប្រទេសព្រុយណេដារូសាឡឹម កម្ពុជា ឥណ្ឌូនេស៊ី ម៉ាឡេស៊ី ហ្វីលីពីន ប្រទេសថៃ និងប្រទេសវៀតណាម) ដែលសរុបមានសិស្សជាង ៤.០០០ នាក់។ ឯកសារដែលបង្ហាញ នេះបានដាក់បញ្ចូលនូវមតិត្រលប់ពីប្រទេសសាកល្បងទាំងនេះ ដើម្បីធ្វើឱ្យឯកសារទាំងនេះមានភាពពាក់ព័ន្ធ និងងាយស្រួលយល់សម្រាប់អ្នកប្រើប្រាស់។",
-      "ឯកសារអំពីជំពូកទាំងបួនដែលនឹងត្រូវបង្រៀននេះ ត្រូវបានបង្កើតឡើងក្នុងគោលបំណងចម្បងសម្រាប់គ្រូបង្រៀនមុខវិជ្ជាប្រវត្តិសាស្រ្ត និងគ្រូបង្រៀនមុខវិជ្ជាវិទ្យាសាស្រ្តសង្គម ប៉ុន្តែឯកសារនេះក៏អាចប្រើប្រាស់នៅក្នុងគោលបំណងផ្សេងទៀត ដូចជា សម្រាប់មុខវិជ្ជាភាសាបរទេស ឬមុខវិជ្ជាសិល្បៈផងដែរ។"
-     ],
-     "intro_bold_last": "ខ្លឹមសារនៅក្នុងឯកសារនេះត្រូវបានបង្កើតឡើងសម្រាប់ថ្នាក់អនុវិទ្យាល័យ ហើយក៏អាចកែសម្រួលសម្រាប់ថ្នាក់ខ្ពស់ជាងនេះ ឬទាបជាងនេះបានទៀតផង។",
-     "doc_download_label": "DOWNLOAD",
-     "doc_download_comment": "Link to file SharedHisSEA_Cambodian.pdf",
-     "teacher_guide": {
-      "cover_image": "teachers-guide-cover.png",
-      "title": "ឯកសារណែនាំ",
-      "text": "ឯកសារណែនាំនេះ មានគោលបំណងជួយបុគ្គលិកអប់រំនៅក្នុងការបង្រៀនជំពូកទាំងបួនស្ដីពីប្រវត្តិសាស្រ្តរួមនៃអាស៊ីអាគ្នេយ៍ ឯកសារណែនាំនេះផ្ដល់នូវព័ត៌មាន និងចំណុចគន្លឹះអំពីរបៀបប្រើប្រាស់ ឬកែសម្រួលឯកសារទាំងនេះទៅតាមបរិបទដើម្បីបង្កើនប្រសិទ្ធភាពនៃការបង្រៀនរបស់ខ្លួន។",
-      "file_id": "km-teacher-guide"
-     },
-     "units": [
-      {
-       "unit": 1,
-       "label": "ជំពូក ១",
-       "title": "ប្រជាជន និងទីកន្លែង",
-       "cover_image": "unit-1-people-and-places-cover.png",
-       "file_id": "km-unit-1",
-       "lines": [
-        "សេចក្ដីផ្ដើម",
-        "មេរៀនទី ១៖ តំបន់ទំនាបលិចទឹក និងប្រព័ន្ធទន្លេ – ករណីអំពីអ៊ីរ៉ាវ៉ាឌី និងអាណាចក្របាហ្គាន",
-        "មេរៀនទី ២៖ ជីវភាពរស់នៅ និងកសិកម្មស្រូវវស្សានៅតំបន់ទំនាប– ករណីអំពីជ្វា",
-        "មេរៀនទី ៣៖ តំបន់ខ្ពង់រាប និងកសិកម្ម – ករណីអំពីអាណាចក្រឡានណា",
-        "មេរៀនទី ៤៖ ផ្ទះនៅតំបន់ខ្ពង់រាប – ហូណៃ និងតុងកូណាន",
-        "មេរៀនទី ៥៖ ឆ្នេរភាគខាងលិចឧបទ្វីបម៉ាឡេ – ព្រះរាជាណាចក្រនៃម៉ាឡាកា",
-        "មេរៀនទី ៦៖ ជីវភាពរស់នៅក្នុងតំបន់ឆ្នេរ – ករណីអំពី សាម៉ា-បាជូ នៅតំបន់ផ្កាថ្មត្រីកោណ"
-       ]
-      },
-      {
-       "unit": 2,
-       "label": "ជំពូក ២",
-       "title": "អាណាចក្រដើម",
-       "cover_image": "unit-2-early-centres-of-power-cover.png",
-       "file_id": "km-unit-2",
-       "lines": [
-        "មេរៀនផ្ដើម៖ តើប្រវត្ដិវិទូធ្វើអ្វីខ្លះ?",
-        "មេរៀនទី ១៖ តើមនុស្សនាយុគសម័យសំរិទ្ធមានទំនាក់ទំនងនឹងគ្នាយ៉ាងដូចម្ដេចនៅអាស៊ី?",
-        "មេរៀនទី ២៖ អាណាចក្របុរាណត្រូវបានរៀបចំឡើងយ៉ាងដូចម្ដេច?",
-        "មេរៀនទី ៣៖ តើទំនាក់ទំនងរវាងមេដឹកនាំ និងអ្នកក្រោមអំណាចរបស់ខ្លួននៅក្នុងសម័យបុរាណមានលក្ខណៈយ៉ាងដូចម្ដេច?",
-        "មេរៀនទី ៤៖ តើព្រះរាជាណាចក្រសម័យបុរាណមានទំហំប៉ុណ្ណា?",
-        "មេរៀនទី ៥៖ តើវប្បធម៌បានលាយចម្រុះគ្នានៅក្នុងតំបន់អាស៊ីអាគ្នេយ៍សម័យបុរាណយ៉ាងដូចម្ដេច?"
-       ]
-      },
-      {
-       "unit": 3,
-       "label": "ជំពូក ៣",
-       "title": "ដំណាំស្រូវ និងគ្រឿងទេស",
-       "cover_image": "unit-3-rice-and-spice-cover.png",
-       "file_id": "km-unit-3",
-       "lines": [
-        "សេចក្ដីផ្ដើម",
-        "មេរៀនទី ១៖ សេចក្ដីផ្ដើមអំពីវប្បធម៌ស្រូវ – តើដំណាំស្រូវមានសារៈសំខាន់កម្រិតណានៅក្នុងវប្បធម៌តំបន់អាស៊ីអាគ្នេយ៍?",
-        "មេរៀនទី ២៖ វប្បធម៌អាហារ និងគ្រឿងផ្សំសម្រាប់អាហារនៅតំបន់អាស៊ីអាគ្នេយ៍ – ៖ តើគ្រឿងទេស និងផលិតផលទឹកត្រីជូនៅក្នុងគ្រឿងផ្សំម្ហូបអាហារនៅតំបន់អាស៊ីអាគ្នេយ៍មានសារៈសំខាន់យ៉ាងណាខ្លះ?",
-        "មេរៀនទី ៣៖ អាហារ សុខភាព និងការព្យាបាល",
-        "មេរៀនទី ៤៖ ព្រលឹង អភូតកថា និង រឿងព្រេងនិទាន",
-        "មេរៀនទី ៥៖ ប្រវត្តិសាស្រ្តគ្រឿងទេស ដំណាំស្រូវ និងសេដ្ឋកិច្ចនៅតំបន់អាស៊ីអាគ្នេយ៍",
-        "មេរៀនទី ៦៖ ពាណិជ្ជកម្មគ្រឿងទេស ការត្រួតត្រារបស់ពួកអឺរ៉ុប និងការឆ្លើយតបរបស់តំបន់",
-        "មេរៀនទី ៧៖ ដំណាំស្រូវ មូលធន បំណុល និងការបាត់បង់ដីធ្លីនៅតំបន់អាស៊ីអាគ្នេយ៍ពីសតវត្សរ៍ទី១៩ និងទី ២០"
-       ]
-      },
-      {
-       "unit": 4,
-       "label": "ជំពូក ៤",
-       "title": "ចក្ខុវិស័យតំបន់អាស៊ីអាគ្នេយ៍",
-       "cover_image": "unit-4-envisioning-southeast-asia-cover.png",
-       "file_id": "km-unit-4",
-       "lines": [
-        "សេចក្ដីផ្ដើម",
-        "មេរៀនទី ១៖ អាស៊ាន",
-        "មេរៀនទី ២៖ កីឡាអាស៊ាន – ប្រវត្តិសាស្រ្ត កីឡា និងការកសាងសហគមន៍ក្នុងតំបន់អាស៊ីអាគ្នេយ៍",
-        "មេរៀនទី ៣៖ ពីប្រវត្តិសាស្រ្តផ្សេងគ្នាទៅប្រវត្តិសាស្រ្តរួម – សីប៉ាក់តាក្រ",
-        "មេរៀនទី ៤៖ វប្បធម៌/មរតកវប្បធម៌ធម្មជាតិរបស់តំបន់អាស៊ីអាគ្នេយ៍ – ហេតុអ្វីបានជាបេតិកភណ្ឌវប្បធម៌មានសារៈសំខាន់ចំពោះយើង?",
-        "មេរៀនទី ៥៖ សិល្បៈសហសម័យនៅអាស៊ីអាគ្នេយ៍",
-        "មេរៀនទី ៦៖ តន្ត្រីសម័យនៅអាស៊ីអាគ្នេយ៍ – រវាងវប្បធម៌ពិភពលោក និងវប្បធម៌ក្នុងស្រុក",
-        "មេរៀនទី ៧៖ អាស៊ីអាគ្នេយ៍ ខ្សែភាពយន្ត និងអាណាចក្រ"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "thai",
-     "heading": "THAI",
-     "lang": "th",
-     "font_note": "Thai",
-     "title": "ทำความเข้าใจประวัติศาสตร์ร่วม",
-     "subtitle": "ชุดการสอนสำหรับเอเชียตะวันออกเฉียงใต้",
-     "intro": [
-      "ชุดการสอนนี้เป็นผลจากการดำเนินโครงการขององค์การยูเนสโก ระหว่างปี พ.ศ. 2556–2562 โดยได้รับการสนับสนุนด้านงบประมาณจากสาธารณรัฐเกาหลี",
-      "โครงการนี้ได้รับความร่วมมือจากนักประวัติศาสตร์ กระทรวงศึกษาธิการและโรงเรียนต่างๆ ตลอดจนครูและนักเรียนในเอเชียตะวันออกเฉียงใต้ วัตถุประสงค์หลักคือการนำเสนอการเรียนการสอนประวัติศาสตร์ของภูมิภาคในแนวทางที่แตกต่างออกไป โดยให้ความสำคัญกับประวัติศาสตร์ร่วมกันเพื่อสร้างอัตลักษณ์ร่วมของภูมิภาคในอนาคต",
-      "หน่วยการเรียนต่างๆ ได้รับการพัฒนาขึ้นโดยคณะทำงานซึ่งประกอบด้วยนักประวัติศาสตร์และนักการศึกษา และได้นำไปทดลองใช้แบบนำร่องใน 7 ประเทศ (บรูไนดารุสซาลาม กัมพูชา อินโดนีเซีย มาเลเซีย ฟิลิปปินส์ ไทย และเวียดนาม) กับนักเรียนกว่า 4,000 คน บทเรียนที่นำเสนอในที่นี้ได้ปรับปรุงตามความคิดเห็นที่ได้รับจากการทดลองนำร่องแล้ว เพื่อให้เนื้อหามีความชัดเจน ตรงประเด็น และสะดวกต่อการนำไปใช้สอน",
-      "บทเรียนในหน่วยการสอนทั้ง 4 หน่วยได้รับการออกแบบมาสำหรับครูสอนประวัติศาสตร์และสังคมศึกษาเป็นหลัก แต่สามารถนำไปใช้กับวิชาอื่นๆ ได้ เช่น ภาษาหรือศิลปะ"
-     ],
-     "intro_bold_last": "เนื้อหาของบทเรียนออกแบบมาสำหรับนักเรียนมัธยมศึกษาตอนต้น แต่สามารถปรับใช้กับนักเรียนในระดับที่สูงกว่าหรือต่ำกว่าได้",
-     "doc_download_label": "DOWNLOAD",
-     "doc_download_comment": "Link to file SharedHisSEA_Thai.pdf",
-     "teacher_guide": {
-      "cover_image": "teachers-guide-cover.png",
-      "title": "คู่มือสำหรับครู",
-      "text": "คู่มือนี้จะช่วยให้ครูสามารถใช้หน่วยการสอนทั้ง 4 หน่วยได้อย่างเต็มที่ โดยให้ข้อมูลและคำแนะนำในการใช้หรือปรับใช้บทเรียนเหล่านี้ เพื่อให้การสอนมีประสิทธิภาพสูงสุด",
-      "file_id": "th-teacher-guide"
-     },
-     "units": [
-      {
-       "unit": 1,
-       "label": "หน่วยที่ 1",
-       "title": "ผู้คนและถิ่นฐาน",
-       "cover_image": "unit-1-people-and-places-cover.png",
-       "file_id": "th-unit-1",
-       "summary": "ผู้คนตอบสนองต่อสภาพแวดล้อมทางธรรมชาติที่แตกต่างกันในหลากหลายรูปแบบ ซึ่งส่งผลต่อโลกทัศน์และวิถีชีวิตของพวกเขา",
-       "lines": [
-        "บทเกริ่นนำ",
-        "บทเรียนที่ 1: ที่ราบน้ำท่วมถึงและโครงข่ายแม่น้ำ กรณีศึกษาลุ่มน้ำอิรวดีและอาณาจักรพุกาม",
-        "บทเรียนที่ 2: วิถีชีวิตและการปลูกข้าวแบบให้น้ำท่วมขังในพื้นที่ลุ่ม กรณีศึกษาชวา",
-        "บทเรียนที่ 3: พื้นที่สูงกับการเพาะปลูก กรณีศึกษาอาณาจักรล้านนา",
-        "บทเรียนที่ 4: บ้านเรือนบนพื้นที่สูงโฮไน (Honai) และตองโกนาน (Tongkonan)",
-        "บทเรียนที่ 5: คาบสมุทรมลายูฝั่งตะวันตก อาณาจักรมะละกา",
-        "บทเรียนที่ 6: ชีวิตบนพื้นที่ชายฝั่งกรณีศึกษาซามา-บาเจา (Sama-Bajau) ในสามเหลี่ยมปะการัง"
-       ]
-      },
-      {
-       "unit": 2,
-       "label": "หน่วยที่ 2",
-       "title": "ศูนย์กลางอำนาจยุคต้น",
-       "cover_image": "unit-2-early-centres-of-power-cover.png",
-       "file_id": "th-unit-2",
-       "summary": "กลไกการปกครองและการพึ่งพาอาศัยกันของอาณาจักรยุคแรกๆ ช่วยให้เราเห็นว่าเหตุใดเอเชียตะวันออกเฉียงใต้จึงเป็นภูมิภาคที่มีลักษณะเฉพาะตัว",
-       "lines": [
-        "บทเกริ่นนำ: นักประวัติศาสตร์ทำอะไร",
-        "บทเรียนที่ 1: คนยุคสัมฤทธิ์มีปฏิสัมพันธ์กันอย่างไรในเอเชีย?",
-        "บทเรียนที่ 2: อาณาจักรโบราณมีการจัดโครงสร้างอย่างไร?",
-        "บทเรียนที่ 3: ความสัมพันธ์ระหว่างผู้ปกครองและผู้อยู่ใต้ปกครองในสมัยโบราณเป็นอย่างไร?",
-        "บทเรียนที่ 4: อาณาจักรสมัยโบราณมีขนาดใหญ่โตเพียงใด?",
-        "บทเรียนที่ 5: วัฒนธรรมต่างๆ ผสมผสานกันอย่างไรในเอเชียตะวันออกเฉียงใต้สมัยโบราณ?"
-       ]
-      },
-      {
-       "unit": 3,
-       "label": "หน่วยที่ 3",
-       "title": "ข้าวและเครื่องเทศ",
-       "cover_image": "unit-3-rice-and-spice-cover.png",
-       "file_id": "th-unit-3",
-       "summary": "ข้าวและเครื่องเทศเป็นทรัพยากรที่มีค่าที่สุดอย่างหนึ่งของภูมิภาค และมีบทบาทสำคัญต่อพัฒนาการทางเศรษฐกิจ สังคม วัฒนธรรม และการเมือง",
-       "lines": [
-        "บทเกริ่นนำ",
-        "บทเรียนที่ 1: ทำความรู้จักวัฒนธรรมข้าว ข้าวมีความสำคัญอย่างไรในวัฒนธรรมของเอเชียตะวันออกเฉียงใต้?",
-        "บทเรียนที่ 2: วัฒนธรรมอาหารและการทำอาหารของเอเชียตะวันออกเฉียงใต้ เครื่องเทศและผลิตภัณฑ์จากการหมักปลามีความสำคัญอย่างไรในการทำอาหารของเอเชียตะวันออกเฉียงใต้?",
-        "บทเรียนที่ 3: อาหาร สุขภาพและการรักษา",
-        "บทเรียนที่ 4: จิตวิญญาณ ความเชื่อปรัมปรา และตำนาน",
-        "บทเรียนที่ 5: เครื่องเทศ ข้าว และประวัติศาสตร์เศรษฐกิจของเอเชียตะวันออกเฉียงใต้",
-        "บทเรียนที่ 6: การค้าเครื่องเทศ การครอบงำของยุโรป และการตอบโต้ของภูมิภาค",
-        "บทเรียนที่ 7: ข้าว ทุน หนี้สิน และปัญหาเดือดร้อนของชาวนาในเอเชียตะวันออกเฉียงใต้"
-       ]
-      },
-      {
-       "unit": 4,
-       "label": "หน่วยที่ 4",
-       "title": "สร้างวิสัยทัศน์เอเชียอาคเนย์",
-       "cover_image": "unit-4-envisioning-southeast-asia-cover.png",
-       "file_id": "th-unit-4",
-       "summary": "อัตลักษณ์ที่ทั้งหลากหลายและคล้ายคลึงกันของชุมชนต่างๆ ในภูมิภาคนี้ กำหนดวิสัยทัศน์แห่งอนาคตได้อย่างไร",
-       "lines": [
-        "บทเกริ่นนำ",
-        "บทเรียนที่ 1: อาเซียน",
-        "บทเรียนที่ 2: ซีเกมส์ ประวัติศาสตร์ กีฬา และการสร้างประชาคมในเอเชียตะวันออกเฉียงใต้",
-        "บทเรียนที่ 3: จากประวัติศาสตร์ที่แยกขาดกระจัดกระจายสู่ประวัติศาสตร์ร่วม: เซปักตะกร้อ",
-        "บทเรียนที่ 4: มรดกทางวัฒนธรรม/ธรรมชาติของเอเชียตะวันออกเฉียงใต้ ทำไมมรดกทางวัฒนธรรมจึงสำคัญสำหรับเรา?",
-        "บทเรียนที่ 5: ศิลปะร่วมสมัยของเอเชียตะวันออกเฉียงใต้",
-        "บทเรียนที่ 6: ดนตรียอดนิยมในเอเชียตะวันออกเฉียงใต้: ระหว่างวัฒนธรรมโลกและท้องถิ่น",
-        "บทเรียนที่ 7: เอเชียตะวันออกเฉียงใต้ ภาพยนตร์ และจักรวรรดิ"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "vietnamese",
-     "heading": "VIETNAMESE",
-     "lang": "vi",
-     "font_note": "Latin+Vietnamese diacritics",
-     "title": "Hiểu về Lịch sử Chung",
-     "subtitle": "Sách hướng dẫn giảng dạy về Đông Nam",
-     "intro": [
-      "Các tài liệu giảng dạy này là kết quả của một dự án toàn diện do UNESCO thực hiện từ năm 2013 đến 2019 với sự hỗ trợ tài chính của Hàn Quốc.",
-      "Dự án quy tụ các nhà sử học và các nhà giáo dục, các cơ quan Bộ ngành và các trường học, giáo viên và học sinh từ Đông Nam Á. Mục tiêu chính của nó là biểu đạt việc giáo dục lịch sử về khu vực theo một cách khác; tập trung vào quá khứ chung để xây dựng bản sắc khu vực trong tương lai.",
-      "Các chủ đề được phát triển bởi các nhóm đa ngành của các nhà sử học và giáo dục. Sau đó, chúng đã được thử nghiệm tại bảy quốc gia thí điểm (Brunei Darussalam, Campuchia, Indonesia, Malaysia, Philippines, Thái Lan và Việt Nam) với hơn 4.000 học sinh. Các tài liệu được trình bày ở đây đã kết hợp cả những phản hồi, nhận xét từ những đợt thí điểm đó để cho ra bộ tài liệu phù hợp hơn và thân thiện hơn với người sử dụng",
-      "Các tài liệu của bốn chủ đề này được thiết kế chủ yếu dành cho giáo viên giảng dạy môn lịch sử và khoa học xã hội, nhưng chúng cũng có thể sử dụng được trong các môn học khác như ngôn ngữ hoặc nghệ thuật."
-     ],
-     "intro_bold_last": "Nội dung được thiết kế cho cấp trung học cơ sở và cũng có thể chỉnh sửa cho phù hợp với bậc học cao hơn hoặc thấp hơn.",
-     "doc_download_label": "DOWNLOAD",
-     "doc_download_comment": "Link to file SharedHisSEA_Vietnamese.pdf",
-     "teacher_guide": {
-      "cover_image": "teachers-guide-cover.png",
-      "title": "Sách hướng dẫn",
-      "text": "Sách hướng dẫn này nhằm mục đích hỗ trợ các giáo viên sử dụng để giảng dạy bốn chủ đề về Lịch sử Chung của Đông Nam Á. Sách cung cấp thông tin và hướng dẫn giáo viên về cách sử dụng hoặc điều chỉnh các tài liệu này để tối đa hóa việc thực hành giảng dạy của họ.",
-      "file_id": "vi-teacher-guide"
-     },
-     "units": [
-      {
-       "unit": 1,
-       "label": "Chủ đề 1",
-       "title": "Con người và Nơi chốn",
-       "cover_image": "unit-1-people-and-places-cover.png",
-       "file_id": "vi-unit-1",
-       "lines": [
-        "Bài Giới thiệu",
-        "Bài 1: Đồng bằng ngập nước và hệ thống sông ngòi – Trường hợp của Irrawaddy và Vương quốc Bagan",
-        "Bài 2: Lối sống và nông nghiệp lúa nước ở vùng thấp – Trường hợp của Java",
-        "Bài 3: Vùng cao nguyên và nông nghiệp – Trường hợp của Vương quốc Lanna",
-        "Bài 4: Nhà ở vùng cao – Honai và Tongkonan",
-        "Bài 5: Bán đảo West Coast Malay – Vương quốc Melaka",
-        "Bài 6: Đời sống ở vùng duyên hải – Trường hợp của Sama-Bajau ở Tam giác san hô"
-       ]
-      },
-      {
-       "unit": 2,
-       "label": "Chủ đề 2",
-       "title": "Những trung tâm quyền lực sớm",
-       "cover_image": "unit-2-early-centres-of-power-cover.png",
-       "file_id": "vi-unit-2",
-       "lines": [
-        "Bài Giới thiệu: Các Nhà Sử học làm gì?",
-        "Bài 1: Người thời đại đồ đồng đã tương tác ở châu Á như thế nào?",
-        "Bài 2: Các vương quốc cổ đại được tổ chức như thế nào?",
-        "Bài 3: Mối quan hệ giữa người cai trị và thần dân của họ trong thời cổ đại là gì?",
-        "Bài 4: Các vương quốc cổ đại lớn đến mức nào?",
-        "Bài 5: Các nền văn hóa đã hòa trộn với nhau ở Đông Nam Á cổ đại như thế nào?"
-       ]
-      },
-      {
-       "unit": 3,
-       "label": "Chủ đề 3",
-       "title": "Lúa gạo và Gia vị",
-       "cover_image": "unit-3-rice-and-spice-cover.png",
-       "file_id": "vi-unit-3",
-       "lines": [
-        "Bài Giới thiệu",
-        "Bài 1: Giới thiệu về các nền văn hóa lúa gạo – Gạo có ý nghĩa như thế nào trong các nền văn hóa của Đông Nam Á?",
-        "Bài 2: Văn hóa ẩm thực và ẩm thực của Đông Nam Á – Tầm quan trọng của gia vị và các sản phẩm cá lên men trong ẩm thực Đông Nam Á là gì?",
-        "Bài 3: Thực phẩm, sức khỏe và chữa bệnh",
-        "Bài 4: Tâm linh, thần thoại và truyền thuyết",
-        "Bài 5: Gia vị, gạo và lịch sử kinh tế của Đông Nam Á",
-        "Bài 6: Buôn bán gia vị, sự thống trị của châu Âu và phản ứng khu vực",
-        "Bài 7: Gạo, vốn, nợ và khó khăn nông thôn ở Đông Nam Á từ thế kỷ XIX đến thế kỷ XX"
-       ]
-      },
-      {
-       "unit": 4,
-       "label": "Chủ đề 4",
-       "title": "Hình dung Đông Nam Á",
-       "cover_image": "unit-4-envisioning-southeast-asia-cover.png",
-       "file_id": "vi-unit-4",
-       "lines": [
-        "Bài Giới thiệu",
-        "Bài 1: ASEAN",
-        "Bài 2: Đại hội thể thao Đông Nam Á – Lịch sử, thể thao và việc xây dựng cộng đồng ở Đông Nam Á",
-        "Bài 3: Từ phân mảnh đến lịch sử chia sẻ – Sepak takraw",
-        "Bài 4: Di sản văn hóa / thiên nhiên của Đông Nam Á – Tại sao di sản văn hóa lại quan trọng với chúng ta?",
-        "Bài 5: Nghệ thuật đương đại của Đông Nam Á",
-        "Bài 6: Âm nhạc đại chúng ở Đông Nam Á – Giữa văn hóa toàn cầu và địa phương",
-        "Bài 7: Đông Nam Á, phim ảnh và đế chế"
-       ]
       }
      ]
     }
@@ -1005,7 +769,7 @@
       "meta": "PDF · 73 MB"
      },
      "thai_note": {
-      "text": "Thai version (ภาษาไทย) please contact Sarakadee Magazine",
+      "text": "Thai version Sarakadee Magazine",
       "link_text": "Sarakadee Magazine",
       "external_url": "https://www.sarakadee.com/contact/"
      },
@@ -1023,7 +787,7 @@
       "meta": "PDF · 64 MB"
      },
      "thai_note": {
-      "text": "Thai version (ภาษาไทย) please contact Sarakadee Magazine",
+      "text": "Thai version Sarakadee Magazine",
       "link_text": "Sarakadee Magazine",
       "external_url": "https://www.sarakadee.com/contact/"
      },
@@ -1046,7 +810,8 @@
    "size_label": "43 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 1_People and Places EN.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 100,
-   "evidence_first_lines": "nderstanding Shared Histories: | A Teaching Package for Southeast Asia | Understanding Shared Histories: A Teaching Package for Southeast Asia | U | Unit 1: People and Places | People and | Places | Unit 1"
+   "evidence_first_lines": "nderstanding Shared Histories: | A Teaching Package for Southeast Asia | Understanding Shared Histories: A Teaching Package for Southeast Asia | U | Unit 1: People and Places | People and | Places | Unit 1",
+   "used_in_pv": true
   },
   {
    "id": "en-unit-2",
@@ -1061,7 +826,8 @@
    "size_label": "54 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 2_Early Centres of Power EN.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 80,
-   "evidence_first_lines": "Understanding Shared Histories: A Teaching Package for Southeast Asia | Unit 2: Early Centres of Power"
+   "evidence_first_lines": "Understanding Shared Histories: A Teaching Package for Southeast Asia | Unit 2: Early Centres of Power",
+   "used_in_pv": true
   },
   {
    "id": "en-unit-3",
@@ -1076,7 +842,8 @@
    "size_label": "129 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 3_Rice and Spice EN.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 202,
-   "evidence_first_lines": "Understanding Shared Histories: A Teaching Package for Southeast Asia | Unit 3: Rice and Spice"
+   "evidence_first_lines": "Understanding Shared Histories: A Teaching Package for Southeast Asia | Unit 3: Rice and Spice",
+   "used_in_pv": true
   },
   {
    "id": "en-unit-4",
@@ -1091,7 +858,8 @@
    "size_label": "21 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 4_Envisioning Southeast Asia EN.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 198,
-   "evidence_first_lines": "Understanding Shared Histories: A Teaching Package for Southeast Asia | Unit 4: Envisioning Southeast Asia"
+   "evidence_first_lines": "Understanding Shared Histories: A Teaching Package for Southeast Asia | Unit 4: Envisioning Southeast Asia",
+   "used_in_pv": true
   },
   {
    "id": "en-teacher-guide",
@@ -1106,7 +874,8 @@
    "size_label": "15 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Teacher Guide EN.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 84,
-   "evidence_first_lines": "Understanding Shared Histories: A Teaching Package for Southeast Asia | Teacher's Guide"
+   "evidence_first_lines": "Understanding Shared Histories: A Teaching Package for Southeast Asia | Teacher's Guide",
+   "used_in_pv": true
   },
   {
    "id": "en-intro-lesson",
@@ -1121,7 +890,8 @@
    "size_label": "4.1 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Intro Lesson EN.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 13,
-   "evidence_first_lines": "INTRODUCTORY | LESSON | WHAT DO | HISTORIANS | DO? | Introductory Lesson | 68 | Introductory lesson: | What do historians do? | Subject | History/Social Studies | Topic | What do historians do? | Key idea | Historians study sources to understand the past. Thei"
+   "evidence_first_lines": "INTRODUCTORY | LESSON | WHAT DO | HISTORIANS | DO? | Introductory Lesson | 68 | Introductory lesson: | What do historians do? | Subject | History/Social Studies | Topic | What do historians do? | Key idea | Historians study sources to understand the past. Thei",
+   "used_in_pv": true
   },
   {
    "id": "id-teacher-guide",
@@ -1136,7 +906,8 @@
    "size_label": "2.3 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Teacher Guide_Indonesian.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 89,
-   "evidence_first_lines": "Republik Korea | Funds-in-Trust | Memahami Sejarah Bersama: | Paket Pengajaran untuk Asia Tenggara | Panduan Guru | Ini adalah terjemahan tidak resmi. Silahkan merujuk ke versi bahasa Inggris | jika verifikasi diperlukan. | Memahami Sejarah Bersama: | Paket Pe"
+   "evidence_first_lines": "Republik Korea | Funds-in-Trust | Memahami Sejarah Bersama: | Paket Pengajaran untuk Asia Tenggara | Panduan Guru | Ini adalah terjemahan tidak resmi. Silahkan merujuk ke versi bahasa Inggris | jika verifikasi diperlukan. | Memahami Sejarah Bersama: | Paket Pe",
+   "used_in_pv": false
   },
   {
    "id": "id-unit-1",
@@ -1151,7 +922,8 @@
    "size_label": "5.5 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 1_Indonesian.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 125,
-   "evidence_first_lines": "1 | Memahami Sejarah Bersama: | Sebuah Paket Pengajaran untuk Asia Tenggara | Unit 1: | Masyarakat dan Tempat | Ini adalah terjemahan tidak resmi. Silahkan merujuk ke versi bahasa Inggris jika | verifikasi diperlukan. | Unit 1: Masyarakat dan Tempat | Pelajara"
+   "evidence_first_lines": "1 | Memahami Sejarah Bersama: | Sebuah Paket Pengajaran untuk Asia Tenggara | Unit 1: | Masyarakat dan Tempat | Ini adalah terjemahan tidak resmi. Silahkan merujuk ke versi bahasa Inggris jika | verifikasi diperlukan. | Unit 1: Masyarakat dan Tempat | Pelajara",
+   "used_in_pv": true
   },
   {
    "id": "id-unit-2",
@@ -1166,7 +938,8 @@
    "size_label": "1.8 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 2_Indonesian.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 81,
-   "evidence_first_lines": "Memahami Sejarah Bersama: | Sebuah Paket Pengajaran untuk Asia Tenggara | Unit 2: | Pusat-Pusat Kekuatan Awal | Ini adalah terjemahan tidak resmi. Silahkan merujuk ke versi bahasa Inggris jika | verifikasi diperlukan. | 1 | 2"
+   "evidence_first_lines": "Memahami Sejarah Bersama: | Sebuah Paket Pengajaran untuk Asia Tenggara | Unit 2: | Pusat-Pusat Kekuatan Awal | Ini adalah terjemahan tidak resmi. Silahkan merujuk ke versi bahasa Inggris jika | verifikasi diperlukan. | 1 | 2",
+   "used_in_pv": true
   },
   {
    "id": "id-unit-3",
@@ -1181,7 +954,8 @@
    "size_label": "3.7 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 3_Indonesian.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 248,
-   "evidence_first_lines": "1 | Memahami Sejarah Bersama: | Sebuah Paket Pengajaran untuk Asia Tenggara | Unit 3: | Beras dan Rempah-Rempah | Ini adalah terjemahan tidak resmi. Silahkan merujuk ke versi bahasa Inggris | jika verifikasi diperlukan. | Unit 3: Beras dan Rempah-Rempah | Pela"
+   "evidence_first_lines": "1 | Memahami Sejarah Bersama: | Sebuah Paket Pengajaran untuk Asia Tenggara | Unit 3: | Beras dan Rempah-Rempah | Ini adalah terjemahan tidak resmi. Silahkan merujuk ke versi bahasa Inggris | jika verifikasi diperlukan. | Unit 3: Beras dan Rempah-Rempah | Pela",
+   "used_in_pv": true
   },
   {
    "id": "id-unit-4",
@@ -1196,7 +970,8 @@
    "size_label": "3.5 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 4_Indonesian.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 279,
-   "evidence_first_lines": "1 | Memahami Sejarah Bersama: | Sebuah Paket Pengajaran untuk Asia Tenggara | Unit 4: | Membangun Visi Asia Tenggara | Ini adalah terjemahan tidak resmi. Silahkan merujuk ke versi bahasa Inggris jika | verifikasi diperlukan. | Unit 4 Asia Tenggara dan Dunia | "
+   "evidence_first_lines": "1 | Memahami Sejarah Bersama: | Sebuah Paket Pengajaran untuk Asia Tenggara | Unit 4: | Membangun Visi Asia Tenggara | Ini adalah terjemahan tidak resmi. Silahkan merujuk ke versi bahasa Inggris jika | verifikasi diperlukan. | Unit 4 Asia Tenggara dan Dunia | ",
+   "used_in_pv": true
   },
   {
    "id": "km-teacher-guide",
@@ -1211,7 +986,8 @@
    "size_label": "1.9 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Teacher Guide_Khmer.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 95,
-   "evidence_first_lines": "Republic of Korea | Funds-in-Trust | ការស្វែងយល់អំពីប្រវត្តិសាស្រវតរ ួម៖ | កញ្ច រ់ឯកសាររងប្ងៀនវប្ារ់ | អាវ ីអាងនេយ ៍ | “ននេះគឺជាការបកប្របនរៅផ្ល ូវការ។ សូមនោងនៅភាសាអង់នគេ ស របសិននបើររូវការនផ្ទៀងផ្ទរ់” ។ | 1 | ប | ោះពុម្ពផ្សាយបៅក្នុងឆ្នាំ២០១៩ | អងគការអប់រ ាំវ ិទ"
+   "evidence_first_lines": "Republic of Korea | Funds-in-Trust | ការស្វែងយល់អំពីប្រវត្តិសាស្រវតរ ួម៖ | កញ្ច រ់ឯកសាររងប្ងៀនវប្ារ់ | អាវ ីអាងនេយ ៍ | “ននេះគឺជាការបកប្របនរៅផ្ល ូវការ។ សូមនោងនៅភាសាអង់នគេ ស របសិននបើររូវការនផ្ទៀងផ្ទរ់” ។ | 1 | ប | ោះពុម្ពផ្សាយបៅក្នុងឆ្នាំ២០១៩ | អងគការអប់រ ាំវ ិទ",
+   "used_in_pv": false
   },
   {
    "id": "km-unit-1",
@@ -1226,7 +1002,8 @@
    "size_label": "7.9 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 1_Khmer.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 114,
-   "evidence_first_lines": "ល ើកកម្ព ស់កិចចសនទ នាអនដ រវប្បធម្៌ និងវប្បធម្៌សនត ិភារ | លៅកនុងតំប្ន់អាសីអាលនេ យ៍តាម្រយៈការសិកាព្ប្វតត ិសាស្រសតរ ួម្ | ជំរូក ១ | ព្ប្ជាជន និងទីកន្នែ ង | “ននេះគឺជាការបកប្របនរៅផ្ល ូវការ។ សូមនោងនៅភាសាអង់នគេ ស របសិននបើររូវការនផ្ទៀងផ្ទរ់” ។ | ជំពូក ១៖ ប្រជាជន និងទី"
+   "evidence_first_lines": "ល ើកកម្ព ស់កិចចសនទ នាអនដ រវប្បធម្៌ និងវប្បធម្៌សនត ិភារ | លៅកនុងតំប្ន់អាសីអាលនេ យ៍តាម្រយៈការសិកាព្ប្វតត ិសាស្រសតរ ួម្ | ជំរូក ១ | ព្ប្ជាជន និងទីកន្នែ ង | “ននេះគឺជាការបកប្របនរៅផ្ល ូវការ។ សូមនោងនៅភាសាអង់នគេ ស របសិននបើររូវការនផ្ទៀងផ្ទរ់” ។ | ជំពូក ១៖ ប្រជាជន និងទី",
+   "used_in_pv": true
   },
   {
    "id": "km-unit-2",
@@ -1241,7 +1018,8 @@
    "size_label": "3.9 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 2_Khmer.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 90,
-   "evidence_first_lines": "មេម ៀនម្ដ ើេ៖ ម ើប្រវ ដ ិវ ទ ូ ម្វ ើអ្វើខ្លះ? | “ននេះគឺជាការបកប្របនរៅផ្ល ូវការ។ សូមនោងនៅភាសាអង់នគេ ស របសិននបើររូវការនផ្ទៀងផ្ទរ់” ។ | មេម ៀនម្ដ ើេ៖វម ើប្រវ ដ ិ វ ទ ូ ម្វ ើអ្វើខ្លះ? | េុខ្វ ទជា៖ | ប្រធានរ ៖វ | សប្េិ ៖វ | គំនិ ិំខាន់៖ | ិសនាទានគនល ឹះ៖ | ចំនួនវគគ "
+   "evidence_first_lines": "មេម ៀនម្ដ ើេ៖ ម ើប្រវ ដ ិវ ទ ូ ម្វ ើអ្វើខ្លះ? | “ននេះគឺជាការបកប្របនរៅផ្ល ូវការ។ សូមនោងនៅភាសាអង់នគេ ស របសិននបើររូវការនផ្ទៀងផ្ទរ់” ។ | មេម ៀនម្ដ ើេ៖វម ើប្រវ ដ ិ វ ទ ូ ម្វ ើអ្វើខ្លះ? | េុខ្វ ទជា៖ | ប្រធានរ ៖វ | សប្េិ ៖វ | គំនិ ិំខាន់៖ | ិសនាទានគនល ឹះ៖ | ចំនួនវគគ ",
+   "used_in_pv": true
   },
   {
    "id": "km-unit-3",
@@ -1256,7 +1034,8 @@
    "size_label": "6.2 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 3_Khmer.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 241,
-   "evidence_first_lines": "ត ើក្ក្ដព រ់ក្ិចចរនទ នាអនេ រវប្បធដ៌ និងវប្បធដ៌រនត ិភាព | តៅក្នុង ំប្ន់អារ៊ីអាតនេ យ៍តាដរយៈការរិក្ាស្ប្វ ត ិសាស្រ ត រ ួដ | ជំពូក្៣ | ដំណ ំស្រូ វ និងតស្នឿងតេរ | “ននេះគឺជាការបកប្របនរៅផ្ល ូវការ។ សូមនោងនៅភាសាអង់នគេ ស របសិននបើររូវការនផ្ទៀងផ្ទរ់” ។ | ជំពូកទី ៣៖ ដំណំស្"
+   "evidence_first_lines": "ត ើក្ក្ដព រ់ក្ិចចរនទ នាអនេ រវប្បធដ៌ និងវប្បធដ៌រនត ិភាព | តៅក្នុង ំប្ន់អារ៊ីអាតនេ យ៍តាដរយៈការរិក្ាស្ប្វ ត ិសាស្រ ត រ ួដ | ជំពូក្៣ | ដំណ ំស្រូ វ និងតស្នឿងតេរ | “ននេះគឺជាការបកប្របនរៅផ្ល ូវការ។ សូមនោងនៅភាសាអង់នគេ ស របសិននបើររូវការនផ្ទៀងផ្ទរ់” ។ | ជំពូកទី ៣៖ ដំណំស្",
+   "used_in_pv": true
   },
   {
    "id": "km-unit-4",
@@ -1271,7 +1050,8 @@
    "size_label": "4.9 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 4_Khmer.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 299,
-   "evidence_first_lines": "គ្ ើកកេព ស់កិចចសនទ នាអនដ វបបធេ៌ និងវបបធេ៌សនត ិភាព | គ្ៅកនុងតំបន់អាស៊ីអាគ្នេ យ៍តាេ យៈកា សិកាប្បវតត ិសស្រសត ួេ | ជំពូក ៤៖ | ចកខុ វ ិស័យតំបន់អាស៊ីអាគ្នេ យ៍ | “ននេះគឺជាការបកប្របនរៅផ្ល ូវការ។ សូមនោងនៅភាសាអង់នគេ ស របសិននបើររូវការនផ្ទៀងផ្ទរ់” ។ | ជំពូក៤ ៖ចកខុ វ ិស័យត"
+   "evidence_first_lines": "គ្ ើកកេព ស់កិចចសនទ នាអនដ វបបធេ៌ និងវបបធេ៌សនត ិភាព | គ្ៅកនុងតំបន់អាស៊ីអាគ្នេ យ៍តាេ យៈកា សិកាប្បវតត ិសស្រសត ួេ | ជំពូក ៤៖ | ចកខុ វ ិស័យតំបន់អាស៊ីអាគ្នេ យ៍ | “ននេះគឺជាការបកប្របនរៅផ្ល ូវការ។ សូមនោងនៅភាសាអង់នគេ ស របសិននបើររូវការនផ្ទៀងផ្ទរ់” ។ | ជំពូក៤ ៖ចកខុ វ ិស័យត",
+   "used_in_pv": true
   },
   {
    "id": "th-teacher-guide",
@@ -1286,7 +1066,8 @@
    "size_label": "3.0 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Teacher Guide_Thai.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 75,
-   "evidence_first_lines": "Republic of Korea | Funds-in-Trust | ทำควำมเข้ำใจประวัติศำสตร์ร่วม: | ชุดกำรสอนสำหรับเอเชียตะวันออกเฉียงใต้ | ฉบับแปลอย่างไม่เป็ นทางการ | โปรดอ้างอิงต้นฉบับภาษาอังกฤษหากจาเป็ นต้องมีการตรวจพิสูจน์ | 1 | จัดพิมพ์ในปี พ.ศ. 2562 โดยองค์กำรเพื่อกำรศึกษำ วิทยำศำสต"
+   "evidence_first_lines": "Republic of Korea | Funds-in-Trust | ทำควำมเข้ำใจประวัติศำสตร์ร่วม: | ชุดกำรสอนสำหรับเอเชียตะวันออกเฉียงใต้ | ฉบับแปลอย่างไม่เป็ นทางการ | โปรดอ้างอิงต้นฉบับภาษาอังกฤษหากจาเป็ นต้องมีการตรวจพิสูจน์ | 1 | จัดพิมพ์ในปี พ.ศ. 2562 โดยองค์กำรเพื่อกำรศึกษำ วิทยำศำสต",
+   "used_in_pv": false
   },
   {
    "id": "th-unit-1",
@@ -1301,7 +1082,8 @@
    "size_label": "7.5 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 1_Thai.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 137,
-   "evidence_first_lines": "ส่งเสริมการสานเสวนาข้ามวัฒนธรรมและสันติวัฒนธรรมในเอเชียตะวันออกเฉียงใต้ผ่าน | ประวัติศาสตร์ร่วม | หน่วยที่ 1: | ผู้คนและถิ่นฐาน | ฉบับแปลอย่างไม่เป็ นทางการ โปรดอ้างอิ งต้นฉบับภาษาอังกฤษหากจาเป็ นต้องมีการตรวจพิ สูจน์ | 1 | เกริ่นนำ | หน่วยผู้คนและถิ่นฐานนี ้ก"
+   "evidence_first_lines": "ส่งเสริมการสานเสวนาข้ามวัฒนธรรมและสันติวัฒนธรรมในเอเชียตะวันออกเฉียงใต้ผ่าน | ประวัติศาสตร์ร่วม | หน่วยที่ 1: | ผู้คนและถิ่นฐาน | ฉบับแปลอย่างไม่เป็ นทางการ โปรดอ้างอิ งต้นฉบับภาษาอังกฤษหากจาเป็ นต้องมีการตรวจพิ สูจน์ | 1 | เกริ่นนำ | หน่วยผู้คนและถิ่นฐานนี ้ก",
+   "used_in_pv": true
   },
   {
    "id": "th-unit-2",
@@ -1316,7 +1098,8 @@
    "size_label": "4.1 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 2_Thai.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 121,
-   "evidence_first_lines": "ส่งเสริมการสานเสวนาระหว่างวัฒนธรรมและวัฒนธรรมแห่งสันติภาพในเอเชีย | ตะวันออกเฉี ยงใต้ผ่านประวัติศาสตร์ร่วม | หน่วยที่ 2: | ศูนย์กลางอานาจยุคต้น | ฉบับแปลอย่างไม่เป็ นทางการ | โปรดอ้างอิ งต้นฉบับภาษาอังกฤษหากจาเป็ นต้องมีการตรวจพิ สูจน์ | 1 | เกริ่นนา | ศูนย์กล"
+   "evidence_first_lines": "ส่งเสริมการสานเสวนาระหว่างวัฒนธรรมและวัฒนธรรมแห่งสันติภาพในเอเชีย | ตะวันออกเฉี ยงใต้ผ่านประวัติศาสตร์ร่วม | หน่วยที่ 2: | ศูนย์กลางอานาจยุคต้น | ฉบับแปลอย่างไม่เป็ นทางการ | โปรดอ้างอิ งต้นฉบับภาษาอังกฤษหากจาเป็ นต้องมีการตรวจพิ สูจน์ | 1 | เกริ่นนา | ศูนย์กล",
+   "used_in_pv": true
   },
   {
    "id": "th-unit-3",
@@ -1331,7 +1114,8 @@
    "size_label": "6.7 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 3_Thai.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 284,
-   "evidence_first_lines": "การส่งเสริมการสานเสวนาระหว่างวัฒนธรรมและวัฒนธรรมแห่งสันติภาพในเอเชียตะวันออกเฉียง | ใต้ผ่านประวัติศาสตร์ร่วม | หน่วยที่ 3: | ข้าวและเครื่องเทศ | ฉบับแปลอย่างไม่เป็ นทางการ | โปรดอ้างอิ งต้นฉบับภาษาอังกฤษหากจําเป็ นต้องมีการตรวจพิ สูจน์ | 1 | เกริ่นนํา | ข้ าวแ"
+   "evidence_first_lines": "การส่งเสริมการสานเสวนาระหว่างวัฒนธรรมและวัฒนธรรมแห่งสันติภาพในเอเชียตะวันออกเฉียง | ใต้ผ่านประวัติศาสตร์ร่วม | หน่วยที่ 3: | ข้าวและเครื่องเทศ | ฉบับแปลอย่างไม่เป็ นทางการ | โปรดอ้างอิ งต้นฉบับภาษาอังกฤษหากจําเป็ นต้องมีการตรวจพิ สูจน์ | 1 | เกริ่นนํา | ข้ าวแ",
+   "used_in_pv": true
   },
   {
    "id": "th-unit-4",
@@ -1346,7 +1130,8 @@
    "size_label": "3.8 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 4_Thai.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 256,
-   "evidence_first_lines": "ส่งเสริมการสานเสวนาระหว่างวัฒนธรรมและวัฒนธรรมแห่งสันติภาพในเอเชีย | ตะวันออกเฉี ยงใต้ผ่านประวัติศาสตร์ร่วม | หน่วยที่ 4: | สร้างวิสัยทัศน์เอเชียตะวันออกเฉียงใต้ | ฉบับแปลอย่างไม่เป็ นทางการ | โปรดอ้างอิ งต้นฉบับภาษาอังกฤษหากจําเป็ นต้องมีการตรวจพิ สูจน์ | 1 | "
+   "evidence_first_lines": "ส่งเสริมการสานเสวนาระหว่างวัฒนธรรมและวัฒนธรรมแห่งสันติภาพในเอเชีย | ตะวันออกเฉี ยงใต้ผ่านประวัติศาสตร์ร่วม | หน่วยที่ 4: | สร้างวิสัยทัศน์เอเชียตะวันออกเฉียงใต้ | ฉบับแปลอย่างไม่เป็ นทางการ | โปรดอ้างอิ งต้นฉบับภาษาอังกฤษหากจําเป็ นต้องมีการตรวจพิ สูจน์ | 1 | ",
+   "used_in_pv": true
   },
   {
    "id": "vi-teacher-guide",
@@ -1361,7 +1146,8 @@
    "size_label": "2.5 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Teacher Guide_Vietnamese.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 67,
-   "evidence_first_lines": "Republic of Korea | Funds-in-Trust | Hiểu về Lịch sử Chung: | Sách hướng dẫn giảng dạy về Đông Nam | Bản dịch không chính thức. Xin xem bản tiếng Anh nếu cần kiểm chứng. | 1 | Được xuất bản vào năm 2019 bởi Tổ chức Giáo dục, Khoa học và Văn hóa của Liên Hợp Qu"
+   "evidence_first_lines": "Republic of Korea | Funds-in-Trust | Hiểu về Lịch sử Chung: | Sách hướng dẫn giảng dạy về Đông Nam | Bản dịch không chính thức. Xin xem bản tiếng Anh nếu cần kiểm chứng. | 1 | Được xuất bản vào năm 2019 bởi Tổ chức Giáo dục, Khoa học và Văn hóa của Liên Hợp Qu",
+   "used_in_pv": false
   },
   {
    "id": "vi-unit-1",
@@ -1376,7 +1162,8 @@
    "size_label": "6.5 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 1_Vietnamese.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 132,
-   "evidence_first_lines": "Thúc đẩy Đối thoại Liên Văn hoá vì Văn hoá Hoà bình | ở Đông Nam Á thông qua nền tảng Lịch Sử Chung | Chủ đề 1: | Con người và Nơi chốn | Bản dịch không chính thức. Xin xem bản tiếng Anh nếu cần kiểm chứng. | Chủ đề 1: Con người và nơi chốn | Bài 1: Các đồng b"
+   "evidence_first_lines": "Thúc đẩy Đối thoại Liên Văn hoá vì Văn hoá Hoà bình | ở Đông Nam Á thông qua nền tảng Lịch Sử Chung | Chủ đề 1: | Con người và Nơi chốn | Bản dịch không chính thức. Xin xem bản tiếng Anh nếu cần kiểm chứng. | Chủ đề 1: Con người và nơi chốn | Bài 1: Các đồng b",
+   "used_in_pv": true
   },
   {
    "id": "vi-unit-2",
@@ -1391,7 +1178,8 @@
    "size_label": "6.1 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 2_Vietnamese.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 95,
-   "evidence_first_lines": "Thúc đẩy Đối thoại Liên Văn hoá vì Văn hoá Hoà bình ở | Đông Nam Á thông qua nền tảng Lịch Sử Chung | Chủ đề 2: Những Trung tâm Quyền lực Sớm | Bài Giới thiệu: Các Nhà Sử học làm gì? | Bản dịch không chính thức. Xin xem bản tiếng Anh nếu cần kiểm chứng. | Bài "
+   "evidence_first_lines": "Thúc đẩy Đối thoại Liên Văn hoá vì Văn hoá Hoà bình ở | Đông Nam Á thông qua nền tảng Lịch Sử Chung | Chủ đề 2: Những Trung tâm Quyền lực Sớm | Bài Giới thiệu: Các Nhà Sử học làm gì? | Bản dịch không chính thức. Xin xem bản tiếng Anh nếu cần kiểm chứng. | Bài ",
+   "used_in_pv": true
   },
   {
    "id": "vi-unit-3",
@@ -1406,7 +1194,8 @@
    "size_label": "5.8 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 3_Vietnamese.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 303,
-   "evidence_first_lines": "Thúc đẩy Đối thoại Liên Văn hoá và Văn hoá Hoà bình | ở Đông Nam Á thông qua nền tảng Lịch Sử Chung | Chủ đề 3: | Lúa gạo và Gia vị | Bản dịch không chính thức. Xin xem bản tiếng Anh nếu cần kiểm chứng. | Chủ đề 3: Lúa gạo và Gia vị | Bài 1: Giới thiệu về Văn "
+   "evidence_first_lines": "Thúc đẩy Đối thoại Liên Văn hoá và Văn hoá Hoà bình | ở Đông Nam Á thông qua nền tảng Lịch Sử Chung | Chủ đề 3: | Lúa gạo và Gia vị | Bản dịch không chính thức. Xin xem bản tiếng Anh nếu cần kiểm chứng. | Chủ đề 3: Lúa gạo và Gia vị | Bài 1: Giới thiệu về Văn ",
+   "used_in_pv": true
   },
   {
    "id": "vi-unit-4",
@@ -1421,7 +1210,8 @@
    "size_label": "4.9 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ Unit 4_Vietnamese.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 280,
-   "evidence_first_lines": "Thúc đẩy Đối thoại Liên Văn hoá và Văn hoá Hoà bình | ở Đông Nam Á thông qua nền tảng Lịch Sử Chung | Chủ đề 4 | Hình dung về Đông Nam Á | Bản dịch không chính thức. Xin xem bản tiếng Anh nếu cần kiểm chứng. | Unit 4 South-East Asian and the World | Lesson 1 A"
+   "evidence_first_lines": "Thúc đẩy Đối thoại Liên Văn hoá và Văn hoá Hoà bình | ở Đông Nam Á thông qua nền tảng Lịch Sử Chung | Chủ đề 4 | Hình dung về Đông Nam Á | Bản dịch không chính thức. Xin xem bản tiếng Anh nếu cần kiểm chứng. | Unit 4 South-East Asian and the World | Lesson 1 A",
+   "used_in_pv": true
   },
   {
    "id": "en-book-1",
@@ -1436,7 +1226,8 @@
    "size_label": "73 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ 5.1 We All Eat Rice EN.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 18,
-   "evidence_first_lines": ""
+   "evidence_first_lines": "",
+   "used_in_pv": true
   },
   {
    "id": "en-book-2",
@@ -1451,14 +1242,14 @@
    "size_label": "64 MB",
    "manifest_key_hint": "drive-1125/sh55/<ชื่อปลอดภัยของ 5.2 Secret of Spices EN.pdf> (media-dev เป็นคนกำหนดคีย์จริง — จับคู่ด้วย `src`)",
    "pages": 18,
-   "evidence_first_lines": ""
+   "evidence_first_lines": "",
+   "used_in_pv": true
   }
  ],
  "downloads_in_doc": [
   {
-   "para": 42,
+   "para": 10,
    "text": "Unit 1",
-   "anchor_text": "Unit 1",
    "highlighted": false,
    "doc_comment": "Link to file U1.pdf",
    "doc_filename": "U1.pdf",
@@ -1467,9 +1258,8 @@
    "external_url": null
   },
   {
-   "para": 45,
+   "para": 13,
    "text": "Unit 2",
-   "anchor_text": "Unit 2",
    "highlighted": false,
    "doc_comment": "Link to file U2.pdf",
    "doc_filename": "U2.pdf",
@@ -1478,9 +1268,8 @@
    "external_url": null
   },
   {
-   "para": 49,
+   "para": 17,
    "text": "Unit 3",
-   "anchor_text": "Unit 3",
    "highlighted": false,
    "doc_comment": "Link to file U3.pdf",
    "doc_filename": "U3.pdf",
@@ -1489,9 +1278,8 @@
    "external_url": null
   },
   {
-   "para": 53,
+   "para": 21,
    "text": "Unit 4",
-   "anchor_text": "Unit 4",
    "highlighted": false,
    "doc_comment": "Link to file U4.pdf",
    "doc_filename": "U4.pdf",
@@ -1500,9 +1288,18 @@
    "external_url": null
   },
   {
-   "para": 84,
+   "para": 64,
+   "text": "INTRO LESSON",
+   "highlighted": false,
+   "doc_comment": "Link to file IntroLP.pdf",
+   "doc_filename": "IntroLP.pdf",
+   "status": "matched",
+   "file_id": "en-intro-lesson",
+   "external_url": null
+  },
+  {
+   "para": 67,
    "text": "DOWNLOAD THE GUIDE",
-   "anchor_text": "DOWNLOAD THE GUIDE",
    "highlighted": true,
    "doc_comment": "Link to file Guide.pdf",
    "doc_filename": "Guide.pdf",
@@ -1511,20 +1308,8 @@
    "external_url": null
   },
   {
-   "para": 97,
-   "text": "INTRO LESSON",
-   "anchor_text": "INTRO LESSON",
-   "highlighted": false,
-   "doc_comment": "Link to file IntroLP.pdf",
-   "doc_filename": "IntroLP.pdf",
-   "status": "matched",
-   "file_id": "en-intro-lesson",
-   "external_url": null
-  },
-  {
-   "para": 111,
+   "para": 79,
    "text": "DOWNLOAD LESSON PLAN AND MATERIALS",
-   "anchor_text": "DOWNLOAD LESSON PLAN AND MATERIALS",
    "highlighted": true,
    "doc_comment": "Link to file IntroLP.pdf",
    "doc_filename": "IntroLP.pdf",
@@ -1533,9 +1318,8 @@
    "external_url": null
   },
   {
-   "para": 135,
+   "para": 116,
    "text": "DOWNLOAD LESSON PLAN AND MATERIALS",
-   "anchor_text": "DOWNLOAD LESSON PLAN AND MATERIALS",
    "highlighted": true,
    "doc_comment": "Link to file U1.pdf",
    "doc_filename": "U1.pdf",
@@ -1544,9 +1328,56 @@
    "external_url": null
   },
   {
-   "para": 165,
+   "para": 117,
+   "text": "DOWNLOAD IN INDONESIA",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "id-unit-1",
+   "external_url": null,
+   "unit": 1,
+   "lang": "id"
+  },
+  {
+   "para": 118,
+   "text": "DOWNLOAD IN KHMER",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "km-unit-1",
+   "external_url": null,
+   "unit": 1,
+   "lang": "km"
+  },
+  {
+   "para": 119,
+   "text": "DOWNLOAD IN THAI",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "th-unit-1",
+   "external_url": null,
+   "unit": 1,
+   "lang": "th"
+  },
+  {
+   "para": 120,
+   "text": "DOWNLOAD IN VIETNAMESE",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "vi-unit-1",
+   "external_url": null,
+   "unit": 1,
+   "lang": "vi"
+  },
+  {
+   "para": 142,
    "text": "DOWNLOAD LESSON PLAN AND MATERIALS",
-   "anchor_text": "DOWNLOAD LESSON PLAN AND MATERIALS",
    "highlighted": true,
    "doc_comment": "Link to file U2.pdf",
    "doc_filename": "U2.pdf",
@@ -1555,9 +1386,56 @@
    "external_url": null
   },
   {
-   "para": 186,
+   "para": 143,
+   "text": "DOWNLOAD IN INDONESIA",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "id-unit-2",
+   "external_url": null,
+   "unit": 2,
+   "lang": "id"
+  },
+  {
+   "para": 144,
+   "text": "DOWNLOAD IN KHMER",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "km-unit-2",
+   "external_url": null,
+   "unit": 2,
+   "lang": "km"
+  },
+  {
+   "para": 145,
+   "text": "DOWNLOAD IN THAI",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "th-unit-2",
+   "external_url": null,
+   "unit": 2,
+   "lang": "th"
+  },
+  {
+   "para": 146,
+   "text": "DOWNLOAD IN VIETNAMESE",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "vi-unit-2",
+   "external_url": null,
+   "unit": 2,
+   "lang": "vi"
+  },
+  {
+   "para": 177,
    "text": "DOWNLOAD LESSON PLAN AND MATERIALS",
-   "anchor_text": "DOWNLOAD LESSON PLAN AND MATERIALS",
    "highlighted": true,
    "doc_comment": "Link to file U3.pdf",
    "doc_filename": "U3.pdf",
@@ -1566,9 +1444,56 @@
    "external_url": null
   },
   {
-   "para": 207,
+   "para": 178,
+   "text": "DOWNLOAD IN INDONESIA",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "id-unit-3",
+   "external_url": null,
+   "unit": 3,
+   "lang": "id"
+  },
+  {
+   "para": 179,
+   "text": "DOWNLOAD IN KHMER",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "km-unit-3",
+   "external_url": null,
+   "unit": 3,
+   "lang": "km"
+  },
+  {
+   "para": 180,
+   "text": "DOWNLOAD IN THAI",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "th-unit-3",
+   "external_url": null,
+   "unit": 3,
+   "lang": "th"
+  },
+  {
+   "para": 181,
+   "text": "DOWNLOAD IN VIETNAMESE",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "vi-unit-3",
+   "external_url": null,
+   "unit": 3,
+   "lang": "vi"
+  },
+  {
+   "para": 202,
    "text": "DOWNLOAD LESSON PLAN AND MATERIALS",
-   "anchor_text": "DOWNLOAD LESSON PLAN AND MATERIALS",
    "highlighted": true,
    "doc_comment": "Link to file U4.pdf",
    "doc_filename": "U4.pdf",
@@ -1577,53 +1502,56 @@
    "external_url": null
   },
   {
-   "para": 227,
-   "text": "DOWNLOAD",
-   "anchor_text": "DOWNLOAD",
-   "highlighted": true,
-   "doc_comment": "Link to file SharedHisSEA_Indonesian.pdf",
-   "doc_filename": "SharedHisSEA_Indonesian.pdf",
-   "status": "unmatched",
-   "file_id": null,
-   "external_url": null
+   "para": 203,
+   "text": "DOWNLOAD IN INDONESIA",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "id-unit-4",
+   "external_url": null,
+   "unit": 4,
+   "lang": "id"
   },
   {
-   "para": 281,
-   "text": "DOWNLOAD",
-   "anchor_text": "DOWNLOAD",
-   "highlighted": true,
-   "doc_comment": "Link to file SharedHisSEA_Cambodian.pdf",
-   "doc_filename": "SharedHisSEA_Cambodian.pdf",
-   "status": "unmatched",
-   "file_id": null,
-   "external_url": null
+   "para": 204,
+   "text": "DOWNLOAD IN KHMER",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "km-unit-4",
+   "external_url": null,
+   "unit": 4,
+   "lang": "km"
   },
   {
-   "para": 334,
-   "text": "DOWNLOAD",
-   "anchor_text": "DOWNLOAD",
-   "highlighted": true,
-   "doc_comment": "Link to file SharedHisSEA_Thai.pdf",
-   "doc_filename": "SharedHisSEA_Thai.pdf",
-   "status": "unmatched",
-   "file_id": null,
-   "external_url": null
+   "para": 205,
+   "text": "DOWNLOAD IN THAI",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "th-unit-4",
+   "external_url": null,
+   "unit": 4,
+   "lang": "th"
   },
   {
-   "para": 391,
-   "text": "DOWNLOAD",
-   "anchor_text": "DOWNLOAD",
-   "highlighted": true,
-   "doc_comment": "Link to file SharedHisSEA_Vietnamese.pdf",
-   "doc_filename": "SharedHisSEA_Vietnamese.pdf",
-   "status": "unmatched",
-   "file_id": null,
-   "external_url": null
+   "para": 206,
+   "text": "DOWNLOAD IN VIETNAMESE",
+   "highlighted": false,
+   "doc_comment": null,
+   "doc_filename": null,
+   "status": "mapped-D76",
+   "file_id": "vi-unit-4",
+   "external_url": null,
+   "unit": 4,
+   "lang": "vi"
   },
   {
-   "para": 445,
+   "para": 217,
    "text": "DOWNLOAD",
-   "anchor_text": "DOWNLOAD",
    "highlighted": true,
    "doc_comment": null,
    "doc_filename": null,
@@ -1632,9 +1560,8 @@
    "external_url": "https://apkgk.com/com.nashimeteko.SEAWander/download"
   },
   {
-   "para": 454,
+   "para": 226,
    "text": "DOWNLOAD",
-   "anchor_text": "DOWNLOAD",
    "highlighted": true,
    "doc_comment": null,
    "doc_filename": null,
@@ -1643,9 +1570,8 @@
    "external_url": "https://apkpure.com/histolearn/com.histolearnunesco.firebase"
   },
   {
-   "para": 468,
+   "para": 240,
    "text": "DOWNLOAD (English)",
-   "anchor_text": "DOWNLOAD (English)",
    "highlighted": true,
    "doc_comment": "Link to file WeAllEatRice_EN.pdf",
    "doc_filename": "WeAllEatRice_EN.pdf",
@@ -1654,9 +1580,8 @@
    "external_url": null
   },
   {
-   "para": 473,
+   "para": 245,
    "text": "DOWNLOAD (English)",
-   "anchor_text": "DOWNLOAD (English)",
    "highlighted": true,
    "doc_comment": "Link to file SecretOfSpices_EN.pdf",
    "doc_filename": "SecretOfSpices_EN.pdf",
@@ -1667,87 +1592,122 @@
  ],
  "external_links_in_doc": [
   {
-   "para": 138,
+   "para": 104,
    "text": "LESSON 1",
    "url": "https://sharedhistories.asia/units/u1/l1/"
   },
   {
-   "para": 139,
+   "para": 105,
    "text": "Flood plains and river systems: The case of the Irrawaddy and the Kingdom of Bagan",
    "url": "https://sharedhistories.asia/units/u1/l1/"
   },
   {
-   "para": 140,
+   "para": 106,
    "text": "LESSON 2",
    "url": "https://sharedhistories.asia/units/u1/l2/"
   },
   {
-   "para": 141,
+   "para": 107,
    "text": "Way of life and wet rice agriculture in the lowlands: The case of Java",
    "url": "https://sharedhistories.asia/units/u1/l2/"
   },
   {
-   "para": 142,
+   "para": 108,
    "text": "LESSON 3",
    "url": "https://sharedhistories.asia/units/u1/l3/"
   },
   {
-   "para": 143,
+   "para": 109,
    "text": "Highlands and agriculture: The case of the Kingdom of Lanna",
    "url": "https://sharedhistories.asia/units/u1/l3/"
   },
   {
-   "para": 144,
+   "para": 110,
    "text": "LESSON 4",
    "url": "https://sharedhistories.asia/units/u1/l4/"
   },
   {
-   "para": 145,
+   "para": 111,
    "text": "Highland houses: The case of",
    "url": "https://sharedhistories.asia/units/u1/l4/"
   },
   {
-   "para": 145,
+   "para": 111,
    "text": "honai",
    "url": "https://sharedhistories.asia/units/u1/l4/"
   },
   {
-   "para": 145,
+   "para": 111,
    "text": "and",
    "url": "https://sharedhistories.asia/units/u1/l4/"
   },
   {
-   "para": 145,
+   "para": 111,
    "text": "tongkonan",
    "url": "https://sharedhistories.asia/units/u1/l4/"
   },
   {
-   "para": 147,
+   "para": 113,
    "text": "LESSON 6",
    "url": "https://sharedhistories.asia/units/u1/l6/"
   },
   {
-   "para": 148,
+   "para": 114,
    "text": "Living on the coastlands: The case of the Sama-Bajau in the Coral Triangle",
    "url": "https://sharedhistories.asia/units/u1/l6/"
   },
   {
-   "para": 445,
-   "text": "DOWNLOAD",
+   "para": 217,
+   "text": "DOW",
    "url": "https://apkgk.com/com.nashimeteko.SEAWander/download"
   },
   {
-   "para": 454,
-   "text": "DOWNLOAD",
+   "para": 217,
+   "text": "N",
+   "url": "https://apkgk.com/com.nashimeteko.SEAWander/download"
+  },
+  {
+   "para": 217,
+   "text": "L",
+   "url": "https://apkgk.com/com.nashimeteko.SEAWander/download"
+  },
+  {
+   "para": 217,
+   "text": "OAD",
+   "url": "https://apkgk.com/com.nashimeteko.SEAWander/download"
+  },
+  {
+   "para": 226,
+   "text": "DOWN",
    "url": "https://apkpure.com/histolearn/com.histolearnunesco.firebase"
   },
   {
-   "para": 469,
+   "para": 226,
+   "text": "L",
+   "url": "https://apkpure.com/histolearn/com.histolearnunesco.firebase"
+  },
+  {
+   "para": 226,
+   "text": "O",
+   "url": "https://apkpure.com/histolearn/com.histolearnunesco.firebase"
+  },
+  {
+   "para": 226,
+   "text": "A",
+   "url": "https://apkpure.com/histolearn/com.histolearnunesco.firebase"
+  },
+  {
+   "para": 226,
+   "text": "D",
+   "url": "https://apkpure.com/histolearn/com.histolearnunesco.firebase"
+  },
+  {
+   "para": 241,
    "text": "Sarakadee Magazine",
    "url": "https://www.sarakadee.com/contact/"
   },
   {
-   "para": 474,
+   "para": 246,
    "text": "Sarakadee Magazine",
    "url": "https://www.sarakadee.com/contact/"
   }
@@ -1830,194 +1790,194 @@
   }
  ],
  "pending_refs": [
-  "P-490",
   "P-491",
   "P-492",
   "P-493",
   "P-494",
-  "P-500",
+  "P-495",
   "P-501",
-  "P-502"
+  "P-520",
+  "P-521"
  ],
  "inline_bold": [
   {
-   "para": 43,
+   "para": 11,
    "paragraph_starts_with": "People and Places examines the interaction betwe",
    "bold_text": "People and Places"
   },
   {
-   "para": 46,
+   "para": 14,
    "paragraph_starts_with": "Early Centres of Power attempts to move away fro",
    "bold_text": "Early Centres of Power"
   },
   {
-   "para": 50,
+   "para": 18,
    "paragraph_starts_with": "Rice and Spice are part of everyone’s life in So",
    "bold_text": "Rice and Spice"
   },
   {
-   "para": 54,
+   "para": 22,
    "paragraph_starts_with": "Envisioning Southeast Asia explores how Southeas",
    "bold_text": "Envisioning Southeast Asia"
   },
   {
-   "para": 106,
+   "para": 74,
    "paragraph_starts_with": "Foster a historical mindset and cultivate histor",
    "bold_text": "Foster a historical mindset and cultivate historical inquiry skills:"
   },
   {
-   "para": 107,
+   "para": 75,
    "paragraph_starts_with": "Initiate a love for history: The lesson is built",
    "bold_text": "Initiate a love for history:"
   },
   {
-   "para": 108,
+   "para": 76,
    "paragraph_starts_with": "Nurture a sense of tolerance and an appreciation",
    "bold_text": "Nurture a sense of tolerance and an appreciation for cultural diversity:"
   },
   {
-   "para": 109,
+   "para": 77,
    "paragraph_starts_with": "Cultivate “historical” empathy: Students interpr",
    "bold_text": "Cultivate “historical” empathy:"
   },
   {
-   "para": 131,
+   "para": 99,
    "paragraph_starts_with": "People and Places examines the interaction betwe",
    "bold_text": "People and Places"
   },
   {
-   "para": 146,
+   "para": 112,
    "paragraph_starts_with": "LESSON 5West Coast Malay Peninsula: The case of ",
    "bold_text": "LESSON 5"
   },
   {
-   "para": 168,
+   "para": 136,
    "paragraph_starts_with": "LESSON 1How did prehistoric peoples interact in ",
    "bold_text": "LESSON 1"
   },
   {
-   "para": 169,
+   "para": 137,
    "paragraph_starts_with": "LESSON 2How were ancient kingdoms organized?",
    "bold_text": "LESSON 2"
   },
   {
-   "para": 170,
+   "para": 138,
    "paragraph_starts_with": "LESSON 3What was the relationship between rulers",
    "bold_text": "LESSON 3"
   },
   {
-   "para": 171,
+   "para": 139,
    "paragraph_starts_with": "LESSON 4How big were ancient kingdoms?",
    "bold_text": "LESSON 4"
   },
   {
-   "para": 172,
+   "para": 140,
    "paragraph_starts_with": "LESSON 5How did cultures mix in ancient Southeas",
    "bold_text": "LESSON 5"
   },
   {
-   "para": 178,
+   "para": 160,
    "paragraph_starts_with": "Rice and spices are part of everyone’s life in S",
    "bold_text": "Rice and spices"
   },
   {
-   "para": 189,
+   "para": 169,
    "paragraph_starts_with": "LESSON 1\nIntroduction to rice cultures: How sign",
    "bold_text": "LESSON 1"
   },
   {
-   "para": 190,
+   "para": 170,
    "paragraph_starts_with": "LESSON 2\nFood cultures and the cuisines of South",
    "bold_text": "LESSON 2"
   },
   {
-   "para": 191,
+   "para": 171,
    "paragraph_starts_with": "LESSON 3\nFood, health, and healing",
    "bold_text": "LESSON 3"
   },
   {
-   "para": 192,
+   "para": 172,
    "paragraph_starts_with": "LESSON 4\nSpirituality, myths and legends",
    "bold_text": "LESSON 4"
   },
   {
-   "para": 193,
+   "para": 173,
    "paragraph_starts_with": "LESSON 5\nSpice, rice and the economic histories ",
    "bold_text": "LESSON 5"
   },
   {
-   "para": 194,
+   "para": 174,
    "paragraph_starts_with": "LESSON 6\nThe spice trade, European domination an",
    "bold_text": "LESSON 6"
   },
   {
-   "para": 195,
+   "para": 175,
    "paragraph_starts_with": "LESSON 7\nRice, capital, debt and rural hardship ",
    "bold_text": "LESSON 7"
   },
   {
-   "para": 205,
+   "para": 191,
    "paragraph_starts_with": "This unit connects students to themes from their",
    "bold_text": "ASEAN Community, popular music, cinema, sports, art and heritage"
   },
   {
-   "para": 210,
+   "para": 194,
    "paragraph_starts_with": "LESSON 1\nASEAN",
    "bold_text": "LESSON 1"
   },
   {
-   "para": 211,
+   "para": 195,
    "paragraph_starts_with": "LESSON 2\nThe Southeast Asian Games: History, spo",
    "bold_text": "LESSON 2"
   },
   {
-   "para": 212,
+   "para": 196,
    "paragraph_starts_with": "LESSON 3\nFrom fragmented to shared histories: Se",
    "bold_text": "LESSON 3"
   },
   {
-   "para": 213,
+   "para": 197,
    "paragraph_starts_with": "LESSON 4\nCultural heritage of Southeast Asia: Wh",
    "bold_text": "LESSON 4"
   },
   {
-   "para": 214,
+   "para": 198,
    "paragraph_starts_with": "LESSON 5\nContemporary art of Southeast Asia",
    "bold_text": "LESSON 5"
   },
   {
-   "para": 215,
+   "para": 199,
    "paragraph_starts_with": "LESSON 6\nPopular music in Southeast Asia: Betwee",
    "bold_text": "LESSON 6"
   },
   {
-   "para": 216,
+   "para": 200,
    "paragraph_starts_with": "LESSON 7\nSoutheast Asia, film, and empire",
    "bold_text": "LESSON 7"
   },
   {
-   "para": 463,
+   "para": 235,
    "paragraph_starts_with": "Available languages: English and Thai",
    "bold_text": "English and Thai"
   },
   {
-   "para": 466,
+   "para": 238,
    "paragraph_starts_with": "VOLUME 1: WE ALL EAT RICE",
    "bold_text": "WE ALL EAT RICE"
   },
   {
-   "para": 469,
-   "paragraph_starts_with": "Thai version (ภาษาไทย) please contact Sarakadee ",
+   "para": 241,
+   "paragraph_starts_with": "Thai versionSarakadee Magazine",
    "bold_text": "Sarakadee Magazine"
   },
   {
-   "para": 471,
+   "para": 243,
    "paragraph_starts_with": "VOLUME 2: SECRET OF SPICES",
    "bold_text": "SECRET OF SPICES"
   },
   {
-   "para": 474,
-   "paragraph_starts_with": "Thai version (ภาษาไทย) please contact Sarakadee ",
+   "para": 246,
+   "paragraph_starts_with": "Thai version Sarakadee Magazine",
    "bold_text": "Sarakadee Magazine"
   }
  ]
