@@ -3,7 +3,7 @@
  * Refresh steps of task sh55 (D74(1)(10) · D75). Nothing an admin changed is overwritten: a value is replaced only while it is
  * still what the importer wrote (kept_admin in the report otherwise) · old attachments stay.
  *
- *   2026-11-25-d74  D74(10) page /shared-histories/ (5.4): post_title "Shared Histories" → "Educational Materials" (URL unchanged)
+ *   2026-11-25-d74  D74(10) page /shared-histories/ (5.4): post_title "Shared Histories" → "Learning Cards" (URL unchanged)
  *                   only while the title is still the importer's · D74(1) Zone 5 card 4 (sh_page_card_4_link) → that page only
  *                   while empty (a link set on the site · or "Coming soon" switched on by an admin = kept_admin).
  *                   The Zone 5 History banner is NOT changed (owner 2026-11-25: 5.5 Understanding Shared Histories is paused).
@@ -26,7 +26,7 @@ defined( 'ABSPATH' ) || defined( 'SH_IMPORT_CLI' ) || exit;
  */
 function sh_import_refresh_steps_sh55(): array {
 	return array(
-		'2026-11-25-d74' => 'D74: page /shared-histories/ title → "Educational Materials" (only while "Shared Histories") · Zone 5 card 4 → that page (only while empty) · History banner not changed · an admin\'s value stays: kept_admin',
+		'2026-11-25-d74' => 'D74: page /shared-histories/ title → "Learning Cards" (only while "Shared Histories") · Zone 5 card 4 → that page (only while empty) · History banner not changed · an admin\'s value stays: kept_admin',
 		'2026-11-25-d75' => 'D75: Dragon-shaped incense tray hero video (webm · hevc-alpha · poster) → drive-1125/dragon (only while the importer\'s old file) · Seashell version untouched',
 	);
 }
@@ -70,13 +70,13 @@ function sh_import_sh55_d74(): bool {
 	}
 	$title = (string) get_post_field( 'post_title', $page, 'raw' );
 	if ( 'Shared Histories' === $title ) { // The importer's title (pages1124 before D74(10)).
-		$res = wp_update_post( wp_slash( array( 'ID' => $page, 'post_title' => 'Educational Materials' ) ), true );
+		$res = wp_update_post( wp_slash( array( 'ID' => $page, 'post_title' => 'Learning Cards' ) ), true );
 		if ( is_wp_error( $res ) ) {
 			throw new RuntimeException( 'page title: ' . $res->get_error_message() );
 		}
 		sh_imp_count( 'updated', 'd74_title' );
-	} elseif ( 'Educational Materials' !== $title ) {
-		sh_imp_keep( "page:shared-histories post_title ('$title' set on the site · 'Educational Materials' not applied)" );
+	} elseif ( 'Learning Cards' !== $title ) {
+		sh_imp_keep( "page:shared-histories post_title ('$title' set on the site · 'Learning Cards' not applied)" );
 	}
 
 	$zone = get_term_by( 'slug', 'zone-5', 'zone' );
