@@ -12,7 +12,9 @@
   "media_dir": "media/src/2026-11-24/",
   "media_manifest": "content/media-manifest.json — entries drive-1124/* (encode ผลที่ media/out/zone5/ · D68) · ฟิลด์ *_manifest_key คู่กับ path media/src",
   "figma_lastModified_museums_update": "2026-11-25T04:33:31Z",
-  "d70_1125_note": "บล็อก museums_partnership อัปเดตตาม D70(1) (task design1125) — ดู museums_partnership.figma_2026_11_25"
+  "d70_1125_note": "บล็อก museums_partnership อัปเดตตาม D70(1) (task design1125) — ดู museums_partnership.figma_2026_11_25",
+  "figma_lastModified_d72_d73": "2026-11-25T09:26:24Z",
+  "d72_d73_note": "task howbig1125: How BIG (D72: ชิ้น 3 ลบ · ชิ้น 2 ส่วนล่างมี · carousel 5 ช่อง 213x146) + Card-and-Art hero (D73) — ดึง GET /files/:key/nodes ×2 (3509:2258/2283/2309/2338/2367/2395/2423/2454 และ 3509:2206) · ภาพ design/assets/pages-1124/howbig/piece2-bottom-*.png · cardgame/hero-4-cards-d73.png"
  },
  "museums_partnership": {
   "node": "3509:2932",
@@ -1659,14 +1661,32 @@
    "parent": "zone-5",
    "hero_banner": {
     "node": "3509:2210",
-    "file": "design/assets/pages-1124/cardgame/hero-4-cards.png",
+    "file": "design/assets/pages-1124/cardgame/hero-4-cards-d73.png",
     "box": [
      160,
      150,
      1120,
      499
     ],
-    "alt": "ไพ่ 4 ใบ (ช้าง ♠ · กวาง ♥ · นก ♦ · ม้า ♥) — ภาพเดียว"
+    "alt": "ไพ่ 4 ใบ: The Body of — Royal Attire/Crown /Hraddress · The Body of — Shadow Puppet (Wayang,Nang Yai,etc.) · The Power of — Literature,Mythology & Folklore · The Spirit of — Hornbill (ข้อความอยู่ในภาพ)",
+    "before_d73": {
+     "node": "3509:2210",
+     "file": "design/assets/pages-1124/cardgame/hero-4-cards.png",
+     "image_ref8": "49118c0d",
+     "size_px": [
+      937,
+      417
+     ],
+     "fill": "STRETCH",
+     "alt": "ไพ่ 4 ใบ (ช้าง ♠ · กวาง ♥ · นก ♦ · ม้า ♥) — ภาพเดียว"
+    },
+    "image_ref8": "b6c86251",
+    "size_px": [
+     4096,
+     2304
+    ],
+    "fill": "FILL (ครอบเต็มกล่อง 1120×499 · ครอปบน/ล่าง · = object-fit: cover กึ่งกลาง)",
+    "d73_note": "D73 2026-11-25: เปลี่ยนเฉพาะภาพนี้ · กล่อง node/ตำแหน่ง/ขนาด [160,150 1120×499] เท่าเดิม · เนื้อหาไพ่เปลี่ยนจาก ช้าง♠/กวาง♥/นก♦/ม้า♥ เป็น 4 ใบข้างบน · ส่วนอื่นของหน้า (diff ทุก node เทียบ figma-file.json 04:33Z) ไม่เปลี่ยน"
    },
    "title": {
     "node": "3509:2213",
@@ -2570,40 +2590,95 @@
      160,
      905,
      1120,
-     121
+     146
     ],
     "item_box": [
-     177,
-     121
+     213,
+     146
     ],
     "item_x": [
      188,
-     366,
-     543,
-     720,
-     897,
-     1074
+     401,
+     614,
+     826,
+     1039
     ],
-    "item_stroke": "1px #000000",
+    "item_stroke": "1px #000000 (ไม่เปลี่ยน)",
     "prev": {
      "node": "3509:2264",
      "box": [
       160,
-      937,
+      950,
       28,
       57
-     ]
+     ],
+     "vector_box": [
+      164,
+      963,
+      17,
+      30
+     ],
+     "note": "y 937→950 (กึ่งกลางแนวตั้ง 905+146/2=978)"
     },
     "next": {
      "node": "3509:2271",
      "box": [
       1252,
-      937,
+      950,
       28,
       57
+     ],
+     "vector_box": [
+      1259,
+      963,
+      17,
+      30
      ]
     },
-    "arrows_note": "ลูกศร prev/next ไม่มี interaction ใน Figma · 6 ชิ้นพอดีกรอบ → ไม่เลื่อน (ซ่อน/ปิดลูกศร ถ้า ≤ 6 ชิ้น)"
+    "arrows_note": "ลูกศร prev/next ไม่มี interaction ใน Figma · D72: 5 ชิ้นพอดีกรอบ → ไม่เลื่อน · ลูกศรเลื่อนไปชิ้นก่อน/ถัดไป ตาม P-443(ก) · [D] ช่องกว้าง 213×146 เสมอ (ไม่มี gap) · หน้าต่างที่เห็น = 5 ช่อง · ชิ้นที่แสดง > 5 → ลูกศรเลื่อนทีละ 1 ช่อง · < 5 → ช่องอยู่กึ่งกลางราง 1064 · ลูกศรไม่ทำงาน",
+    "before_d72": {
+     "box": [
+      160,
+      905,
+      1120,
+      121
+     ],
+     "item_box": [
+      177,
+      121
+     ],
+     "item_x": [
+      188,
+      366,
+      543,
+      720,
+      897,
+      1074
+     ],
+     "prev": {
+      "node": "3509:2264",
+      "box": [
+       160,
+       937,
+       28,
+       57
+      ]
+     },
+     "next": {
+      "node": "3509:2271",
+      "box": [
+       1252,
+       937,
+       28,
+       57
+      ]
+     },
+     "arrows_note": "ลูกศร prev/next ไม่มี interaction ใน Figma · 6 ชิ้นพอดีกรอบ → ไม่เลื่อน (ซ่อน/ปิดลูกศร ถ้า ≤ 6 ชิ้น)"
+    },
+    "item_x_note": "5 ช่องเท่ากัน 212.8 กว้าง (1064/5) ติดกัน ไม่มี gap · Figma ปัดเป็น 188/401/614/826/1039 · ชิดซ้าย x=188 ชิดขวา x=1252 · ภาพ 280×182 STRETCH เต็มกล่อง (เหมือนเดิม)",
+    "item_count": 5,
+    "node_in_piece_frames": "Frame 114499 (เช่น 3509:2314 ใน 1641) · frame ของชิ้น 1/2/4/5/6 ตรงกันทุกค่า",
+    "figma_2026_11_25": "D72: ทุก frame ชิ้น (1640/1641/1643/1645/1646) มี carousel 5 ช่อง 213×146 (ไม่มีชิ้นควาย) · **frame default 1639 `3509:2258` ยังเป็น 6 ช่อง 177×121 (ทีมยังไม่แก้ · P-480)** → ใช้ค่า 5 ช่องข้างบนกับ default ด้วย [D]"
    },
    "pieces": [
     {
@@ -2630,7 +2705,7 @@
        "node": "3509:2298",
        "box": [
         160,
-        1076,
+        1101,
         560,
         426
        ]
@@ -2640,7 +2715,7 @@
        "node": "3509:2300",
        "box": [
         720,
-        1076,
+        1101,
         560,
         426
        ]
@@ -2650,7 +2725,7 @@
        "node": "3509:2305",
        "box": [
         160,
-        1607,
+        1631,
         1120,
         228
        ]
@@ -2682,8 +2757,7 @@
      "title_from_file": "Phra Upagutta enshrined in a conch shell",
      "pairing_basis": "ภาพ (พระในหอยสังข์) + ชื่อไฟล์ · bbox 73×24×28",
      "pairing_confidence": "high",
-     "state": "bottom_blank",
-     "figma_bottom": "กล่องเทา #E9E9E9 [160,1076 1120×600] (Rectangle 29 3509:2334) — D68-6: เว้นส่วนล่างไว้ จน admin ใส่",
+     "state": "complete",
      "carousel_normal": {
       "node": "3509:2459",
       "file": "design/assets/pages-1124/howbig/carousel-2-normal.png"
@@ -2697,16 +2771,68 @@
       "name": "Phra Upagutta enshrined in a conch shell",
       "suffix": " at life-size",
       "figma_text": "Create your own SINGHA at life-size",
-      "figma_node": null
+      "figma_node": "3533:2253"
      },
      "download_link": {
       "text": "download the 3D file for printing here.",
       "text_note": "Figma สะกด \"dowload\" · แก้เป็น \"download\" ตาม D71",
       "href": "media/src/2026-11-24/3d/Phra Upagutta enshrined in a conch shell.stl",
-      "figma_node": null,
+      "figma_node": "3533:2254",
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
      },
-     "stl_manifest_key": "drive-1124/3d/Phra Upagutta enshrined in a conch shell.stl"
+     "stl_manifest_key": "drive-1124/3d/Phra Upagutta enshrined in a conch shell.stl",
+     "figma_bottom_before_d72": "กล่องเทา #E9E9E9 [160,1076 1120×600] (Rectangle 29 3509:2334) — D68-6: เว้นส่วนล่างไว้ จน admin ใส่",
+     "d72_note": "D72 2026-11-25: ทีมใส่ภาพส่วนล่างใน Figma แล้ว (เฟรมใหม่ Frame 114500 3533:2246 [160,1101 1120×491] · กล่องเทา 3509:2334 หายแล้ว · เฟรมเก่า 3509:2323/2332 ซ่อนอยู่)",
+     "bottom": {
+      "frame": {
+       "node": "3533:2246",
+       "box": [
+        160,
+        1101,
+        1120,
+        491
+       ]
+      },
+      "left": {
+       "file": "design/assets/pages-1124/howbig/piece2-bottom-left-person-holding-shell.png",
+       "node": "3533:2248",
+       "image_ref8": "5f9d1261",
+       "size_px": [
+        3280,
+        3333
+       ],
+       "box": [
+        160,
+        1101,
+        560,
+        426
+       ],
+       "fill": "STRETCH + imageTransform [[1.1127,0,-0.0562],[0,0.8325,0.0867]] → วาดภาพ 3280×3333 สัดส่วนเดิม (ไม่บิด) ที่ scale 0.1535 = 503×511 px วางกึ่งกลางกล่อง 560×426 (ซ้าย/ขวาเหลือขอบโปร่ง ~28px · บน/ล่างถูกตัด ~43/~41px) · CSS: height:511px/width:503px ใน overflow:hidden · หรือประมาณ object-fit:cover บนกล่อง 503×426 [D] · ภาพเรนเดอร์ design/frames/2026-11-25/howbig-1641-piece2.png",
+       "subject": "คนลายเส้นถือพระอุปคุตในหอยสังข์บนฝ่ามือ"
+      },
+      "right": {
+       "file": "design/assets/pages-1124/howbig/piece2-bottom-right-3d-white.png",
+       "node": "3533:2251",
+       "image_ref8": "50c43fd6",
+       "size_px": [
+        1065,
+        445
+       ],
+       "box": [
+        720,
+        1101,
+        560,
+        426
+       ],
+       "fill": "FIT",
+       "subject": "โมเดล 3D ขาว พระในหอยสังข์"
+      },
+      "caption_left": null
+     },
+     "figma_dimensions_text": "Dimensions : Height 6.1 cm, Width 8.5 cm",
+     "figma_dimensions_node": "3533:2249",
+     "dimensions": null,
+     "dimensions_note": "Figma ใส่ข้อความ \"Dimensions : Height 6.1 cm, Width 8.5 cm\" ซ้ำเหมือนชิ้น 4/5/6 (ไม่ตรงชิ้น) → ไม่ใช้ · PENDING P-427"
     },
     {
      "n": 3,
@@ -2717,8 +2843,8 @@
      "title_from_file": null,
      "pairing_basis": "ภาพ (ภาชนะรูปควาย) — ไม่มี STL (D68-6)",
      "pairing_confidence": "high",
-     "state": "bottom_blank",
-     "figma_bottom": "กล่องเทา #E9E9E9 [160,1076 1120×600] (Rectangle 29 3509:2363)",
+     "state": "removed_d72",
+     "figma_bottom": "(ลบแล้ว) กล่องเทา 3509:2363 อยู่ใน frame 3509:2338 ที่ถูกลบ",
      "alt": "Buffalo-shaped Water Container (ชื่อจาก D68-3 / D67-5)",
      "carousel_normal": {
       "node": "3509:2462",
@@ -2741,7 +2867,10 @@
       "href": null,
       "figma_node": null,
       "style": "Komet 800 20/25 #00A7AD centered (ไม่ขีดเส้นใต้)"
-     }
+     },
+     "hidden": true,
+     "removed_d72": true,
+     "d72_note": "D72 2026-11-25: เอาออกจาก carousel (frame 3509:2338 ถูกลบจาก Figma — GET /nodes คืน null · Section 57 ไม่มีชุด how big 3 แล้ว) · prod: ซ่อน ไม่ลบไฟล์/attachment (admin เปิดกลับได้) · เก็บข้อมูลไว้ให้ importer สร้างชิ้นแบบ hidden"
     },
     {
      "n": 4,
@@ -2767,7 +2896,7 @@
        "node": "3509:2383",
        "box": [
         160,
-        1076,
+        1101,
         560,
         426
        ]
@@ -2777,7 +2906,7 @@
        "node": "3509:2386",
        "box": [
         720,
-        1076,
+        1101,
         560,
         426
        ]
@@ -2827,7 +2956,7 @@
        "node": "3509:2411",
        "box": [
         160,
-        1076,
+        1101,
         560,
         426
        ]
@@ -2837,7 +2966,7 @@
        "node": "3509:2414",
        "box": [
         720,
-        1076,
+        1101,
         560,
         426
        ]
@@ -2887,7 +3016,7 @@
        "node": "3509:2439",
        "box": [
         160,
-        1076,
+        1101,
         560,
         426
        ]
@@ -2897,7 +3026,7 @@
        "node": "3509:2442",
        "box": [
         720,
-        1076,
+        1101,
         560,
         426
        ]
@@ -2926,38 +3055,45 @@
    ],
    "state_geometry": {
     "default_1639": {
-     "bottom": "ไม่แสดง (Frame 114496/114498 ซ่อน) · footer y=1076",
-     "frame_h": 1406,
-     "back_y": 1281
+     "bottom": "ไม่แสดง (Frame 114496/114498 ซ่อน)",
+     "figma_as_is": {
+      "footer_y": 1076,
+      "frame_h": 1406,
+      "back_y": 1281,
+      "carousel": "6 ช่อง 177×121 (ยังไม่แก้ตาม D72 · P-480)"
+     },
+     "derived_5_box": {
+      "footer_y": 1101,
+      "frame_h": 1431,
+      "back_y": 1306,
+      "note": "[D] ใต้ carousel 5 ช่อง (สูง 146 → จบ y=1051) ห่าง 50 เหมือนทุก frame ชิ้น · Back/สูงเฟรม = ค่า Figma + 25"
+     }
     },
     "piece1_1640": {
-     "bottom_y": 1076,
+     "bottom_y": 1101,
      "bottom_h": 481,
-     "band_y": 1607,
+     "band_y": 1631,
      "band_h": 228,
-     "footer_y": 1885,
+     "footer_y": 1909,
      "frame_h": 2204,
      "back_y": 2079
     },
-    "piece2_3_blank": {
-     "gray_block": [
-      160,
-      1076,
-      1120,
-      600
-     ],
-     "footer_y": 1726,
-     "frame_h": 2006,
-     "back_y": 1881,
-     "note": "D68-6: ไม่วางกล่องเทา — เว้นพื้นที่ (admin ใส่ภายหลัง) · ถ้าว่างให้ซ่อนส่วนล่างทั้งหมด (ห้ามโชว์ placeholder สีเทาบน public)"
-    },
     "piece4_5_6": {
-     "bottom_y": 1076,
+     "bottom_y": 1101,
      "bottom_h": 491,
-     "footer_y": 1617,
+     "footer_y": 1641,
      "frame_h": 1960,
      "back_y": 1835
-    }
+    },
+    "piece2_1641": {
+     "bottom_y": 1101,
+     "bottom_h": 491,
+     "footer_y": 1641,
+     "frame_h": 2006,
+     "back_y": 1881,
+     "note": "D72: แทน piece2_3_blank · footer 1726→1641 · Back/สูงเฟรมใน Figma ไม่ได้ย้ายตาม (ค่าเดิมจากรุ่นกล่องเทา) → prod ใช้กติกา footer→Back ของ §11.0/P-443(ข) ไม่ยึดค่า Figma"
+    },
+    "piece3_removed": "D72: ไม่มี frame/state ของชิ้น 3"
    },
    "text_styles": {
     "create_line": "Komet 800 20/25 #000000 centered [720,…560×25]",
