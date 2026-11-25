@@ -151,8 +151,8 @@ if [ "$IMPORT" != 0 ]; then
           .*|*/.*|*..*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
           pages-1124/cardgame/cards/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
           pages-1124/cardgame/cards/?*) ;;   # ไพ่ 45 ใบ (pages1124 · P-440)
-          lineart/*/*|zone-banners-2026-11/*/*|zone4-animals/*/*|zone5/*/*|objects-1117/*/*|pages-1117/fills/*/*|pages-1117/guides/*/*|pages-1117/intro-icons/*/*|pages-1124/d67/*/*|pages-1124/museums/*/*|pages-1124/passport/*/*|pages-1124/cardgame/*/*|pages-1124/howbig/*/*|pages-1124/sharedhist/*/*|objects-1125/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
-          lineart/?*|zone-banners-2026-11/?*|zone4-animals/?*|zone5/?*|objects-1117/?*|pages-1117/fills/?*|pages-1117/guides/?*|pages-1117/intro-icons/?*|pages-1124/d67/?*|pages-1124/museums/?*|pages-1124/passport/?*|pages-1124/cardgame/?*|pages-1124/howbig/?*|pages-1124/sharedhist/?*|objects-1125/?*) ;;   # pages-1124 = core1124 D67 + หน้า D68 (refresh-2026-11-24.php sh_import_1124_files · P-440) · objects-1125 = core1125 D70 (refresh-2026-11-25.php sh_import_1125_files)
+          lineart/*/*|zone-banners-2026-11/*/*|zone4-animals/*/*|zone5/*/*|objects-1117/*/*|pages-1117/fills/*/*|pages-1117/guides/*/*|pages-1117/intro-icons/*/*|pages-1124/d67/*/*|pages-1124/museums/*/*|pages-1124/passport/*/*|pages-1124/cardgame/*/*|pages-1124/howbig/*/*|pages-1124/sharedhist/*/*|objects-1125/*/*|sh55/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
+          lineart/?*|zone-banners-2026-11/?*|zone4-animals/?*|zone5/?*|objects-1117/?*|pages-1117/fills/?*|pages-1117/guides/?*|pages-1117/intro-icons/?*|pages-1124/d67/?*|pages-1124/museums/?*|pages-1124/passport/?*|pages-1124/cardgame/?*|pages-1124/howbig/?*|pages-1124/sharedhist/?*|objects-1125/?*|sh55/?*) ;;   # pages-1124 = core1124 D67 + หน้า D68 (refresh-2026-11-24.php sh_import_1124_files · P-440) · objects-1125 = core1125 D70 (refresh-2026-11-25.php sh_import_1125_files) · sh55 = 5.5 pictures (refresh-2026-11-26-sh55.php sh_import_sh55_files)
           */*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
         esac
         [ -f "$ASSETS/$f" ] || sh_die "ไม่พบ $ASSETS/$f"
@@ -181,6 +181,8 @@ if [ "$IMPORT" != 0 ]; then
         # · objects-1124/<trail>/<file> · zone5/<file> (media1124 · manifest drive-1124/*)
         case "$f" in
           .*|*/.*|*..*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
+          zone5-55/*/*/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
+          zone5-55/?*/?*/?*|zone5-55/?*/?*) ;;   # PDF หน้า 5.5 (D76): zone5-55/<group>/<file> · zone5-55/translations/<lang>/<file> (ชุดที่ใช้ = manifest drive-1125/sh55/*)
           objects-1117/*/*/*|intro-1117/*/*/*|objects-1124/*/*/*|objects-1125/*/*/*|zone5/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
           objects-1117/?*/?*|intro-1117/?*/?*|objects-1124/?*/?*|objects-1125/?*/?*|zone5/?*) ;;   # objects-1125/<trail>/<file> = D75 (sh55)
           */*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
