@@ -23,3 +23,5 @@ require_once SH_CORE_DIR . '/inc/settings.php';
 require_once SH_CORE_DIR . '/inc/api.php';
 require_once SH_CORE_DIR . '/inc/slides.php';
 require_once SH_CORE_DIR . '/inc/pages-1124.php'; // D68 pages (pages1124).
+require_once SH_CORE_DIR . '/inc/pages-1125-sh55-fields.php'; // D74 page 5.5 field lists (sh55).
+require_once SH_CORE_DIR . '/inc/pages-1125-sh55.php'; // D74 page 5.5 (sh55): sh_th_* fields.
