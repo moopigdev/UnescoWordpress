@@ -559,14 +559,14 @@ function sh_import_manifest_by_key_raw( array $manifest, string $key ): ?array {
 
 /**
  * Path under media/out of a manifest path ("media/out/objects-1117/bird/x.webm" → "objects-1117/bird/x.webm") ·
- * '' when unsafe (absolute, "..", dot-files, more than 2 folders).
+ * '' when unsafe (absolute, "..", dot-files, more than 2 folders · zone5-55/translations/<lang>/<file> = 3 folders: the 5.5 PDFs).
  *
  * @param string $path Manifest value.
  */
 function sh_import_media_rel( string $path ): string {
 	$rel   = str_starts_with( $path, 'media/out/' ) ? substr( $path, strlen( 'media/out/' ) ) : basename( $path );
 	$parts = explode( '/', $rel );
-	if ( '' === $rel || count( $parts ) > 3 ) {
+	if ( '' === $rel || count( $parts ) > ( 'zone5-55' === $parts[0] ? 4 : 3 ) ) {
 		return '';
 	}
 	foreach ( $parts as $p ) {

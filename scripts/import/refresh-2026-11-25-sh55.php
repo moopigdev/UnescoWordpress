@@ -6,13 +6,11 @@
  *   2026-11-25-d74  D74(10) page /shared-histories/ (5.4): post_title "Shared Histories" → "Learning Cards" (URL unchanged)
  *                   only while the title is still the importer's · D74(1) Zone 5 card 4 (sh_page_card_4_link) → that page only
  *                   while empty (a link set on the site · or "Coming soon" switched on by an admin = kept_admin).
- *                   The Zone 5 History banner is NOT changed (owner 2026-11-25: 5.5 Understanding Shared Histories is paused).
+ *                   The Zone 5 History banner is switched to 5.5 by 2026-11-26-sh55 (refresh-2026-11-26-sh55.php).
  *   2026-11-25-d75  D75 object dragon-shaped-mother-of-pearl-inlaid-incense-tray: hero video group (webm · hevc-alpha · alpha flag ·
  *                   poster) → manifest entry drive-1125/dragon/… (object_slug + replaces_key) only while the object's WebM is still
  *                   the importer's attachment of the old file · sh_variant_* (Seashell) never touched.
  * Works with SH_IMPORT_ONLY=refresh and on a fresh import (the pages step / manifest already give the new values → nothing to do).
- *
- * Also: sh_import_media_not_bundled() — manifest files nothing imports yet (the paused 5.5 PDFs) stay out of the deploy bundle.
  *
  * @package sharedheritage-core
  */
@@ -29,16 +27,6 @@ function sh_import_refresh_steps_sh55(): array {
 		'2026-11-25-d74' => 'D74: page /shared-histories/ title → "Learning Cards" (only while "Shared Histories") · Zone 5 card 4 → that page (only while empty) · History banner not changed · an admin\'s value stays: kept_admin',
 		'2026-11-25-d75' => 'D75: Dragon-shaped incense tray hero video (webm · hevc-alpha · poster) → drive-1125/dragon (only while the importer\'s old file) · Seashell version untouched',
 	);
-}
-
-/**
- * Manifest entry that no import step reads (kept out of the deploy bundle): the 28 PDFs of the paused page 5.5 (usage
- * sh55-teaching-package · owner 2026-11-25 — the client is redoing the content). Resume = remove this rule with the 5.5 importer.
- *
- * @param array<string, mixed> $entry Manifest entry.
- */
-function sh_import_media_not_bundled( array $entry ): bool {
-	return 'sh55-teaching-package' === ( $entry['usage'] ?? '' );
 }
 
 // The functions below need WordPress (never called by bundle-files.php).

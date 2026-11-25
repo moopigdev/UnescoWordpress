@@ -27,7 +27,7 @@ require __DIR__ . '/slides.php';
 require __DIR__ . '/refresh-2026-11-24.php'; // core1124: pure part (sh_import_1124_files) — the WordPress part is never called here.
 require __DIR__ . '/refresh-2026-11-25-howbig.php'; // typo1125: spec helpers of the D72 / D73 pictures (pure part).
 require __DIR__ . '/refresh-2026-11-25.php'; // core1125: pure part (sh_import_1125_files) — the WordPress part is never called here.
-require __DIR__ . '/refresh-2026-11-25-sh55.php'; // sh55: sh_import_media_not_bundled() — the paused 5.5 PDFs stay out of the bundle.
+require __DIR__ . '/refresh-2026-11-26-sh55.php'; // sh55p (D76): sh_import_media_not_bundled() (4 translated Teacher Guides) · sh_import_sh55_files() (5.5 pictures).
 
 $sh_repo   = dirname( __DIR__, 2 );
 $sh_dir    = rtrim( isset( $argv[1] ) ? (string) $argv[1] : '', '/' );
@@ -111,6 +111,15 @@ foreach ( $sh_1125['refs'] as $sh_f => $sh_b ) {
 	$sh_box[ $sh_f ] = $sh_b;
 }
 $sh_res['missing'] = array_merge( $sh_res['missing'], $sh_1125['missing'] );
+// 2026-11-26 (sh55p · D76): the 15 pictures of page 5.5 (sh55/) · seed pages-1125-sh55.json.
+$sh_55 = sh_import_sh55_files( $sh_json( $sh_cont . '/seed/pages-1125-sh55.json' ), $sh_dir );
+foreach ( $sh_55['refs'] as $sh_f => $sh_b ) {
+	if ( ! in_array( $sh_f, $sh_res['refs'], true ) ) {
+		$sh_res['refs'][] = $sh_f;
+	}
+	$sh_box[ $sh_f ] = $sh_b;
+}
+$sh_res['missing'] = array_merge( $sh_res['missing'], $sh_55['missing'] );
 sort( $sh_res['refs'] );
 $sh_res['missing'] = array_merge( $sh_res['missing'], '' !== $sh_media ? $sh_1117['missing'] : array_values( array_filter( $sh_1117['missing'], static fn( $m ) => ! str_starts_with( $m, 'media ' ) ) ) );
 
