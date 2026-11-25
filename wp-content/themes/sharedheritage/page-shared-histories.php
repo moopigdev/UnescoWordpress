@@ -1,7 +1,7 @@
 <?php
 /**
  * 5.5 Shared Histories — page slug "shared-histories" (D68-7 · DESIGN-SPEC §11.8 · Figma 3509:2170).
- * H1 · up to 8 postcards (4 per row · picture + "Dowload" link to the card's PDF). Back is printed after the footer.
+ * H1 · up to 8 postcards (4 per row · picture + "Download" link to the card's PDF). Back is printed after the footer.
  *
  * @package sharedheritage
  */

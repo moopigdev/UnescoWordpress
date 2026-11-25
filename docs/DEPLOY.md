@@ -109,6 +109,12 @@ scripts/deploy.sh [staging|production] [--dry-run] [--discover] [--no-import | -
 - ถ้า admin แก้แล้ว: บรรทัด VISUALIZERS ถูกแก้ → `kept_admin` "sh_mp_credits VISUALIZERS" (ข้อความใหม่ไม่ถูกใส่) · ช่องโลโก้มีภาพอื่น → `kept_admin` · Garuda layout ตั้งไว้แล้ว (`default`/`photo_top`) → `kept_admin` (ภาพนิ่งยังถูกติดถ้าว่าง) — ทดสอบ local แล้วทั้ง 3 กรณี
 - หลังรัน: `/object/garuda-sculptures/` = ภาพนิ่งบนสุด (สูง 500) → animation → แผงชมพู (ไม่มีภาพขวา) · `/museums-and-partnership/` VISUALIZERS 14 รายการ + โลโก้ตราเขียว/ช้างแดงท้ายแถว 3 · หน้า detail อื่น = HTML เหมือนเดิมทุกไบต์ (ตรวจ local) · rollback: ใน wp-admin ตั้ง Garuda "Detail page layout" = Default (หน้ากลับเป็นเดิมทันที · `sh_extra_image_1` ไม่ถูกแตะ) · ข้อความ/โลโก้ Museums แก้กลับได้ใน wp-admin หรือโค้ดเก่าจาก backup
 
+## รอบ 2026-11-25 (typo1125 · D71) — refresh step `2026-11-25-typo` (`scripts/import/refresh-2026-11-25.php`)
+- **แก้อะไร:** ป้ายลิงก์ Zone 5 ที่ import 11-24 เขียนตามคำสะกดผิดของ Figma → หน้า How BIG (`sh_hb_link_label`) `dowload the 3D file for printing here.` → `download the 3D file for printing here.` · หน้า Shared Histories (`sh_sh_link_label`) `Dowload` → `Download` · **แทนเฉพาะเมื่อค่ายังเท่าคำเก่าของ importer ทุกตัวอักษร** (admin แก้แล้ว = `kept_admin` · เป็นคำใหม่แล้ว = ไม่ทำอะไร) · import ใหม่ได้คำถูกจาก seed เลย · ไม่มีฟิลด์รายชิ้น/รายการ์ดที่เก็บคำนี้ (How BIG ใช้ป้ายเดียวทั้งหน้า) · theme: แก้แค่คอมเมนต์ใน `page-shared-histories.php`
+- ลำดับ: ส่งโค้ด (`--no-import`) แล้ว `--refresh-only` ครั้งเดียว (ไม่พึ่ง step อื่น · ถ้าไม่มีหน้าใดหน้าหนึ่ง step ไม่ถูกบันทึกว่าเสร็จ รันรอบหน้าเอง)
+- **คาด `runs[-1]` บน prod (ไม่มี admin แก้สองป้ายนี้ · ตรวจจำลองใน local 2026-11-25):** `refresh` = `["2026-11-25-typo"]` · `updated` = `{"typo_sh_hb_link_label": 1, "typo_sh_sh_link_label": 1}` · `created` [] · `kept_admin` [] · `warnings` [] · รันซ้ำ = `refresh` [] (ไม่เปลี่ยนอะไร)
+- ถ้า admin แก้ป้ายใดไว้: ป้ายนั้น `kept_admin` "page:<slug> <meta> (edited on the site · D71 spelling not applied)" ส่วนอีกป้ายยังถูกแก้ (ทดสอบ local แล้ว) · rollback: ตั้งป้ายกลับใน wp-admin (หน้า How BIG / Shared Histories → Download link label)
+
 ## ขั้นตอน staging (orchestrator)
 1. เจ้าของเปิด SSH + เพิ่ม public key (O-6) → `scripts/deploy.sh staging --discover` → ยืนยัน path ที่ siteurl = `https://staging.sharedheritage.net` → `cp scripts/deploy/hosts.env.example scripts/deploy/hosts.env` แล้วใส่ `SH_STAGING_WP_PATH` (+ `SH_PRODUCTION_WP_PATH` ถ้าเห็นในผล discover)
 2. `scripts/deploy.sh staging --dry-run` → อ่านแผน → `scripts/deploy.sh staging`

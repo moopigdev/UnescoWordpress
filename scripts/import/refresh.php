@@ -22,6 +22,7 @@
  * Step 2026-11-18-zone4-slides (slides.php · D62): the 16 animals' slides (timeline_item key timeline:<trail>:<n>) + Reflection of each trail — creates what is missing, fills only empty fields, never touches the elephant.
  * Step 2026-11-19-badau-card (refresh-2026-11-19.php · slidecard-1119): Hornbill 7 card image → the bake of the rotated Figma image only while the importer's (blank) attachment of the old baker.
  * Step 2026-11-25-d70 (refresh-2026-11-25.php · core1125 · D70): see that file (Museums VISUALIZERS block + logo slot · Garuda sh_detail_layout / sh_detail_top_image — only while the importer's value / empty, else kept_admin).
+ * Step 2026-11-25-typo (refresh-2026-11-25.php · D71): Zone 5 link labels "dowload…" / "Dowload" → "download…" / "Download" — only while exactly the importer's old typo, else kept_admin.
  * Steps 2026-11-24-fixes / 2026-11-24-links (refresh-2026-11-24.php · core1124 · D67 · D68 · D69): see that file (fixes only while the importer's value · D69 removal as ordered · links wait for the new pages).
  * Re-run a step on purpose: SH_IMPORT_REFRESH=<id>[,<id>] (or "all").
  *
