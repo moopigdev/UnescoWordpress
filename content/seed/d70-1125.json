@@ -1,0 +1,180 @@
+{
+ "_meta": {
+  "task": "design1125",
+  "decision": "D70",
+  "figma_file": "EhcqSXTMEArlrfSGUQVCwl",
+  "figma_lastModified": "2026-11-25T04:33:31Z",
+  "note": "seed ของ D70(2) — layout หน้า detail วัตถุ garuda-sculptures แบบ 'ภาพนิ่งบนสุด · animation ใต้ภาพนิ่ง' · Museums (D70(1)) อยู่ใน pages-1124.json → museums_partnership (อัปเดตในที่เดิม) · ข้อความ/สีเหมือน objects.json เดิมทุกตัว (ตรวจเท่ากับ Desktop-1544) จึงไม่มีข้อความใหม่ในไฟล์นี้",
+  "assets_dir": "design/assets/objects-1125/ (ไม่ commit) · ภาพต้นฉบับ design/assets/23978c3f91da12ae329e21625414dec408574a19.jpg"
+ },
+ "objects_patch": [
+  {
+   "slug": "garuda-sculptures",
+   "detail_layout": "photo_top",
+   "detail_layout_values": [
+    "default",
+    "photo_top"
+   ],
+   "detail_layout_note": "D70(2) · default = แผงสองคอลัมน์เดิม (ภาพนิ่งขวาในแผง) · photo_top = เฟรม Desktop - 1646 · admin เปลี่ยนต่อวัตถุได้ (D10/D70) · ตั้ง photo_top เฉพาะ garuda-sculptures · วัตถุอื่นคง default",
+   "figma_frame": {
+    "id": "3521:5219",
+    "name": "Desktop - 1646",
+    "section": "แก้ไขใหม่ 3521:5310",
+    "page": "Page 2.1 ALL Animal content (998:952)",
+    "size": [
+     1440,
+     2430
+    ],
+    "replaces_frame": "1153:1244 Desktop - 1544 (2149 สูง · ยังอยู่ใน Figma ไม่ถูกลบ)",
+    "render": "design/frames/2026-11-25/garuda-1646-3521-5219.png"
+   },
+   "still": {
+    "node": "3521:5350",
+    "name": "ex 3",
+    "frame": "3521:5337 Frame 114485",
+    "box": [
+     160,
+     150,
+     1120,
+     500
+    ],
+    "scale_mode": "FIT",
+    "rendered_box": [
+     545.45,
+     150,
+     349.1,
+     500
+    ],
+    "rendered_note": "FIT ในกล่อง 1120×500 → สูง 500 เต็ม กว้าง 349.1 กึ่งกลาง (x 545.45) · ไม่มีพื้นหลัง/มุมโค้ง/เงา (พื้นหน้า = ขาว) · ไม่ครอป (ต่างจากแผงเดิมที่ FILL ครอป 359×500)",
+    "source_image_ref": "23978c3f91da12ae329e21625414dec408574a19",
+    "source_file": "design/assets/23978c3f91da12ae329e21625414dec408574a19.jpg",
+    "source_size": [
+     2773,
+     3972
+    ],
+    "same_source_as_old": true,
+    "derived_2x_file": "design/assets/objects-1125/garuda-sculptures-still-fit-698x1000.jpg",
+    "derived_2x_size": [
+     698,
+     1000
+    ]
+   },
+   "animation": {
+    "node": "3521:5287",
+    "name": "ezgif.com-resize 10",
+    "frame": "3521:5286 Frame 114481",
+    "box": [
+     0,
+     650,
+     1440,
+     810
+    ],
+    "scale_mode": "FILL",
+    "image_ref": "bb5c23069850c82e2b877c62917f62222ca12d8b",
+    "same_as_old": true,
+    "implementation": "= hero WebM เดิม `Garuda/Garuda sculpture.webm` (objects.json hero_video_src · 1440×810) · ใน Figma เป็น GIF วางแทน · ตำแหน่งเปลี่ยนจาก y150 → y650 เท่านั้น · พฤติกรรม (autoplay/loop/poster/fallback Safari) ตามเดิม §6.3 / D26/MEDIA.md · ไม่ต้อง encode ใหม่"
+   },
+   "panel": {
+    "node": "3521:5222",
+    "name": "Frame 114484",
+    "box": [
+     0,
+     1460,
+     1440,
+     970
+    ],
+    "fill": "#F1ADA0",
+    "padding_lr_tb": [
+     160,
+     160,
+     60,
+     60
+    ],
+    "direction": "HORIZONTAL (มีลูกเดียว = คอลัมน์ข้อความ)",
+    "gap": 22,
+    "text_col": {
+     "node": "3521:5223",
+     "box": [
+      160,
+      1520,
+      1120,
+      768
+     ],
+     "direction": "VERTICAL",
+     "gap": 25,
+     "children": [
+      {
+       "node": "3521:5235",
+       "role": "title",
+       "box": [
+        160,
+        1520,
+        286,
+        45
+       ],
+       "font": "Komet 800 36/45",
+       "color": "#534741",
+       "text": "Garuda sculpture"
+      },
+      {
+       "node": "3521:5247",
+       "role": "collection",
+       "box": [
+        160,
+        1590,
+        1120,
+        25
+       ],
+       "font": "Komet 500 20/25",
+       "color": "#212529",
+       "text": "Collection: Ada Guna Museum, Indonesia"
+      },
+      {
+       "node": "3521:5259",
+       "role": "caption",
+       "box": [
+        160,
+        1640,
+        1120,
+        648
+       ],
+       "font": "Komet 18/24 (ตัวหนา 700 เฉพาะ 'Caption:' · เนื้อ Light 400 ตาม override) justified",
+       "color": "#343A40",
+       "text": "เหมือน objects.json garuda-sculptures.caption ทุกตัวอักษร (ตรวจ = Desktop-1544)"
+      }
+     ]
+    },
+    "back_button": {
+     "node": "3521:5285",
+     "layoutPositioning": "ABSOLUTE",
+     "box": [
+      160,
+      2331,
+      115,
+      50
+     ],
+     "gap_above_from_text_col_bottom": 43,
+     "gap_below_to_panel_bottom": 49,
+     "same_component_as_old": "Button Back B1 §3.3"
+    }
+   },
+   "header": {
+    "header1": "3521:5289 [0,0,1440,86]",
+    "header2": "3521:5288 [0,86,1440,64]",
+    "note": "เหมือนหน้า detail อื่น §9.1"
+   },
+   "delta_vs_current_live_layout": {
+    "hero_y": "150 → 650 (+500)",
+    "still_in_panel": "ลบออก (เดิม 359×500 ที่ x921 y1090 · คอลัมน์ 359×570 x921 y1020)",
+    "text_col_w": "739 → 1120",
+    "panel_y": "960 → 1460",
+    "panel_h": "1189 → 970",
+    "frame_h": "2149 → 2430",
+    "back_btn": "[160,2050] → [160,2331]"
+   },
+   "pending": [
+    "P-453"
+   ]
+  }
+ ]
+}
