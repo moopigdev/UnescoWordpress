@@ -19,7 +19,8 @@ POSTER_AT = float(E("POSTER_AT", "0.35"))
 FALLBACK_FPS = int(E("FALLBACK_FPS", "10"))
 FORCE = E("FORCE", "0") == "1"
 MEDIA_ROOT = os.path.dirname(OUT)
-PREFIX = "drive-1125/"
+PREFIX = "drive-1125/"  # key = PREFIX + <trail>/<file>
+OWN = PREFIX + "dragon/"  # entry ของ script นี้เท่านั้น (drive-1125/sh55/* เป็นของ sh55_1125.py ห้ามลบ)
 SOURCE = "drive-2026-11-25"
 
 def run(cmd, **kw):
@@ -145,7 +146,7 @@ VIDEOS = [
 def main():
     entries = [process_video(*v) for v in VIDEOS]
     doc = json.load(open(DEST))
-    keep = [e for e in doc["files"] if not str(e.get("id", "")).startswith(PREFIX)]
+    keep = [e for e in doc["files"] if not str(e.get("id", "")).startswith(OWN)]
     for e in entries:
         if e.get("object_slug"):
             assert not any(k.get("object_slug") == e["object_slug"] for k in keep), ("object_slug ซ้ำ", e["object_slug"])
