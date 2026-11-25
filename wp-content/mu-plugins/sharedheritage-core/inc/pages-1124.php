@@ -54,7 +54,7 @@ function sh_p1124_pages(): array {
 		),
 		'histories' => array(
 			'slug'     => 'shared-histories',
-			'title'    => 'Educational Materials', // D74(10): was "Shared Histories" (refresh step 2026-11-25-d74 renames an existing page).
+			'title'    => 'Learning Cards', // D74(10): was "Shared Histories" (refresh step 2026-11-25-d74 renames an existing page).
 			'template' => 'page-shared-histories',
 		),
 	);
@@ -214,7 +214,7 @@ function sh_p1124_field_groups(): array {
 			'fields' => $hb,
 		),
 		'p1124_histories' => array(
-			'title'  => '5.4 Educational Materials',
+			'title'  => '5.4 Learning Cards',
 			'target' => array( 'page' => $pages['histories']['slug'] ),
 			'fields' => $sh,
 		),
