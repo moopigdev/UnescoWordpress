@@ -57,7 +57,11 @@
     "derived_2x_size": [
      698,
      1000
-    ]
+    ],
+    "top_image_ref": "objects-1125/garuda-sculptures-still-fit-698x1000.jpg",
+    "top_image_ref_note": "path เทียบ design/assets/ · importer สร้าง attachment แล้วใส่ฟิลด์ `sh_detail_top_image` (ฟิลด์ใหม่ต่อวัตถุ · admin แก้ได้ · ใช้เฉพาะเมื่อ detail_layout=photo_top) · ไม่แตะ `sh_extra_image_1` (ครอป 359×500) → สลับกลับ default ได้ลุคเดิม",
+    "source_file_note": "reference-only (ไม่ import)",
+    "derived_2x_file_note": "reference-only = ไฟล์เดียวกับ top_image_ref"
    },
    "animation": {
     "node": "3521:5287",
@@ -174,7 +178,11 @@
    },
    "pending": [
     "P-453"
-   ]
+   ],
+   "fields": {
+    "detail_layout": "photo_top",
+    "sh_detail_top_image": "top_image_ref"
+   }
   }
  ]
 }

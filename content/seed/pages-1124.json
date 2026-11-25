@@ -131,9 +131,10 @@
       "display_h": 144,
       "scale_mode": "STRETCH",
       "image_transform": "[[1,0,0.0021],[0,1,0]] (เลื่อน x 0.2% ≈ 0.6px — ไม่มีนัย · ใช้ภาพต้นฉบับ stretch เต็มกล่อง)",
-      "name_read_from_image": "2 ตราในภาพเดียว: (ซ้าย) ตราวงกลมเขียว พระพิฆเนศ — ไม่มีตัวอักษร (เทียบ credits = ตรากรมศิลปากร · ไม่ยืนยัน P-452) · (ขวา) ตราช้างแดง \"NATIONAL MUSEUM BANGKOK\"",
+      "name_read_from_image": "National Museum Bangkok",
       "placeholder": false,
-      "replaced_placeholder_2026_11_25": true
+      "replaced_placeholder_2026_11_25": true,
+      "note": "2 ตราในภาพเดียว: (ซ้าย) ตราวงกลมเขียว พระพิฆเนศ — ไม่มีตัวอักษร (เทียบ credits = ตรากรมศิลปากร · ไม่ยืนยัน P-452) · (ขวา) ตราช้างแดง \"NATIONAL MUSEUM BANGKOK\""
      }
     ]
    },
