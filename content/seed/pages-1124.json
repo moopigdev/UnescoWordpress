@@ -1483,17 +1483,16 @@
     "node": "3509:2127",
     "figma_name": "Cover4",
     "target": null,
-    "note": "D68-3: ยังไม่ลิงก์ (รอเนื้อหา)",
-    "d74_target": "shared-histories",
-    "d74_note": "D74(1) 2026-11-25: การ์ด 4 → หน้าโปสการ์ด 5.4 (slug shared-histories · URL เดิมคงไว้) · admin ใส่ลิงก์ที่ sh_page_card_4_link · ตั้ง soon:false (ลิงก์ได้)"
+    "target": "shared-histories",
+    "target_frame": "3509:2170",
+    "note": "D68-3 เดิม: ยังไม่ลิงก์ (target=null) → D74(1) 2026-11-25: การ์ด 4 ลิงก์หน้าโปสการ์ด 5.4 (ชื่อหน้า D74(10) = Educational Materials · slug shared-histories · URL เดิมคงไว้) · sh_page_card_4_link · soon:false"
    }
   ],
   "history_banner": {
    "node": "3509:2137",
-   "target": "shared-histories",
-   "target_frame": "3509:2170",
-   "d74_target": "understanding-shared-histories",
-   "d74_note": "D74(1) 2026-11-25: แบนเนอร์ History → หน้า 5.5 ใหม่ (slug เสนอ understanding-shared-histories · seed pages-1125-sh55.json) · ไม่ชี้หน้าโปสการ์ดอีก (target เดิมด้านบนเป็นค่าก่อน D74)"
+   "target": "understanding-shared-histories",
+   "target_frame": null,
+   "note": "D74(1) 2026-11-25: แบนเนอร์ History → หน้า 5.5 ใหม่ (slug understanding-shared-histories · seed pages-1125-sh55.json · ไม่มี frame Figma) · ก่อน D74 ชี้ shared-histories (frame 3509:2170)"
   },
   "prototype_evidence": "Figma ไม่มี ON_CLICK ไปหน้าย่อย (ทุก interaction ใน Zone 5 = ON_HOVER) — ปลายทางทั้งหมดมาจาก D68-3 ไม่ใช่ prototype"
  },
@@ -3112,7 +3111,7 @@
   },
   {
    "key": "shared-histories",
-   "label": "5.4 Shared Histories (postcards)",
+   "label": "5.4 Educational Materials (postcards · เดิม Shared Histories)",
    "suggested_slug": "shared-histories",
    "frame": "3509:2170",
    "frame_name": "Desktop - 1644",
@@ -3121,10 +3120,12 @@
     1432
    ],
    "parent": "zone-5",
-   "numbering_note": "D74 2026-11-25: หน้านี้ = 5.4 (Figma \"Zone 5.4\" Desktop - 1647 · frame 3509:2170 ชื่อ Desktop - 1644 เดิมเรียก 5.5) · 5.5 = หน้า Understanding Shared Histories ใหม่ (pages-1125-sh55.json) · URL คงเดิม /shared-histories/ · ลิงก์เข้า: การ์ด Zone 5 ใบที่ 4",
+   "numbering_note": "D74 2026-11-25: หน้านี้ = 5.4 (ชื่อ Educational Materials ตาม D74(10)) (Figma \"Zone 5.4\" Desktop - 1647 · frame 3509:2170 ชื่อ Desktop - 1644 เดิมเรียก 5.5) · 5.5 = หน้า Understanding Shared Histories ใหม่ (pages-1125-sh55.json) · URL คงเดิม /shared-histories/ · ลิงก์เข้า: การ์ด Zone 5 ใบที่ 4",
    "title": {
     "node": "3509:2174",
-    "text": "Shared Histories",
+    "text": "Educational Materials",
+    "text_figma": "Shared Histories",
+    "text_note": "D74(10) 2026-11-25 เจ้าของเปลี่ยนชื่อหน้า 5.4 (H1 + title) จาก Shared Histories → Educational Materials · ป้าย Figma 3509:2174 ยังเป็น Shared Histories · URL /shared-histories/ คงเดิม · prod แทนเฉพาะเมื่อชื่อยังเป็นของ importer",
     "style": "Komet 800 36/45 letterSpacing 1.44 (4%) #413B2D centered [574,190 293×45]"
    },
    "hidden_body": {
