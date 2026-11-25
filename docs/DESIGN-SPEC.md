@@ -1688,14 +1688,14 @@ Figma `3339:5227` (Desktop - 1634): `3339:5267` "Your animal guide is..." **30px
 | 5 | 1645 `3509:2395` | `Kalakati.stl` (168×10×53 · ภาพมีไม้บรรทัด 17 cm) | Kalakati | ซ้าย `92e3e5db` (ถ่ายคู่ไม้บรรทัด) · ขวา `9616eda7` (3D ขาว+น้ำเงิน) |
 | 6 | 1646 `3509:2423` | `Quail-shaped silver casket.stl` (55×60×49) | Quail-shaped silver casket | ซ้าย `0f799178` (มือถือ) · ขวา `35fcbff7` (3D ขาว) |
 (ความมั่นใจการจับคู่ทุกชิ้น = สูง: รูปทรง + สัดส่วน bbox สอดคล้องภาพ · ชิ้น 2 ใช้ชื่อไฟล์ + ภาพพระในหอยสังข์ · ชิ้น 3 ภาชนะควาย = ไม่มี STL ตาม D68)
-**ข้อความส่วนล่าง `[N]`:** บรรทัด 1 "Create your own **SINGHA** at life-size" → ใช้ **"Create your own `<ชื่อไฟล์ 3D>` at life-size"** `[D]` (Figma ใส่ SINGHA ซ้ำทุกชิ้น = คัดลอกผิด) Komet **800 20/25** `#000000` center · บรรทัด 2 **"dowload the 3D file for printing here."** (สะกดตาม Figma) Komet 800 20/25 **`#00A7AD`** center (ไม่ขีดเส้นใต้) · gap 5 · = ลิงก์ดาวน์โหลด **STL** `[D]` (Figma ไม่มี hyperlink) · "Dimensions : Height 6.1 cm, Width 8.5 cm" (Komet 600 20/25 `#495057` center ใต้ภาพซ้าย · ชิ้น 4–6) = **ข้อความเดียวกันทุกชิ้น ไม่ตรงภาพ → ไม่ใช้** P-427
+**ข้อความส่วนล่าง `[N]`:** บรรทัด 1 "Create your own **SINGHA** at life-size" → ใช้ **"Create your own `<ชื่อไฟล์ 3D>` at life-size"** `[D]` (Figma ใส่ SINGHA ซ้ำทุกชิ้น = คัดลอกผิด) Komet **800 20/25** `#000000` center · บรรทัด 2 **"download the 3D file for printing here."** (Figma สะกด "dowload" → แก้เป็น "download" D71) Komet 800 20/25 **`#00A7AD`** center (ไม่ขีดเส้นใต้) · gap 5 · = ลิงก์ดาวน์โหลด **STL** `[D]` (Figma ไม่มี hyperlink) · "Dimensions : Height 6.1 cm, Width 8.5 cm" (Komet 600 20/25 `#495057` center ใต้ภาพซ้าย · ชิ้น 4–6) = **ข้อความเดียวกันทุกชิ้น ไม่ตรงภาพ → ไม่ใช้** P-427
 **ไฟล์ภาพล่างที่ดึงแล้ว:** `howbig/piece{1,4,5,6}-bottom-{left,right}-….png` (+ `piece1-bottom-band-colours`) · ภาพบางชิ้นเป็น JPG ต้นฉบับ (carousel 5–6) · ไม่มีภาพล่างของชิ้น 2/3
 
 ### 11.8 5.5 Shared Histories — `3509:2170` (Desktop - 1644 · 1440×1432) · seed `pages[shared-histories]`
 | # | ส่วน | node · [x,y w×h] | ค่า |
 |---|---|---|---|
 | 1 | หัวข้อ | `Frame 12683` [160,150 1120×125] pad 40/40 center · H1 `3509:2174` [574,190 293×45] | **"Shared Histories"** Komet **800 36/45** letterSpacing **1.44** (4%) **`#413B2D`** center · ย่อหน้า Lorem `3509:2175` **visible:false → ไม่แสดง** |
-| 2 | กริดโปสการ์ด | `Frame 114472` [160,315 1120×828] gap 50 · แถว `Frame 114471` y=315 · `Frame 114476` y=754 (สูง 389) | **4 คอลัมน์ × 2 แถว** · ช่อง **250×389** gap 40 · x=160/450/740/1030 · ภาพ **250×354** + ลิงก์ "**Dowload**" [84×25] Komet **600 20/25 `#00A7AD` ขีดเส้นใต้** center (gap 10 · สะกดตามต้นฉบับ P-429) · **แสดง 7 ใบ** (ช่องที่ 8 แถว 2 ขวาสุด `3509:2200` opacity 0) → แถว 2 มี 3 ใบชิดซ้าย |
+| 2 | กริดโปสการ์ด | `Frame 114472` [160,315 1120×828] gap 50 · แถว `Frame 114471` y=315 · `Frame 114476` y=754 (สูง 389) | **4 คอลัมน์ × 2 แถว** · ช่อง **250×389** gap 40 · x=160/450/740/1030 · ภาพ **250×354** + ลิงก์ "**Download**" [84×25] Komet **600 20/25 `#00A7AD` ขีดเส้นใต้** center (gap 10 · Figma สะกด "Dowload" → แก้เป็น "Download" D71) · **แสดง 7 ใบ** (ช่องที่ 8 แถว 2 ขวาสุด `3509:2200` opacity 0) → แถว 2 มี 3 ใบชิดซ้าย |
 | 3 | Footer / Back | [160,1183 1120×95] · Back [160,1307] | §11.0 |
 **Download = PDF ตามไฟล์ `[D]` D68-7** (manifest key `drive-1124/postcards/Learning Card X.pdf`) → 7 ใบ ↔ `Learning Card A–G.pdf` (A4 portrait 595×842 pt · 2 หน้า · 1.7–3.2 MB · ดาวน์โหลด/เปิด new tab `[P]` ปล่อยให้ browser `download` attr):
 | ใบที่ | node (ภาพ) | ชื่อในภาพ (อ่านจากภาพ) | PDF | หลักฐาน (หน้า 1 ของ PDF) |
@@ -1736,7 +1736,7 @@ Figma `3339:5227` (Desktop - 1634): `3339:5267` "Your animal guide is..." **30px
 | 5.1 | `sh_pp_hero` · body (post_content) · `sh_pp_cover_gif` (file) · `sh_pp_cover_poster` · `sh_pp_colors` (gallery 10) | image · file | `3509:2145/2149/2151/2156…2166` | `Passport-fix.gif` · `cover-color-01…10` |
 | 5.2 | `sh_cg_hero` · body · `sh_cg_card_back` · `sh_cg_cards` (repeater 45: `group`∈spirit/body/power · `image` · `label`) · `sh_cg_template_a5` (file) · `sh_cg_download_label` · `sh_cg_hashtag` | repeater · file · text | `3509:2210/2214/2221/2541…/2226/2229/2231` | 45 ใบ · "download template" · "#sharedheritage" |
 | 5.3 | `sh_hb_hero` · `sh_hb_pieces` (repeater 6: `carousel_image` · `carousel_image_active` · `title` (ชื่อชิ้น/ชื่อไฟล์ 3D) · `left_image` · `right_image` · `band_image` · `stl_file` · `link_label`) | repeater | `3509:2456…2472` · `2298…2442` | 6 ชิ้น (ชิ้น 2–3 ภาพล่างว่าง · ชิ้น 3 ไม่มี STL) |
-| 5.5 | body ซ่อน (ไม่ import Lorem นี้) · `sh_sh_cards` (repeater 7: `image` · `title`(alt จากภาพ) · `pdf` · `link_label`="Dowload") | repeater · file | `3509:2179…2198` | 7 ใบ ↔ Learning Card A–G |
+| 5.5 | body ซ่อน (ไม่ import Lorem นี้) · `sh_sh_cards` (repeater 7: `image` · `title`(alt จากภาพ) · `pdf` · `link_label`="Download" (Figma "Dowload" → แก้ D71)) | repeater · file | `3509:2179…2198` | 7 ใบ ↔ Learning Card A–G |
 | detail Dragon | `sh_detail_bottom_image` (ภาพกว้าง 1120 ล่างสุดของแผง) | image | `3504:4856` | `dragon-cannon-bottom-1120x602.png` |
 ทุกข้อความ Lorem Ipsum ใส่ตามที่อยู่ใน Figma แล้ว admin แก้ได้ (D10 · D68-8)
 
