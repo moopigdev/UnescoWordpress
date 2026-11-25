@@ -202,7 +202,7 @@
 .sh-cg__hero-img {
 	width: 100%;
 	aspect-ratio: 1120 / 499;
-	object-fit: fill;
+	object-fit: cover; /* D73: the picture fills the box (crops top / bottom) */
 }
 
 .sh-cg__text {
@@ -323,7 +323,7 @@
 	grid-template-columns: 28px minmax(0, 1fr) 28px;
 	align-items: center;
 	margin-top: var(--sh-p1124-gap);
-	height: 121px;
+	height: 146px; /* D72: Figma carousel 1120×146 (was 121) */
 }
 
 .sh-hb__arrow {
@@ -344,28 +344,51 @@
 	outline: 2px solid var(--sh-color-accent);
 }
 
+.sh-hb__arrow:disabled {
+	opacity: 0.25; /* only a row longer than 5 · at its end */
+	cursor: default;
+}
+
+.sh-hb__arrow[aria-disabled="true"] {
+	cursor: default; /* nothing to scroll (5 pieces or fewer): drawn solid #000 as in Figma */
+}
+
+/* D72: a window of 5 slots (213×146 · 1064 wide) · more than 5 visible pieces: the arrows move the row one slot (--sh-hb-off) ·
+   fewer than 5: the slots stand in the middle and the arrows do nothing. The 1px overlap of the slots keeps one line between them. */
+.sh-hb__viewport {
+	min-width: 0;
+	padding-right: 1px;
+	overflow: hidden;
+}
+
+html:not(.sh-js) .sh-hb__viewport {
+	overflow-x: auto;
+}
+
 .sh-hb__items {
-	display: grid;
-	grid-template-columns: repeat(6, minmax(0, 1fr));
+	display: flex;
 	margin: 0;
 	padding: 0;
 	list-style: none;
+	transform: translateX(calc(var(--sh-hb-off, 0) * -20%));
+	transition: transform 0.25s ease;
+}
+
+.sh-hb__items--few {
+	justify-content: center;
 }
 
 .sh-hb__item {
+	flex: 0 0 calc(20% + 1px);
 	min-width: 0;
+	margin-right: -1px;
 	border: 1px solid var(--sh-color-black);
-	border-right-width: 0;
-}
-
-.sh-hb__item:last-child {
-	border-right-width: 1px;
 }
 
 .sh-hb__pick {
 	display: block;
 	width: 100%;
-	height: 119px;
+	height: 144px;
 	margin: 0;
 	padding: 0;
 	border: 0;
@@ -381,7 +404,7 @@
 
 .sh-hb__thumb {
 	width: 100%;
-	height: 119px;
+	height: 144px;
 	object-fit: fill;
 }
 
@@ -553,7 +576,7 @@
 	.sh-hb__pick,
 	.sh-hb__thumb {
 		height: auto;
-		aspect-ratio: 177 / 121;
+		aspect-ratio: 213 / 146;
 	}
 
 	.sh-hb__carousel {
@@ -619,29 +642,27 @@
 		line-height: 28px;
 	}
 
+	/* Phone: no room for 5 slots in a row — all the pieces wrap 3 per row (nothing to scroll → no arrows). */
 	.sh-hb__carousel {
-		grid-template-columns: 24px minmax(0, 1fr) 24px;
+		grid-template-columns: minmax(0, 1fr);
 	}
 
 	.sh-hb__arrow {
-		width: 24px;
+		display: none;
+	}
+
+	.sh-hb__viewport {
+		padding-bottom: 1px;
 	}
 
 	.sh-hb__items {
+		display: grid;
 		grid-template-columns: repeat(3, minmax(0, 1fr));
+		transform: none;
 	}
 
 	.sh-hb__item {
-		border-bottom-width: 0;
-		border-right-width: 0;
-	}
-
-	.sh-hb__item:nth-child(3n) {
-		border-right-width: 1px;
-	}
-
-	.sh-hb__item:nth-last-child(-n + 3) {
-		border-bottom-width: 1px;
+		margin-bottom: -1px;
 	}
 
 	.sh-hb__pair {
@@ -665,7 +686,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.sh-cg__card {
+	.sh-cg__card,
+	.sh-hb__items {
 		transition: none;
 	}
 }

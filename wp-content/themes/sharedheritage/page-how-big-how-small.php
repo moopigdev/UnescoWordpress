@@ -18,6 +18,9 @@ $sh_link   = trim( (string) get_post_meta( $sh_id, 'sh_hb_link_label', true ) );
 
 $sh_pieces = array();
 for ( $sh_n = 1; $sh_n <= SH_P1124_PIECES; $sh_n++ ) {
+	if ( (bool) get_post_meta( $sh_id, "sh_hb_{$sh_n}_hidden", true ) ) {
+		continue; // Hidden by an admin (or by the D72 refresh) — nothing is deleted.
+	}
 	$sh_title = trim( (string) get_post_meta( $sh_id, "sh_hb_{$sh_n}_title", true ) );
 	$sh_thumb = sh_p1124_img( $sh_id, "sh_hb_{$sh_n}_thumb", array( 'class' => 'sh-hb__thumb', 'alt' => '' ) );
 	$sh_act   = sh_p1124_img( $sh_id, "sh_hb_{$sh_n}_thumb_active", array( 'class' => 'sh-hb__thumb sh-hb__thumb--active', 'alt' => '' ) );
@@ -42,23 +45,25 @@ for ( $sh_n = 1; $sh_n <= SH_P1124_PIECES; $sh_n++ ) {
 	<?php endif; ?>
 	<?php if ( $sh_pieces ) : ?>
 		<div class="sh-hb__carousel" role="group" aria-label="<?php esc_attr_e( 'Pieces', 'sharedheritage' ); ?>">
-			<button class="sh-hb__arrow sh-hb__arrow--prev" type="button" data-sh-hb-step="-1" aria-label="<?php esc_attr_e( 'Previous piece', 'sharedheritage' ); ?>">
+			<button class="sh-hb__arrow sh-hb__arrow--prev" type="button" data-sh-hb-step="-1" aria-label="<?php esc_attr_e( 'Previous pieces', 'sharedheritage' ); ?>">
 				<svg width="17" height="30" viewBox="0 0 17 30" aria-hidden="true" focusable="false"><path d="M15 2 2 15l13 13" fill="none" stroke="currentColor" stroke-width="3.5"/></svg>
 			</button>
-			<ul class="sh-hb__items" role="list">
-				<?php foreach ( $sh_pieces as $sh_n => $sh_p ) : ?>
-					<li class="sh-hb__item">
-						<button class="sh-hb__pick" type="button" data-sh-hb-pick="<?php echo (int) $sh_n; ?>" aria-pressed="false" aria-controls="sh-hb-piece-<?php echo (int) $sh_n; ?>"
-							aria-label="<?php echo esc_attr( '' !== $sh_p['title'] ? $sh_p['title'] : sprintf( /* translators: %d: piece number */ __( 'Piece %d', 'sharedheritage' ), $sh_n ) ); ?>">
-							<?php
-							echo $sh_p['thumb']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core escapes.
-							echo $sh_p['act']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core escapes.
-							?>
-						</button>
-					</li>
-				<?php endforeach; ?>
-			</ul>
-			<button class="sh-hb__arrow sh-hb__arrow--next" type="button" data-sh-hb-step="1" aria-label="<?php esc_attr_e( 'Next piece', 'sharedheritage' ); ?>">
+			<div class="sh-hb__viewport">
+				<ul class="sh-hb__items<?php echo count( $sh_pieces ) < 5 ? ' sh-hb__items--few' : ''; ?>" role="list" data-sh-hb-items>
+					<?php foreach ( $sh_pieces as $sh_n => $sh_p ) : ?>
+						<li class="sh-hb__item">
+							<button class="sh-hb__pick" type="button" data-sh-hb-pick="<?php echo (int) $sh_n; ?>" aria-pressed="false" aria-controls="sh-hb-piece-<?php echo (int) $sh_n; ?>"
+								aria-label="<?php echo esc_attr( '' !== $sh_p['title'] ? $sh_p['title'] : sprintf( /* translators: %d: piece number */ __( 'Piece %d', 'sharedheritage' ), $sh_n ) ); ?>">
+								<?php
+								echo $sh_p['thumb']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core escapes.
+								echo $sh_p['act']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core escapes.
+								?>
+							</button>
+						</li>
+					<?php endforeach; ?>
+				</ul>
+			</div>
+			<button class="sh-hb__arrow sh-hb__arrow--next" type="button" data-sh-hb-step="1" aria-label="<?php esc_attr_e( 'Next pieces', 'sharedheritage' ); ?>">
 				<svg width="17" height="30" viewBox="0 0 17 30" aria-hidden="true" focusable="false"><path d="m2 2 13 13L2 28" fill="none" stroke="currentColor" stroke-width="3.5"/></svg>
 			</button>
 		</div>

@@ -45,9 +45,10 @@ function sh_import_refresh_pages_1124( string $step, array $seed ): bool {
  * @param string                    $file  Seed path.
  * @param string                    $alt   Alt text written when the attachment is made.
  * @param array<string, mixed>|null $spec  Web spec (sh_import_spec) or null = copy as is.
+ * @param string                    $key_suffix Appended to the import key (D72: "@d72" = the same file made at another size).
  * @return int 0 = file missing (warning raised).
  */
-function sh_p1124_import_asset( string $file, string $alt, ?array $spec = null ): int {
+function sh_p1124_import_asset( string $file, string $alt, ?array $spec = null, string $key_suffix = '' ): int {
 	$rel = str_starts_with( $file, 'design/assets/' ) ? substr( $file, strlen( 'design/assets/' ) ) : $file;
 	if ( '' === $rel || str_contains( $rel, '..' ) || ! str_starts_with( $rel, 'pages-1124/' ) ) {
 		sh_imp_warn( 'pages1124: unsafe asset path ' . $file );
@@ -55,11 +56,16 @@ function sh_p1124_import_asset( string $file, string $alt, ?array $spec = null )
 	}
 	$cfg   = sh_imp_config();
 	$title = trim( preg_replace( '/[-_]+/', ' ', (string) pathinfo( $rel, PATHINFO_FILENAME ) ) ?? '' );
-	$id    = sh_imp_attachment( $cfg['assets'] . '/' . $rel, 'asset:' . $rel, '' !== $alt ? $alt : $title, array(), $spec );
+	$id    = sh_imp_attachment( $cfg['assets'] . '/' . $rel, 'asset:' . $rel . $key_suffix, '' !== $alt ? $alt : $title, array(), $spec );
 	if ( $id && '' !== $alt && '' === trim( (string) get_post_meta( $id, '_wp_attachment_image_alt', true ) ) ) {
 		update_post_meta( $id, '_wp_attachment_image_alt', wp_slash( $alt ) );
 	}
 	return $id;
+}
+
+/** Alt text of the Card-and-Art Game banner (D73: the four cards read from the picture). */
+function sh_p1124_cardgame_hero_alt(): string {
+	return 'Four playing cards: The Body of Royal Attire, The Body of Shadow Puppet, The Power of Literature, Mythology & Folklore, and The Spirit of Hornbill';
 }
 
 /**
@@ -225,7 +231,7 @@ function sh_p1124_import_run(): bool {
 	$p    = sh_p1124_seed_page( $seed, 'card-and-art-game' );
 	$id   = sh_p1124_import_page( 'cardgame', $para( (string) $p['body']['text'] ) );
 	$meta = array(
-		'sh_cg_hero'            => sh_p1124_import_asset( (string) $p['hero_banner']['file'], 'Four playing cards: elephant, deer, bird and horse', $spec( 1120, 499 ) ),
+		'sh_cg_hero'            => sh_p1124_import_asset( (string) $p['hero_banner']['file'], sh_p1124_cardgame_hero_alt(), sh_import_cardgame_spec_hero() ),
 		'sh_cg_card_back'       => sh_p1124_import_asset( (string) $p['row_geometry']['card_back']['file'], 'Back of a card', $spec( 172, 250 ) ),
 		'sh_cg_template_a5'     => sh_p1124_import_media( $manifest, (string) $p['template_preview']['manifest_key'], 'Draw your artefact (A5 template)', 'Template: draw your artefact' ),
 		'sh_cg_download_label'  => (string) $p['download_button']['text'],
@@ -249,12 +255,15 @@ function sh_p1124_import_run(): bool {
 		$n     = (int) $pc['n'];
 		$title = isset( $pc['title_from_file'] ) && is_string( $pc['title_from_file'] ) ? $pc['title_from_file'] : trim( (string) preg_replace( '/\s*\(.*$/u', '', (string) ( isset( $pc['alt'] ) ? $pc['alt'] : '' ) ) );
 		$meta[ "sh_hb_{$n}_title" ]        = $title;
-		$meta[ "sh_hb_{$n}_thumb" ]        = sh_p1124_import_asset( (string) $pc['carousel_normal']['file'], '', $spec( 177, 121 ) );
-		$meta[ "sh_hb_{$n}_thumb_active" ] = sh_p1124_import_asset( (string) $pc['carousel_active']['file'], $title, $spec( 177, 121 ) );
+		$meta[ "sh_hb_{$n}_thumb" ]        = sh_p1124_import_asset( (string) $pc['carousel_normal']['file'], '', sh_import_howbig_spec_thumb(), SH_IMPORT_HOWBIG_THUMB_KEY );
+		$meta[ "sh_hb_{$n}_thumb_active" ] = sh_p1124_import_asset( (string) $pc['carousel_active']['file'], $title, sh_import_howbig_spec_thumb(), SH_IMPORT_HOWBIG_THUMB_KEY );
+		if ( ! empty( $pc['hidden'] ) ) {
+			$meta[ "sh_hb_{$n}_hidden" ] = true; // D72: piece 3 — kept, not shown (an admin turns it back on).
+		}
 		if ( ! empty( $pc['bottom'] ) && is_array( $pc['bottom'] ) ) {
 			foreach ( array( 'left', 'right' ) as $side ) {
 				if ( ! empty( $pc['bottom'][ $side ]['file'] ) ) {
-					$meta[ "sh_hb_{$n}_{$side}" ] = sh_p1124_import_asset( (string) $pc['bottom'][ $side ]['file'], $title, $spec( 560, 426 ) );
+					$meta[ "sh_hb_{$n}_{$side}" ] = sh_p1124_import_asset( (string) $pc['bottom'][ $side ]['file'], $title, sh_import_howbig_spec_bottom( $n, $side ) );
 				}
 			}
 			if ( ! empty( $pc['bottom']['band']['file'] ) ) {

@@ -168,9 +168,10 @@ function sh_p1124_field_groups(): array {
 	);
 	for ( $n = 1; $n <= SH_P1124_PIECES; $n++ ) {
 		$hb[] = sh_tab( "Piece {$n}" );
+		$hb[] = sh_f( "sh_hb_{$n}_hidden", 'true_false', "Piece {$n}: hide from the carousel", array( 'ui' => 1, 'instructions' => 'On = the piece is not shown on the page (nothing is deleted). Turn it off to show the piece again.' ) );
 		$hb[] = $text( "sh_hb_{$n}_title", "Piece {$n}: name", 'Name of the 3D file as shown in the "Create your own …" line.' );
-		$hb[] = $img( "sh_hb_{$n}_thumb", "Piece {$n}: carousel picture", '177×121 line drawing.' );
-		$hb[] = $img( "sh_hb_{$n}_thumb_active", "Piece {$n}: carousel picture (selected / hover)", '177×121 photo.' );
+		$hb[] = $img( "sh_hb_{$n}_thumb", "Piece {$n}: carousel picture", '213×146 line drawing (shown 213 wide · 5 pieces side by side · more than 5 = the arrows scroll).' );
+		$hb[] = $img( "sh_hb_{$n}_thumb_active", "Piece {$n}: carousel picture (selected / hover)", '213×146 photo.' );
 		$hb[] = $img( "sh_hb_{$n}_left", "Piece {$n}: picture left (the real object)", 'With no left and no right picture the lower part of this piece stays empty.' );
 		$hb[] = $img( "sh_hb_{$n}_right", "Piece {$n}: picture right (3D print)" );
 		$hb[] = $img( "sh_hb_{$n}_band", "Piece {$n}: wide picture under both (optional, 1120 wide)" );
