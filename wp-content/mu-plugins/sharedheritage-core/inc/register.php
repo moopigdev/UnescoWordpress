@@ -51,6 +51,9 @@ function sh_core_sanitize( array $field, $value ) {
 		case 'relationship':
 			$ids = is_array( $value ) ? $value : ( '' === $value || null === $value ? array() : explode( ',', (string) $value ) );
 			return array_values( array_filter( array_map( 'absint', $ids ) ) );
+		case 'select':
+			$value = is_scalar( $value ) ? sanitize_key( (string) $value ) : ''; // Only a listed choice is stored (D70 detail_layout); anything else = the default.
+			return ( isset( $field['choices'] ) && is_array( $field['choices'] ) && array_key_exists( $value, $field['choices'] ) ) ? $value : (string) ( $field['default_value'] ?? '' );
 		case 'color_picker':
 			return (string) sanitize_hex_color( is_string( $value ) ? trim( $value ) : '' );
 		case 'textarea':

@@ -199,9 +199,46 @@ while ( have_posts() ) :
 		'container_x'  => 160.0, // §2.3 / §4.8: panel padding left/right 160 → container 1120 at x=160.
 		'container_w'  => 1120.0,
 	);
+
+	/*
+	 * D70(2) layout "photo on top" (sh_detail_layout = photo_top · DESIGN-SPEC §12.2 · Figma 3521:5219): the whole still picture
+	 * (sh_detail_top_image) [160,150 1120×500] above the hero animation (hero box unchanged · starts under the picture), a panel without
+	 * a side image: text column 1120 [160,60 inside the panel] · panel 970 high · Back 43 under the text · 49 above the panel bottom.
+	 * Only the object's own look (a trail version keeps its own layout) and only with a picture — otherwise the default layout.
+	 * These numbers replace the layout's; every other object is not touched (the branch is not taken).
+	 */
+	$sh_top_id = 0;
+	if ( ! $sh_variant && 'photo_top' === (string) sh_get( 'sh_detail_layout', $sh_id ) ) {
+		$sh_top_id = absint( sh_get( 'sh_detail_top_image', $sh_id ) );
+		$sh_top_id = $sh_top_id && wp_attachment_is_image( $sh_top_id ) ? $sh_top_id : 0;
+	}
+	if ( $sh_top_id ) {
+		$sh_geometry['hero']       = array( 0.0, $sh_header_h, 1440.0, 810.0 );
+		$sh_geometry['hero_gap']   = 0.0;
+		$sh_geometry['panel_h']    = 970.0;
+		$sh_geometry['pad_top']    = 60.0;
+		$sh_geometry['pad_bottom'] = 49.0;
+		$sh_geometry['tail']       = 0.0;
+		$sh_geometry['text_col']   = array( 160.0, 60.0, 1120.0, 768.0 );
+		$sh_geometry['text_pad']   = 0.0;
+		$sh_geometry['media_col']  = null;
+		$sh_geometry['img_top']    = null;
+		$sh_geometry['back_gap']   = 43.0;
+		$sh_geometry['photo_top']  = true;
+	}
 	?>
 	<article id="post-<?php the_ID(); ?>" <?php post_class( 'sh-detail' ); ?>>
 		<?php
+		if ( $sh_top_id ) {
+			get_template_part(
+				'template-parts/detail/still-top',
+				null,
+				array(
+					'post_id'  => $sh_id,
+					'image_id' => $sh_top_id,
+				)
+			);
+		}
 		get_template_part(
 			'template-parts/detail/hero',
 			null,
