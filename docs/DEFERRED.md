@@ -415,3 +415,4 @@ dev/reviewer จดที่นี่แทนการทำเพิ่มห�
 - 2026-11-25 [design55 · D74] `design/tools/build-sh55.py` อ่าน PDF ด้วย `pdfinfo`/`pdftotext` (poppler · ต้องมีบนเครื่อง) เพื่อ pages + หลักฐานจับคู่ — ข้ามได้ด้วย `--no-pdf-probe` (ไม่มี pages/evidence ใน seed)
 - 2026-11-25 (orchestrator · design55 review r2) content/seed/pages-1124.json การ์ด Zone 5 ใบ 4 มีคีย์ "target" ซ้ำ 2 ครั้ง (null แล้ว "shared-histories") — PHP/Python ใช้ค่าหลัง ทำงานถูก แต่ควรลบบรรทัด null (design-dev รอบหน้า)
 - 2026-11-25 (orchestrator · design55 review r2) DESIGN-SPEC §13.8(ค) overline ภาษา 14px #6C757D บนพื้น #F8F9FA = 4.45:1 (ต่ำกว่า 4.5 นิดเดียว) — wp-dev ใช้ #495057 แทนตอนทำหน้า sh55
+- 2026-11-25 (orchestrator · typo1125 review r1) scripts/import/refresh-2026-11-25-howbig.php D72(3) เรียก sh_p1124_import_asset($file, '', …) → ภาพล่างชิ้น 2 บน prod alt ว่าง ส่วน fresh import (content-2026-11-24-pages.php) ใช้ชื่อชิ้น · prod กับ local ต่างกัน · admin ใส่ alt ได้
