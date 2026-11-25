@@ -1,7 +1,7 @@
 /**
  * 5.3 How BIG? How small? (D68-6 · D72): pick a piece in the carousel → its lower part is shown, the others hidden.
  * The carousel shows a window of 5 slots: with more than 5 pieces the arrows move the row one slot (clamped at both ends) · with
- * 5 or fewer the arrows are disabled. Nothing is selected at first (Figma default frame 1639).
+ * 5 or fewer the arrows do nothing (aria-disabled · drawn solid like Figma); at the end of a longer row the arrow is disabled and dimmed. Nothing is selected at first (Figma default frame 1639).
  * Without this script every lower part stays visible (CSS hides them only under html.sh-js).
  */
 ( function () {
@@ -26,7 +26,11 @@
 		}
 		arrows.forEach( function ( b ) {
 			var step = parseInt( b.getAttribute( 'data-sh-hb-step' ), 10 );
-			b.disabled = step < 0 ? offset <= 0 : offset >= max;
+			if ( max < 1 ) { // Nothing can scroll (5 pieces or fewer): the arrows stay solid as in Figma, they just do nothing.
+				b.setAttribute( 'aria-disabled', 'true' );
+				return;
+			}
+			b.disabled = step < 0 ? offset <= 0 : offset >= max; // More than 5: an arrow at the end of the row is dimmed.
 		} );
 	}
 

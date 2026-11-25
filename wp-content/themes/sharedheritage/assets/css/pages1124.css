@@ -345,8 +345,12 @@
 }
 
 .sh-hb__arrow:disabled {
-	opacity: 0.25;
+	opacity: 0.25; /* only a row longer than 5 · at its end */
 	cursor: default;
+}
+
+.sh-hb__arrow[aria-disabled="true"] {
+	cursor: default; /* nothing to scroll (5 pieces or fewer): drawn solid #000 as in Figma */
 }
 
 /* D72: a window of 5 slots (213×146 · 1064 wide) · more than 5 visible pieces: the arrows move the row one slot (--sh-hb-off) ·
