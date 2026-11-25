@@ -20,8 +20,8 @@ const SH_TH_LESSON_SLOTS = 8;
 const SH_TH_APP_IMAGES   = 6;
 
 /**
- * The four translation languages, in the order of the doc: slot => [anchor slug, language code (the `lang` attribute)].
- * Fixed (the anchors `#translations-<slug>` and the code are not editable); the visible names are fields.
+ * The four languages of the per-unit "DOWNLOAD IN <language>" buttons (D76), in the order of the doc: slot => [slug, language code].
+ * Fixed; the button text and the PDF of every unit are fields (u<unit>_lang_<slot>_btn / _file).
  *
  * @return array<int, array{0:string,1:string}>
  */

@@ -3,7 +3,7 @@
  * Field lists of page 5.5 (sh_th_*) — see pages-1125-sh55.php. Key scheme (docs/CONTENT-MODEL.md §13):
  *   text → text · "lines" → textarea, one item per line · "html" → textarea (inline_html: <strong> <em> <br> only,
  *   blank line = new paragraph) · image / file (PDF) → attachment id. Numbered slots: tg_part_n · il_why_n · il_step_n ·
- *   u<unit>_l<lesson>_* · t<lang>_u<unit>_* · app_<a>_img_<i> · book_<b>_*.
+ *   u<unit>_l<lesson>_* · u<unit>_lang_<n>_* · app_<a>_img_<i> · book_<b>_*.
  *
  * @package sharedheritage-core
  */
@@ -65,10 +65,10 @@ function sh_th_group_lists(): array {
 		$t( 'ext_label', 'Label on buttons that open another website', 'e.g. External' ),
 		sh_tab( 'Section menu' ),
 	);
-	foreach ( array( 1 => 'About', 2 => 'Teacher\'s Guide', 3 => 'Units', 4 => 'Translations', 5 => 'Apps', 6 => 'Children\'s Books' ) as $n => $label ) {
+	foreach ( array( 1 => 'ABOUT', 2 => 'TEACHER\'S GUIDE', 3 => 'UNITS', 4 => 'APPS', 5 => 'CHILDREN\'S BOOKS' ) as $n => $label ) {
 		$page[] = $t( "nav_{$n}", "Menu {$n}: {$label}", 'The section it scrolls to is fixed.' );
 	}
-	$page[] = $t( 'nav_2_1', 'Menu 2 drop-down: Introductory Lesson', 'Units: "<number> <unit title>" · Translations: the language names (Translations tab).' );
+	$page[] = $t( 'nav_2_1', 'Menu 2 drop-down: Introductory Lesson', 'The Units drop-down lists "<number> <unit title>" of each unit (Units tab).' );
 
 	// About.
 	$about = array(
@@ -97,7 +97,7 @@ function sh_th_group_lists(): array {
 	// Teacher's Guide + Introductory Lesson.
 	$tg = array(
 		$t( 'tg_h', 'Section heading' ),
-		$i( 'tg_cover', 'Cover (180×255)', 'Also the cover on the translation panels.' ),
+		$i( 'tg_cover', 'Cover (180×255)', '' ),
 		$t( 'tg_obj_h', 'Objective: heading' ),
 		$h( 'tg_obj_text', 'Objective: text' ),
 		$t( 'tg_aud_h', 'Audience: heading' ),
@@ -137,7 +137,7 @@ function sh_th_group_lists(): array {
 			sh_tab( "Unit {$n}" ),
 			$t( "u{$n}_label", "Unit {$n}: label", 'e.g. UNIT 1' ),
 			$t( "u{$n}_title", "Unit {$n}: title" ),
-			$i( "u{$n}_cover", "Unit {$n}: cover (265×375)", 'Also on the About card and the translation panels.' ),
+			$i( "u{$n}_cover", "Unit {$n}: cover (265×375)", 'Also on the About card.' ),
 			$t( "u{$n}_intro_label", "Unit {$n}: small heading before the text", 'e.g. INTRODUCTION' ),
 			$t( "u{$n}_lead", "Unit {$n}: opening sentence (bigger, bold)", 'Optional.' ),
 			$h( "u{$n}_body", "Unit {$n}: text" ),
@@ -147,45 +147,14 @@ function sh_th_group_lists(): array {
 			$t( "u{$n}_btn", "Unit {$n}: button text" ),
 			$t( "u{$n}_struct_label", "Unit {$n}: Structure heading" )
 		);
+		foreach ( sh_th_langs() as $j => $lang ) { // D76: "DOWNLOAD IN <language>" under the main button — the unit translated.
+			$units[] = $t( "u{$n}_lang_{$j}_btn", "Unit {$n}: button text — " . ucfirst( $lang[0] ), 'e.g. DOWNLOAD IN THAI' );
+			$units[] = $p( "u{$n}_lang_{$j}_file", "Unit {$n}: PDF — " . ucfirst( $lang[0] ) );
+		}
 		for ( $k = 1; $k <= SH_TH_LESSON_SLOTS; $k++ ) {
 			$units[] = $t( "u{$n}_l{$k}_label", "Lesson {$k}: label", 'e.g. LESSON 1. Empty label + title = no lesson.' );
 			$units[] = $t( "u{$n}_l{$k}_title", "Lesson {$k}: title" );
 			$units[] = $u( "u{$n}_l{$k}_url", "Lesson {$k}: web address", 'Optional — makes the lesson a link to another website.' );
-		}
-	}
-
-	// Translations.
-	$tr = array(
-		$t( 'tr_h', 'Section heading' ),
-		$t( 'tr_col_lang', 'Table: first column heading' ),
-		$t( 'tr_col_1', 'Table: column 1 heading' ),
-	);
-	for ( $n = 2; $n <= 5; $n++ ) {
-		$tr[] = $t( "tr_col_{$n}", "Table: column {$n} heading" );
-	}
-	foreach ( sh_th_langs() as $j => $lang ) {
-		array_push(
-			$tr,
-			sh_tab( ucfirst( $lang[0] ) ),
-			$t( "t{$j}_name", 'Language name (menu · tab · table)', 'Page language code: ' . $lang[1] ),
-			$t( "t{$j}_heading", 'Small heading above the title' ),
-			$t( "t{$j}_title", 'Title' ),
-			$t( "t{$j}_subtitle", 'Subtitle' ),
-			$h( "t{$j}_body", 'Text' ),
-			$g( "t{$j}_bold", 'Closing sentence (bold)' ),
-			$t( "t{$j}_tg_title", 'Teacher\'s guide card: title' ),
-			$h( "t{$j}_tg_text", 'Teacher\'s guide card: text' ),
-			$p( "t{$j}_tg_file", 'Teacher\'s guide PDF' )
-		);
-		for ( $k = 1; $k <= 4; $k++ ) {
-			array_push(
-				$tr,
-				$t( "t{$j}_u{$k}_label", "Unit {$k} card: label" ),
-				$t( "t{$j}_u{$k}_title", "Unit {$k} card: title" ),
-				$g( "t{$j}_u{$k}_summary", "Unit {$k} card: summary", 'Optional.' ),
-				$g( "t{$j}_u{$k}_lines", "Unit {$k} card: lessons", 'One per line.' ),
-				$p( "t{$j}_u{$k}_file", "Unit {$k} card: PDF" )
-			);
 		}
 	}
 
@@ -232,7 +201,6 @@ function sh_th_group_lists(): array {
 		'about'   => array( 'About', $about ),
 		'guide'   => array( 'Teacher\'s Guide · Introductory Lesson', $tg ),
 		'units'   => array( 'Units', $units ),
-		'trans'   => array( 'Translations', $tr ),
 		'appbook' => array( 'Apps · Children\'s Books', $ab ),
 	);
 }
