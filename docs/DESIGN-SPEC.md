@@ -1605,13 +1605,13 @@ Figma `3339:5227` (Desktop - 1634): `3339:5267` "Your animal guide is..." **30px
 **ที่มา:** `design/figma-file.json` **`lastModified 2026-11-24T07:11:37Z`** (ดึงโดย `figma1124-extract` · ไม่ดึงซ้ำ) · เทียบกับ `design/frames/2026-11-24/figma-file-1117.json` (lastModified 2026-11-17T03:50:23Z) + seed ปัจจุบัน · ภาพต้นฉบับ: `GET /files/:key/images` ×1 (4,282 ref) · ภาพที่ใช้ → `design/assets/pages-1124/` (104 ไฟล์ · **ไม่ commit** · `design/tools/build-pages1124.py [--no-write]`) · seed: `content/seed/pages-1124.json` (D68 + บล็อก `d67`) · ค่ามาจาก node จริง ข้าม `visible:false` · ป้าย `[N]` node Figma · `[D]` คำตัดสินเจ้าของ (D67/D68) · `[P]` ข้อเสนอ (Figma/เจ้าของไม่ระบุ — ตัดสินเองตามรูปแบบเดิม) · **P-424…P-429 · P-431 = PENDING ของรอบนี้ (P-424/P-426 ปิดตาม D69)**
 **id node ใน tree ใหม่:** Zone 5 = SECTION `3509:2086` ใน page `3117:3314` · หน้าหลัก `3509:2112` · 5.1 `3509:2141` · 5.2 `3509:2206` · 5.3 `3509:2258/2283/2309/2338/2367/2395/2423` · 5.5 `3509:2170` · Museums `3509:2932` · Index `3509:2964` (id `3117:39xx` ของรอบ 11-11 **ไม่มีแล้ว**) · ภาพประกอบ: `design/frames/2026-11-24/*.png` (24 ภาพ scale 1)
 
-### 11.0 ค่าร่วมของหน้าใหม่ทั้ง 6 (Museums · Index · 5.1 · 5.2 · 5.3 · 5.5)
+### 11.0 ค่าร่วมของหน้าใหม่ทั้ง 6 (Museums · Index · 5.1 · 5.2 · 5.3 · **5.4** ← เดิมเรียก 5.5 · D74 2026-11-25 · หน้า 5.5 ใหม่ = §13)
 | ส่วน | ค่า `[N]` |
 |---|---|
 | frame | 1440 กว้าง · พื้น `#FFFFFF` · container x=160…1280 (1120) · ช่วงเนื้อหาเริ่ม y=150 (ใต้ Header #1 86 + #02 64) |
 | Header | **เหมือน §9.1 ทุกอย่าง** (โลโก้ SH 220×77 · เมนู 6 รายการ · Header #1 ในหน้าเหล่านี้ **มีเส้นล่าง `#AACFD8`** stroke 1 · ไม่เหมือน Home ใหม่ — ตามค่าต่อหน้าเดิม P-276) · เมนู "Museums and Partnership" → หน้า Museums · "Index" → หน้า Index `[D]` D68-1/2 · รายการที่เหลือคงเดิม |
 | ช่วงเนื้อหา | auto-layout แนวตั้ง `Frame 114484` [160,150] **gap 50** ทุกบล็อก (ยกเว้นระบุ) |
-| H1 หน้าย่อย | Komet **800 36/45** `#212529` left (5.5 = centered + letterSpacing 1.44 · `#413B2D`) |
+| H1 หน้าย่อย | Komet **800 36/45** `#212529` left (5.4 โปสการ์ด = centered + letterSpacing 1.44 · `#413B2D` · §13 ใช้ค่านี้เหมือนกัน) |
 | ย่อหน้า | Komet 500 **18/22** `#000000` **justified** · กว้าง 549 (5.1) · 739 (5.2) |
 | Footer (UNESCO + Temasek) | instance `Footer ` [160,y 1120×95] padding 260/5 gap 30 ชิดซ้าย (UNESCO 283×60 + Temasek 208×85) — **= §9.1 footer เดิม** (ใช้ partial `footer.php`; Figma วาดในเฟรมทุกหน้าจึงอยู่ใน flow ไม่ใช่ fixed) |
 | Back | ปุ่มเดิม §3.5 (115×50) · x=160 · ระยะใต้ Footer **ไม่คงที่ใน Figma (23–123 px)** → ใช้ **110** `[P]` (เท่า §4.11a) · ปลายทาง = หน้า Zone 5 หลัก `[P]` P-431 |
@@ -1648,7 +1648,7 @@ Figma `3339:5227` (Desktop - 1634): `3339:5267` "Your animal guide is..." **30px
 ไม่มี Back/Footer (เหมือน Museums) `[P]` · `l1nq.com` ×2 = ลิงก์ย่อ (คงตามต้นฉบับ)
 
 ### 11.4 Zone 5 หน้าหลัก `3509:2112` (Desktop - 1514 · 1440×**2168**) — ต่างจากที่ live
-เนื้อหา/ภาพ **เหมือนที่ live ทุก imageRef + ข้อความ** (§4.11a ใช้ต่อได้ · asset `design/assets/zone5/` เดิม) · **ต่าง 4 จุด:** (1) **การ์ด 1 → 5.1 · การ์ด 2 → 5.2 · การ์ด 3 → 5.3 · แบนเนอร์ History → 5.5** `[D]` D68-3 (เดิม การ์ด 1–2 = `soon:true`, 3/History ไม่ลิงก์) — Figma **ไม่มี ON_CLICK** (มีแต่ hover) ปลายทางมาจาก D68 ล้วน · (2) **การ์ด 4 ไม่ลิงก์** (`soon:false` · admin ใส่ลิงก์ได้ `sh_page_card_4_link`) `[D]` (3) มี **Footer** `Footer ` [160,1880 1120×95] ต่อจาก History (ห่าง 25 · อยู่ใน Frame 114484 สูง 1825 เดิม 1705) (4) Back y **2043** (เดิม 1965) · เฟรมสูง 2168 (เดิม 2090) · hover 5 ตัว (card `3095:739/748/742/745` + History `3095:801`) ref เดิมทุกตัว (`b842bc29` `71d361cd` `f730fc5f` `ed2e9ab8` `d8bec706`)
+เนื้อหา/ภาพ **เหมือนที่ live ทุก imageRef + ข้อความ** (§4.11a ใช้ต่อได้ · asset `design/assets/zone5/` เดิม) · **ต่าง 4 จุด:** (1) **การ์ด 1 → 5.1 · การ์ด 2 → 5.2 · การ์ด 3 → 5.3 · แบนเนอร์ History → 5.5** `[D]` D68-3 — ⚠ **แก้โดย D74 (2026-11-25): เลขย้าย** · หน้าโปสการ์ด Shared Histories (`/shared-histories/` · §11.8) = **5.4** → **การ์ด 4 (Shared Histories folder · ป้ายภาพ) ลิงก์ไป `/shared-histories/` = หน้า 5.4 ที่ชื่อ "Educational Materials" (D74(10))** (`sh_page_card_4_link` · `soon:false` · เดิมไม่ลิงก์) · **แบนเนอร์ History → หน้า 5.5 ใหม่ `/understanding-shared-histories/` (§13)** (เดิมชี้หน้าโปสการ์ด) · URL หน้าโปสการ์ดคงเดิม ไม่ทำลิงก์เก่าพัง · ข้อความเดิมของข้อ (1) ที่เหลือใช้ต่อ (เดิม การ์ด 1–2 = `soon:true`, 3/History ไม่ลิงก์) — Figma **ไม่มี ON_CLICK** (มีแต่ hover) ปลายทางมาจาก D68 ล้วน · (2) ~~**การ์ด 4 ไม่ลิงก์**~~ → **ลิงก์หน้า 5.4 ตาม D74(1)** (Figma ไม่มี ON_CLICK · ปลายทางมาจากคำสั่งเจ้าของ) `[D]` (3) มี **Footer** `Footer ` [160,1880 1120×95] ต่อจาก History (ห่าง 25 · อยู่ใน Frame 114484 สูง 1825 เดิม 1705) (4) Back y **2043** (เดิม 1965) · เฟรมสูง 2168 (เดิม 2090) · hover 5 ตัว (card `3095:739/748/742/745` + History `3095:801`) ref เดิมทุกตัว (`b842bc29` `71d361cd` `f730fc5f` `ed2e9ab8` `d8bec706`)
 
 ### 11.5 5.1 Museum Passport — `3509:2141` (Desktop - 1515 · 1440×1962) · seed `pages[museum-passport]`
 | # | ส่วน | node · [x,y w×h] | ค่า |
@@ -1697,10 +1697,10 @@ Figma `3339:5227` (Desktop - 1634): `3339:5267` "Your animal guide is..." **30px
 **ข้อความส่วนล่าง `[N]`:** บรรทัด 1 "Create your own **SINGHA** at life-size" → ใช้ **"Create your own `<ชื่อไฟล์ 3D>` at life-size"** `[D]` (Figma ใส่ SINGHA ซ้ำทุกชิ้น = คัดลอกผิด) Komet **800 20/25** `#000000` center · บรรทัด 2 **"dowload the 3D file for printing here."** (สะกดตาม Figma) Komet 800 20/25 **`#00A7AD`** center (ไม่ขีดเส้นใต้) · gap 5 · = ลิงก์ดาวน์โหลด **STL** `[D]` (Figma ไม่มี hyperlink) · "Dimensions : Height 6.1 cm, Width 8.5 cm" (Komet 600 20/25 `#495057` center ใต้ภาพซ้าย · ชิ้น 4–6) = **ข้อความเดียวกันทุกชิ้น ไม่ตรงภาพ → ไม่ใช้** P-427
 **ไฟล์ภาพล่างที่ดึงแล้ว:** `howbig/piece{1,2,4,5,6}-bottom-{left,right}-….png` (+ `piece1-bottom-band-colours`) · **D72 เพิ่ม** `piece2-bottom-left-person-holding-shell.png` (3280×3333) · `piece2-bottom-right-3d-white.png` (1065×445) · ภาพบางชิ้นเป็น JPG ต้นฉบับ (carousel 5–6) · ไม่มีภาพล่างของชิ้น 3 (ลบ)
 
-### 11.8 5.5 Shared Histories — `3509:2170` (Desktop - 1644 · 1440×1432) · seed `pages[shared-histories]`
+### 11.8 **5.4** Educational Materials (โปสการ์ด · D74(10) เปลี่ยนชื่อจาก "Shared Histories" · เดิมเรียก 5.5) — `3509:2170` (Figma "Zone 5.4" · Desktop - 1644/1647 · 1440×1432) · seed `pages[shared-histories]` · **slug/URL คงเดิม `/shared-histories/`** · **ชื่อหน้า (H1 + `post_title`) = "Educational Materials"** `[D]` D74(10) (ป้าย Figma `3509:2174` ยังเป็น "Shared Histories" — ใช้ข้อความใหม่แทน · prod แทนเฉพาะเมื่อชื่อยังเป็นของ importer = ไม่ทับที่ admin แก้) · ค่าสไตล์ H1 ไม่เปลี่ยน · ลิงก์เข้า = การ์ด Zone 5 ใบที่ 4 (§11.4) · breadcrumb/ชื่อเมนูในแอดมิน "5.4 Educational Materials" `[P]` · ⛔ ไม่ใช่หน้า 5.5 (= §13)
 | # | ส่วน | node · [x,y w×h] | ค่า |
 |---|---|---|---|
-| 1 | หัวข้อ | `Frame 12683` [160,150 1120×125] pad 40/40 center · H1 `3509:2174` [574,190 293×45] | **"Shared Histories"** Komet **800 36/45** letterSpacing **1.44** (4%) **`#413B2D`** center · ย่อหน้า Lorem `3509:2175` **visible:false → ไม่แสดง** |
+| 1 | หัวข้อ | `Frame 12683` [160,150 1120×125] pad 40/40 center · H1 `3509:2174` [574,190 293×45] | **"Educational Materials"** `[D]` D74(10) (ป้ายใน Figma `3509:2174` = "Shared Histories" → ใช้ข้อความใหม่) Komet **800 36/45** letterSpacing **1.44** (4%) **`#413B2D`** center · ย่อหน้า Lorem `3509:2175` **visible:false → ไม่แสดง** |
 | 2 | กริดโปสการ์ด | `Frame 114472` [160,315 1120×828] gap 50 · แถว `Frame 114471` y=315 · `Frame 114476` y=754 (สูง 389) | **4 คอลัมน์ × 2 แถว** · ช่อง **250×389** gap 40 · x=160/450/740/1030 · ภาพ **250×354** + ลิงก์ "**Dowload**" [84×25] Komet **600 20/25 `#00A7AD` ขีดเส้นใต้** center (gap 10 · สะกดตามต้นฉบับ P-429) · **แสดง 7 ใบ** (ช่องที่ 8 แถว 2 ขวาสุด `3509:2200` opacity 0) → แถว 2 มี 3 ใบชิดซ้าย |
 | 3 | Footer / Back | [160,1183 1120×95] · Back [160,1307] | §11.0 |
 **Download = PDF ตามไฟล์ `[D]` D68-7** (manifest key `drive-1124/postcards/Learning Card X.pdf`) → 7 ใบ ↔ `Learning Card A–G.pdf` (A4 portrait 595×842 pt · 2 หน้า · 1.7–3.2 MB · ดาวน์โหลด/เปิด new tab `[P]` ปล่อยให้ browser `download` attr):
@@ -1742,7 +1742,7 @@ Figma `3339:5227` (Desktop - 1634): `3339:5267` "Your animal guide is..." **30px
 | 5.1 | `sh_pp_hero` · body (post_content) · `sh_pp_cover_gif` (file) · `sh_pp_cover_poster` · `sh_pp_colors` (gallery 10) | image · file | `3509:2145/2149/2151/2156…2166` | `Passport-fix.gif` · `cover-color-01…10` |
 | 5.2 | `sh_cg_hero` · body · `sh_cg_card_back` · `sh_cg_cards` (repeater 45: `group`∈spirit/body/power · `image` · `label`) · `sh_cg_template_a5` (file) · `sh_cg_download_label` · `sh_cg_hashtag` | repeater · file · text | `3509:2210/2214/2221/2541…/2226/2229/2231` | 45 ใบ · "download template" · "#sharedheritage" |
 | 5.3 | `sh_hb_hero` · `sh_hb_pieces` (repeater 6: `carousel_image` · `carousel_image_active` · `title` (ชื่อชิ้น/ชื่อไฟล์ 3D) · `left_image` · `right_image` · `band_image` · `stl_file` · `link_label`) | repeater | `3509:2456…2472` · `2298…2442` | 6 ชิ้น (ชิ้น 2–3 ภาพล่างว่าง · ชิ้น 3 ไม่มี STL) |
-| 5.5 | body ซ่อน (ไม่ import Lorem นี้) · `sh_sh_cards` (repeater 7: `image` · `title`(alt จากภาพ) · `pdf` · `link_label`="Dowload") | repeater · file | `3509:2179…2198` | 7 ใบ ↔ Learning Card A–G |
+| **5.4** (โปสการ์ด · เดิม 5.5) | body ซ่อน (ไม่ import Lorem นี้) · `sh_sh_cards` (repeater 7: `image` · `title`(alt จากภาพ) · `pdf` · `link_label`="Dowload") | repeater · file | `3509:2179…2198` | 7 ใบ ↔ Learning Card A–G |
 | detail Dragon | `sh_detail_bottom_image` (ภาพกว้าง 1120 ล่างสุดของแผง) | image | `3504:4856` | `dragon-cannon-bottom-1120x602.png` |
 ทุกข้อความ Lorem Ipsum ใส่ตามที่อยู่ใน Figma แล้ว admin แก้ได้ (D10 · D68-8)
 
@@ -1788,3 +1788,166 @@ Figma `3339:5227` (Desktop - 1634): `3339:5267` "Your animal guide is..." **30px
 ### 12.3 ความต่าง cache 11-24 ↔ Figma 11-25 (ลิสต์เฉยๆ · เจ้าของสั่งเฉพาะ slide 4–6) — นับจากการเทียบ node ทั้งไฟล์ (20,377 → 20,417 node)
 - ✅ ทำใน D70: Museums `3509:2932` (§12.1) · Garuda `3521:5219` ใหม่ (§12.2)
 - **ไม่ทำ (แค่บันทึก):** (1) หน้า Final `670:860` Section 3: `Frame 114541` เก่า `3507:1121` + `image 9` `3509:1139` ถูกลบ → `3521:5367` ใหม่ (สำเนา Museums · §12.1) (2) Section 3 `Frame 114542` (Index): ป้ายหัวเฟรม `3509:1143` เปลี่ยน "Bibliography" → "Index" (+ สีตัวอักษรเข้ม → ขาว · กรอบ 147 → 258 ไม่เกี่ยวเนื้อหาหน้า — ป้ายนักออกแบบ) (3) Section "Garuda Trails" `1153:1044` กว้าง 8876 → 8747 (ไม่มี node ลูกเพิ่ม/ลบ/เปลี่ยน — เรขาคณิตของ section เท่านั้น) (4) Zone 5 / หน้าอื่น / หน้า detail อื่น: **ไม่มี node เปลี่ยน**
+
+## 13. หน้า 5.5 "Understanding Shared Histories — A Teaching Package for Southeast Asia" (D74 2026-11-25 · task `design55`)
+**ที่มา:** Google Doc ส่งมาเป็น `media/src/2026-11-25/shared-histories/5.4 Web text Shared Histories SEA.docx` (20 หน้า · 477 ย่อหน้า · 17 คอมเมนต์ · 15 ภาพ · แกะด้วย `design/tools/build-sh55.py` — ไฟล์ภายนอก อ่านใน memory) + PDF 28 ไฟล์โฟลเดอร์ข้างกัน · **ไม่มี Figma** (D74-2) → ไม่มี node-id · ป้าย `[R]` = ใช้ค่าเดิมของระบบ (อ้าง §) · `[P]` = ข้อเสนอ design-dev (D74-5 "ปรับให้ดูเป็นหน้าเว็บ" · ไม่เลียนหน้าตา doc) · `[D]` = คำสั่งเจ้าของ D74 · seed: `content/seed/pages-1125-sh55.json` (ข้อความคัดลอกตรงทุกตัวอักษร — ตรวจแล้ว 412 บรรทัดของ doc อยู่ใน seed ครบ) · ภาพ 15 ไฟล์: `design/assets/sh55/` (ไม่ commit)
+**ความสัมพันธ์กับ 5.4:** 5.4 = หน้าโปสการ์ด **"Educational Materials"** (D74(10) · เดิมชื่อ Shared Histories) `/shared-histories/` (§11.8 · URL เดิมคงไว้) ← การ์ด Zone 5 ใบที่ 4 · **5.5 = หน้านี้** ← แบนเนอร์ History (§11.4) · **slug เสนอ `/understanding-shared-histories/`** `[P]` (parent = หน้า Zone 5 หลัก · ไม่ชนกับ `/shared-histories/`) · เมนูแอดมิน "5.5 Understanding Shared Histories" · เมนูหัวเว็บ (§9.1) ไม่เพิ่มรายการ · Back → หน้า Zone 5 หลัก (P-431 default เดิม)
+
+### 13.1 โครงหน้า (ลำดับบนลงล่าง · เมนูส่วน 6 ข้อตามตารางบนสุดของ doc)
+| # | ส่วน | id/anchor | พื้น | เนื้อหา (seed `sections.*`) |
+|---|---|---|---|---|
+| 0 | Header §9.1 + **Hero** | — | `#FFFFFF` | H1 "UNDERSTANDING SHARED HISTORIES" · subtitle "A Teaching Package for Southeast Asia" · คำพูด Dr. Surin Pitsuwan (`page.*`) |
+| — | **แถบเมนูส่วน** (sticky) | `#sh-sections` | `#FFFFFF` | ABOUT · TEACHER’S GUIDE · UNITS · TRANSLATIONS · APPS · CHILDREN’S BOOKS (`nav[]`) |
+| 1 | About | `#about` | `#FFFFFF` | repository (หัว+2 ย่อหน้า+callout) · **การ์ด Unit 1–4** · About the Project (คำพูด Azoulay · 4 ย่อหน้า · Official Endorsements + รายการ 5) |
+| 2 | Teacher’s Guide | `#teachers-guide` | `#F8F9FA` เต็มกว้าง | ปก + Objective + Who + **ปุ่ม DOWNLOAD THE GUIDE** · STRUCTURE (PART 1–5 + การ์ด INTRO LESSON) · **Introductory Lesson** (`#introductory-lesson`: summary · Why (4) · ปุ่ม · STRUCTURE 5 ขั้น) |
+| 3 | Units | `#units` · `#unit-1`…`#unit-4` | `#FFFFFF` | 4 บล็อก: ปก · INTRODUCTION · ปุ่ม **DOWNLOAD LESSON PLAN AND MATERIALS** · STRUCTURE (บทเรียน 6/5/7/7) |
+| 4 | Translations | `#translations` · `#translations-indonesian/khmer/thai/vietnamese` | `#F8F9FA` | **ตารางดาวน์โหลด 4 ภาษา × 5 ไฟล์ (20)** + แท็บภาษา → แผงข้อความของ doc ต่อภาษา (ชื่อ · 4 ย่อหน้า · การ์ดคู่มือครู · การ์ด 4 unit + รายการบทเรียน) |
+| 5 | Apps | `#apps` | `#FFFFFF` | Sea Wander · Histolearn (ภาพ 5 + 3 · ป้ายรางวัล · ปุ่ม DOWNLOAD ภายนอก) |
+| 6 | Children’s Books | `#childrens-books` | `#F8F9FA` | meta 4 บรรทัด · เล่ม 1 We All Eat Rice · เล่ม 2 Secret of Spices (ปก · ปุ่ม DOWNLOAD (English) · โน้ต Thai → Sarakadee) |
+| 7 | Footer §9.1 + Back | — | `#FFFFFF` | ตาม §11.0 |
+**doc ไม่มีส่วน "Lessons" แยก** — "Lessons/Structure" อยู่ใต้ Introductory Lesson (5 ขั้น) และใต้แต่ละ Unit (บทเรียน) · เมนูย่อยในตารางบนสุดของ doc = Teacher’s Guide → "Introductory Lesson" · Units → 1 People and Places / 2 Early Centres of Power / 3 Rice and Spice / 4 Envisioning Southeast Asia · Translations → Indonesian / Khmer / Thai / Vietnamese (เก็บเป็น dropdown §13.3) · **หัวส่วนที่ doc พิมพ์ซ้ำ 2 บรรทัด (TEACHER’S GUIDE · APPS · CHILDREN’S BOOKS) ยุบเป็น H2 เดียว** `[P]`
+
+### 13.2 ค่าร่วม (ทั้งหน้า)
+| รายการ | ค่า |
+|---|---|
+| ความกว้าง/พื้น | container **1120** ที่ x=160 `[R §11.0]` · แถบพื้น `#F8F9FA` (neutral-100 §2.1) เต็มกว้างวิวพอร์ต · พื้นหน้า `#FFFFFF` · padding ส่วน **80 บน/ล่าง** (แถบเต็มกว้างและส่วนขาว) `[P]` · ระหว่างบล็อกย่อยในส่วน **60** |
+| ฟอนต์ | Komet ทุกที่ (§2.2 · P-205) · **ไม่ใช้ตัวเอียง** (Figma/§2.2 ไม่มี italic · doc ใช้ตัวหนา-เอียงกับคำพูด/แท็กไลน์ → แสดงเป็น normal + น้ำหนัก 700) `[P]` · `text-transform` ไม่เปลี่ยนข้อความ (หัวที่ doc พิมพ์ใหญ่ก็ใหญ่ตาม seed · "Introduction/Structure" ของ Unit 4 พิมพ์เล็กใน doc → CSS `uppercase` เฉพาะป้ายเล็ก "INTRODUCTION"/"STRUCTURE" ให้เหมือนกันทุก unit) |
+| H1 | Komet 800 **36/45** ls **1.44** `#413B2D` center (= §11.8 5.4) · subtitle Komet 600 **24/30** `#413B2D` center ห่าง 8 |
+| H2 (ชื่อส่วน) | Komet 800 **36/45** `#212529` left · ใต้เส้นเน้น **64×4** `#00A7AD` ห่าง 12 · ห่างเนื้อหา 40 |
+| H3 | Komet 800 **24/30** `#212529` (ชื่อบล็อก: repository · About the Project · STRUCTURE · ชื่อ app/หนังสือ **28/35**) |
+| H4 / ป้ายเล็ก | Komet 800 **14/17.5** ls **1.4** uppercase `#212529` (PART n · LESSON n · INTRODUCTION · UNIT n) · หัวย่อย "Objective of the Guide" ฯลฯ Komet 800 **20/25** |
+| เนื้อความ | Komet 500 **18/22** `#000000` justified (≥768) · left (<768) · **กว้างสูงสุด 739** `[R §11.0 5.2]` · ช่องว่างย่อหน้า **22** · ตัวหนากลางย่อหน้า = `<strong>` Komet 700 (รายการใน seed `inline_bold[]`) · รายการ `<ul>`: จุด ⌀8 `#00A7AD` · ย่อหน้ารายการ 18/22 ช่องไฟ 12 |
+| ลิงก์ในข้อความ | Komet 700 `#212529` ขีดเส้นใต้ **2px `#00A7AD`** offset 3 · hover เส้นใต้หนา 4 · `target=_blank rel="noopener noreferrer"` สำหรับภายนอก |
+| การ์ด | พื้น `#FFFFFF` · **radius 22 + Drop Shadow/200** (§2.4 · เหมือนการ์ด intro/home) · hover (การ์ดที่กดได้) `translateY(-4px)` + 0.3s ease `[P]` |
+| คำพูด (blockquote) | แถบซ้าย **6px `#4BBAA3`** (สี Zone 5 §2.1) · padding 8/0/8/28 · Komet 500 **22/30** `#212529` · ผู้พูด Komet 500 **16/22** `#6C757D` (ห่าง 12) |
+| a11y | contrast ตรวจแล้ว: `#212529` บน `#00A7AD` = 5.2:1 ✅ · ⛔ ห้ามตัวอักษรขาวบน `#00A7AD`/`#4BBAA3` (2.9 / 2.2:1) · `:focus-visible` outline **3px `#212529` offset 3** (ทุกลิงก์/ปุ่ม) · `scroll-margin-top` ของทุก anchor = **88** (แถบ sticky 56 + 32) · `prefers-reduced-motion` → ไม่เลื่อนนุ่ม ไม่ translate |
+
+### 13.3 Hero + แถบเมนูส่วน (sticky)
+**Hero** `[P]`: ใต้ Header (y=150) · padding **40 บน / 50 ล่าง** · H1 center กว้างสูงสุด 1120 · subtitle ห่าง 8 · คำพูดเปิด (`page.opening_quote` — 3 บรรทัดใน doc ต่อเป็นประโยคเดียว · ผู้พูดบรรทัดถัดไป "– Dr. Surin Pitsuwan, Former Secretary-General of ASEAN –") กล่องกว้าง **800** กึ่งกลาง · Komet 500 **24/32** `#212529` center ไม่มีแถบซ้าย (center) · ผู้พูด **16/22** `#6C757D` ห่าง 16
+**แถบ `#sh-sections`** `[P]`: สูง **56** · พื้น `#FFFFFF` · Drop Shadow/100 · `position: sticky; top: 0; z-index: 20` (Header Figma ไม่ fixed → แถบอยู่ใต้ hero ตามปกติ แล้วค้างบนสุดเมื่อเลื่อนผ่าน — **ถ้าธีมทำ header fixed ให้ top = ความสูง header**) · รายการ 6 ข้อกึ่งกลาง gap **40** · Komet 600 **14/17.5** `#343A40` (§2.2 Nav) · ตัวอักษรตามที่ doc พิมพ์ (ใหญ่) · **active** (ส่วนที่อยู่ใน viewport · IntersectionObserver `rootMargin: -45% 0 -50% 0`): `#212529` + ขีดล่าง **3px `#00A7AD`** ชิดล่างแถบ · hover: ขีด 3px `#00A7AD`@50% · คลิก = เลื่อนนุ่ม `scroll-behavior:smooth` ไป `#id` + `history.pushState` hash
+**dropdown (≥1024 เท่านั้น)** `[P]`: Teacher’s Guide → "Introductory Lesson" · Units → 4 รายการ ("1 People and Places" ฯลฯ ตามที่ doc พิมพ์ในตาราง) · Translations → 4 ภาษา · เปิดเมื่อ hover/`:focus-within` · แผง min-width **260** · พื้น `#FFFFFF` r **5** · Drop Shadow/200 · รายการสูง 44 padding 0/20 Komet 500 14/17.5 `#343A40` hover พื้น `#F8F9FA` + `#212529` · `Esc` ปิด · ลิงก์หัวแท็บยังคลิกได้ไปส่วนนั้น · เลือกภาษา = เปิดแท็บภาษา §13.8 + เลื่อน
+**<1024:** ไม่มี dropdown · แถบเลื่อนแนวนอน (`overflow-x:auto` · scroll-snap) · รายการ padding 0/16 สูง **48** · fade ขอบขวา 24px · แถบ active เลื่อนเข้ากลางอัตโนมัติ
+
+### 13.4 ปุ่มดาวน์โหลด (D74(7) — ข้อความที่ไฮไลต์ใน doc = ไฟล์ดาวน์โหลด · **กฎเดียวทุกจุด**)
+`<a href="<url ไฟล์ PDF>" download type="application/pdf">` (ไม่เปิดแท็บใหม่) · ข้อความปุ่ม = **ข้อความที่ไฮไลต์ใน doc ตรงตัว** (DOWNLOAD THE GUIDE · DOWNLOAD LESSON PLAN AND MATERIALS · DOWNLOAD · DOWNLOAD (English)) · ชื่อไฟล์ + "PDF · xx MB" ดึงจากไฟล์จริงที่ attach (admin เปลี่ยนไฟล์แล้วตัวเลขเปลี่ยนตาม — ⛔ ไม่ hardcode)
+| แบบ | ที่ใช้ | ค่า |
+|---|---|---|
+| **A · ใหญ่** | Teacher’s Guide · Introductory Lesson · Unit 1–4 · เล่มหนังสือ 1–2 · (แผงแปล: การ์ดคู่มือครู/unit) | สูงขั้นต่ำ **64** · กว้าง auto (min **320** · max **560**) · padding 12/24/12/**12** · gap 16 · border **2px `#00A7AD`** · พื้น `#FFFFFF` · radius **5** (= ปุ่ม Back §3.3) · ซ้าย: วงกลม **40×40** พื้น `#00A7AD` + ไอคอนถาดดาวน์โหลด (ลูกศรลง + ถาด · 20×20 · เส้น 2px `#212529`) · กลาง: บรรทัด 1 = ข้อความปุ่ม Komet **800 16/20** `#212529` · บรรทัด 2 = **ชื่อไฟล์ต้นฉบับ** (เช่น `Unit 1_People and Places EN.pdf`) Komet 500 **14/17.5** `#343A40` (ปกติ · พื้นขาว 10.9:1) ตัดด้วย … (+`title` เต็ม) · ขวา: ป้าย **"PDF · 43 MB"** Komet 700 **12/15** `#212529` พื้น `#F8F9FA` เส้น 1px `#DEE2E6` r 999 padding 4/10 · **hover (สีตัวอักษรทุกบรรทัด · พื้นปุ่ม `#00A7AD`):** บรรทัด 1 ข้อความปุ่ม `#212529` (5.2:1) · **บรรทัด 2 ชื่อไฟล์ เปลี่ยนเป็น `#212529`** (5.2:1 · `#343A40` เดิมบน `#00A7AD` = 3.9 ✗) · ป้าย "PDF · xx MB": พื้น `#FFFFFF` ข้อความ `#212529` (16:1) เส้น `#212529`@20% · วงกลมไอคอน พื้น `#212529` + ไอคอน `#FFFFFF` (16:1) · border `#00A7AD` คงเดิม · `translateY(-2px)` · 0.3s ease · **active** scale .98 · `:focus-visible` = สถานะเดียวกับ hover + outline §13.2 |
+| **B · กะทัดรัด** | ตารางแปล (ช่อง 20) · แถวไฟล์ในแผงภาษา | สูง **44** (touch ≥44) · padding 0/14 · gap 8 · border 2px `#00A7AD` r5 · ไอคอน 18×18 `#212529` + "PDF · 5.5 MB" Komet 700 **14/17.5** `#212529` (พื้นขาว 16:1) · **hover: พื้น `#00A7AD` · ไอคอนและข้อความ `#212529` คงเดิม (5.2:1 ✓ · ⛔ ห้ามเปลี่ยนเป็นขาว)** · `aria-label` "Download Thai — Unit 1 (Unit 1_Thai.pdf), PDF 7.5 MB" |
+| **C · แถบท้ายการ์ด** | การ์ด Unit ใน About · INTRO LESSON card | สูง **52** · เส้นบน 1px `#DEE2E6` · padding 0/20 · ไอคอน 18 + "PDF · 43 MB" Komet 700 14/17.5 + ลูกศรขวา · **สีปกติ: ไอคอน/ข้อความ/ลูกศร `#212529` บนพื้นขาว** · **ทั้งการ์ดเป็น `<a download>`** · **hover การ์ด:** translateY(-4) + แถบท้ายพื้น `#00A7AD` · **ไอคอน ข้อความ "PDF · xx MB" และลูกศร = `#212529` ทุกชิ้น (5.2:1 ✓ · ⛔ ห้ามขาว)** · ข้อความอื่นในการ์ด (ป้าย/เนื้อ) อยู่บนพื้นขาวไม่เปลี่ยน |
+| **D · ลิงก์ออก** | Apps (2) | โครงเดียวกับ A · ไอคอนลูกศรขึ้น-ขวา แทนถาด · บรรทัด 2 = **ชื่อโฮสต์** (apkgk.com · apkpure.com) · ป้ายขวา "External" Komet 700 12/15 · `target=_blank rel="noopener noreferrer nofollow"` · ไม่มี `download` (P-494) |
+| ไฟล์ใหญ่ | Unit 3 (129 MB) · Unit 2 (54) · Unit 1 (43) · หนังสือ (73 / 64) | ป้ายขนาดบอกอยู่แล้ว · ⛔ ไม่ฝัง/พรีวิว PDF · ⛔ ไม่ preload · หน้าไม่โหลด PDF เลยจนกดปุ่ม |
+**<768:** ปุ่ม A กว้าง 100% · ป้าย "PDF · xx MB" ย้ายลงบรรทัดที่ 3 ใต้ชื่อไฟล์ · B ในตารางกลายเป็นแถวของการ์ดภาษา (§13.8)
+
+### 13.5 ส่วน 1 About (`#about`)
+| ชิ้น | ค่า (@1440) |
+|---|---|
+| H2 "ABOUT" | §13.2 |
+| Repository | H3 "A UNESCO Lesson Repository for Shared Histories of Southeast Asia" (24/30 · กว้าง 739) · 2 ย่อหน้า (739 · justified) · **callout** "“The lessons are designed for students in lower secondary grades.”" กว้าง 739 · padding 24/32 · พื้น `#F8F9FA` · แถบซ้าย 6px `#4BBAA3` · Komet 700 **20/25** `#212529` · ห่างย่อหน้า 30 |
+| **การ์ด Unit 1–4** | แถว **4 คอลัมน์ × 265** gap **20** (4×265+3×20 = 1120) · ห่างส่วนบน 60 · การ์ด r22 + shadow 200 · **ปก 265×375** (ภาพต้นฉบับ 538×761 ≈ 0.707 → 2× พอดี · `object-fit: cover`) · เนื้อ padding **20** : ป้าย "Unit 1" Komet 800 **20/25** (ข้อความ doc: `Unit 1`) · เนื้อ Komet 500 **16/22** left (ตัวหนานำหน้า = ชื่อ unit `<strong>`) · ย่อหน้าที่ 2 (Unit 2–4) ห่าง 12 · **แถบท้าย แบบ C** (ดาวน์โหลด PDF ของ unit — ตามคอมเมนต์ "Link to file U1–U4.pdf") · การ์ดสูงเท่ากัน (flex stretch) |
+| About the Project | H3 "ABOUT THE PROJECT: Shared Histories of Southeast Asia" (ห่าง 80 จากการ์ด) · คำพูด Azoulay (blockquote §13.2 · ผู้พูด "Translated from the speech of Ms Audrey Azoulay, …") · ประโยคนำ **หนา 700** "The Southeast Asian Shared Histories project was developed by UNESCO Regional Office in Bangkok with the support from the Republic of Korea (2015-2018)." · 2 ย่อหน้า · ย่อหน้า **หนา 700** "If we wish to change…" · ย่อหน้าสุดท้าย · ทุกชิ้นกว้าง 739 |
+| Official Endorsements | หัว Komet 800 **20/25** · ข้อความ 739 · รายการ **5** ข้อ (จุด ⌀8 `#00A7AD` · 18/22 · ช่อง 12) |
+| รูป | ไม่มีรูปใน About นอกจากปกการ์ด |
+**responsive:** 1024–1279 การ์ด 4 คอลัมน์ ลดตามความกว้าง (ปกสัดส่วนเดิม 0.707) · **768–1023: 2 คอลัมน์** · **<768: 1 คอลัมน์** (ปก 100% สูงสุด 320 กึ่งกลาง) · callout/คำพูด/ย่อหน้าเต็มความกว้าง
+
+### 13.6 ส่วน 2 Teacher’s Guide (`#teachers-guide` · พื้น `#F8F9FA`)
+| ชิ้น | ค่า |
+|---|---|
+| โครง | grid 2 คอลัมน์: **ปก 180×255** (ภาพต้นฉบับ 180×255 = 1× เท่านั้น — อย่าขยาย · r5 + shadow 200) · gap **50** · คอลัมน์ข้อความ **739** (รวม 969 ชิดซ้าย) |
+| ข้อความ | H4 20/25 "Objective of the Guide" + ย่อหน้า · "Who are this guide and the Shared Histories of Southeast Asia materials for?" + ย่อหน้า · ปุ่ม **A** "DOWNLOAD THE GUIDE" ห่าง 30 (ไฟล์ `Teacher Guide EN.pdf` 15 MB · 84 หน้า) |
+| STRUCTURE | H3 "STRUCTURE" ห่างบน 60 · **grid 3×2** ช่อง **360×auto** gap 20 · 5 การ์ด PART: พื้น `#FFFFFF` r22 shadow 200 · แถบบน 4px `#4BBAA3` · padding 24 · ป้าย "PART 1" (H4) + ข้อความ 18/22 · การ์ดที่ 6 = **INTRO LESSON** (พื้น `#FFFFFF` · เส้น **2px `#00A7AD`** r22 · ป้าย "INTRO LESSON" + "What do historians do?" + **แถบท้าย แบบ C** ดาวน์โหลด `Intro Lesson EN.pdf` 4.1 MB) |
+| **Introductory Lesson** `#introductory-lesson` | ห่างบน 80 · หัว 2 บรรทัด: "INTRODUCTORY LESSON:" (H4) + "What does historian do?" Komet 800 **32/40** · summary 739 · H4 "Why is this lesson important?" · **การ์ด 2×2** (กว้าง 550 gap 20 · r22 shadow 200 · padding 28): หัวตัวหนา 700 18/22 ("Foster a historical mindset and cultivate historical inquiry skills:") + ข้อความต่อท้าย · ปุ่ม **A** "DOWNLOAD LESSON PLAN AND MATERIALS" (`Intro Lesson EN.pdf`) · H3 "STRUCTURE" · **stepper 5 ขั้น** (แนวตั้ง · กว้าง 739): วงกลม **40×40** พื้น `#4BBAA3` เลข 1–5 (CSS counter · Komet 800 18/22 `#212529`) · เส้นเชื่อม 2px `#B7E3DA` · หัวขั้น Komet 700 18/22 ("Hook: Asking historian’s questions" …) + คำอธิบาย 18/22 · ช่อง 24 |
+**responsive:** <900 ปกอยู่บนข้อความ (กึ่งกลาง) · STRUCTURE grid 2 คอลัมน์ (<1024) → 1 คอลัมน์ (<768) · การ์ด Why 2×2 → 1 คอลัมน์ (<768)
+
+### 13.7 ส่วน 3 Units (`#units` · 4 บล็อก)
+**บล็อก Unit** (`#unit-N` · ห่างกัน **80** · เส้นแบ่ง 1px `#DEE2E6` ใต้บล็อก ยกเว้นตัวสุดท้าย): grid **ปก 265×375** (r22 shadow 200) · gap **50** · เนื้อ **805** (ซ้ายถึง 160+265+50 = 475 → 1280)
+| ชิ้น | ค่า |
+|---|---|
+| หัว | ป้าย "UNIT 1" (H4) · ชื่อ Komet 800 **36/45** ("People and Places") |
+| INTRODUCTION | ป้าย "INTRODUCTION" (H4 `#6C757D`) · Unit 1: ประโยคนำ "People shape and are shaped by the places where they live." Komet 700 **20/25** · Unit 2: ประโยคนำหนา (700) "The study of the past relies…" · Unit 3: ย่อหน้าแรก (ตัวหนา "Rice and spices") + รายการ "Students will discover:" (3) · Unit 4: ตัวหนากลางย่อหน้า "ASEAN Community, popular music, cinema, sports, art and heritage" · ย่อหน้า 739 justified |
+| รายการ | Unit 2: 5 ข้อ (ท้ายย่อหน้า "…worth discussing:") · Unit 3: 3 ข้อ (ท้าย "Students will discover:") · จุด ⌀8 `#00A7AD` |
+| ปุ่ม | **A** "DOWNLOAD LESSON PLAN AND MATERIALS" ห่าง 30 (U1 43 MB · U2 54 MB · U3 **129 MB** · U4 21 MB) |
+| **STRUCTURE** | **เต็มความกว้าง 1120** ใต้ grid (ห่าง 40) · แผง `#F8F9FA` r22 padding 30 · H3 "STRUCTURE" · **2 คอลัมน์** gap 40 (แต่ละ 505) ไหลลงซ้ายก่อน · แถว: ป้าย "LESSON 1" (H4) + ชื่อ Komet 500 18/22 · padding 14/0 · เส้นล่าง 1px `#DEE2E6` · จำนวนแถว U1 6 · U2 5 · U3 7 · U4 7 |
+| ลิงก์บทเรียน U1 | doc ผูกลิงก์ภายนอก `sharedhistories.asia/units/u1/l1…l6` (ยกเว้นบทที่ 5) กับป้าย+ชื่อบทเรียน → **แสดงเป็นลิงก์ข้อความ** (ลิงก์ §13.2 + ไอคอนลูกศรขึ้น-ขวา 14px หลังชื่อ · `rel=noopener`) บท 5 ไม่ลิงก์ · P-493 ✅ ปิดโดย D74(9): **คงลิงก์ตาม doc** (admin ลบ `url` ได้ภายหลัง) |
+**responsive:** <1024 grid ปก+เนื้อ: ปก 220×311 · gap 30 · <768 เรียงลง (ปกกึ่งกลาง ≤ 265) · STRUCTURE → 1 คอลัมน์ (<768)
+
+### 13.8 ส่วน 4 Translations (`#translations` · พื้น `#F8F9FA`)
+doc มีต่อภาษา: ชื่อ+ชื่อรอง · 4 ย่อหน้า + ประโยคหนา · ปุ่ม "DOWNLOAD" 1 ปุ่ม (คอมเมนต์ `SharedHisSEA_<ภาษา>.pdf` — **ไม่มีไฟล์ชื่อนี้** → P-490) · การ์ดคู่มือครู (ปก + ชื่อ + ข้อความ) · การ์ด 4 unit (ปก + "Unit n" + ชื่อ + [ไทย: summary] + รายการบทเรียน) — ในโฟลเดอร์มี **5 ไฟล์/ภาษา** (Teacher Guide + Unit 1–4) → ใช้ปุ่มต่อไฟล์แทนปุ่มรวม `[P]`
+**(ก) ตารางดาวน์โหลด** `[D]` brief: กว้าง 1120 · หัวตาราง สูง 48 พื้น `#212529` ข้อความ `#F8F9FA` Komet 800 14/17.5 ls 1.4 · คอลัมน์: **ภาษา 180 + 5 ช่อง × 188** (= 1120) · หัว: "Language" `[P]` (UI ใหม่) · "TEACHER’S GUIDE" · "Unit 1" · "Unit 2" · "Unit 3" · "Unit 4" · 4 แถว สูง **72** พื้น `#FFFFFF` เส้น 1px `#DEE2E6` · เซลล์ภาษา: ชื่อตามเมนู doc (Indonesian · Khmer · Thai · Vietnamese) Komet 800 **18/22** · เซลล์ไฟล์: ปุ่ม **B** กึ่งกลาง · r22 ที่มุมบน/ล่างของตารางทั้งก้อน (`overflow:hidden`) + shadow 200
+**(ข) แท็บภาษา** `[P]`: ใต้ตาราง ห่าง 60 · segmented control 4 ปุ่ม สูง **48** · กว้างเท่ากัน 280 · พื้น `#FFFFFF` เส้น 2px `#DEE2E6` r5 · active: พื้น `#212529` ข้อความ `#F8F9FA` · hover `#E9ECEF` · `role=tablist` ลูกศรซ้าย/ขวาเปลี่ยนแท็บ · default = Indonesian (ตามลำดับ doc) · **ไม่มี JS = แสดงทุกแผงเรียงลง** (progressive) · hash `#translations-thai` เปิดแท็บนั้น
+**(ค) แผงภาษา** (`lang="id|km|th|vi"` บน wrapper): **overline = `languages[].heading` ("INDONESIAN" · "KHMER" · "THAI" · "VIETNAMESE" ตามที่ doc พิมพ์) H4 14/17.5 ls 1.4 `#6C757D` ฟอนต์ Komet (ข้อความอังกฤษ · ไม่ใช้ฟอลแบ็ก) ห่างบน 0 ห่างล่าง 8 ที่หัวแผง** · ชื่อ (Komet/ฟอลแบ็ก 800 **32/40**) + ชื่อรอง **20/25** · 4 ย่อหน้า 18/**26** (km/th **18/32**) · ประโยคหนา (700) ท้าย · กว้าง 739 · **การ์ดคู่มือครู** แถวเต็ม 1120: ปก **120×170** (ภาพ 180×255 ย่อ) + ชื่อ ("Panduan Guru" ฯลฯ) H4 20/25 + ข้อความ + ปุ่ม **B** "Teacher Guide_Indonesian.pdf · PDF · 2.3 MB" · **การ์ด Unit 4 ใบ** แถว 4 × 265 gap 20 (r22 shadow 200 · ปก 265×375 · ป้าย "Unit 1" (ข้อความภาษานั้น: "ជំពូក ១" · "หน่วยที่ 1" · "Chủ đề 1") + ชื่อ H4 20/25 + [ไทย: summary 16/24] + รายการบทเรียน 14/20 (`<ul>` ไม่มีจุด · ช่อง 6) + **แถบท้าย C**) · responsive 4→2→1 คอลัมน์ เหมือน §13.5
+**ฟอนต์ตามภาษา** `[P]` (P-500): `lang=th` → `Noto Sans Thai` · `km` → `Noto Sans Khmer` · `vi`/`id` → Komet ถ้ามี glyph ตัวกำกับเสียง (Ạ ế ữ ...) ไม่ครบ → `Noto Sans` · self-host woff2 (OFL) ตาม CONVENTIONS · ตั้ง `lang` ทุกแผง (screen reader/ตัดคำ) · Thai/Khmer `line-break:strict; word-break:normal` ห้าม justify (ใช้ left) ในแผง km/th
+**responsive:** ตาราง (ก) <1024 → การ์ดต่อภาษา 4 ใบ (หัวการ์ด = ชื่อภาษา · 5 แถวปุ่ม B เต็มกว้าง สูง 48 · ป้ายไฟล์ซ้าย ขนาดขวา) · แท็บ (ข) <768 → 2×2
+
+### 13.9 ส่วน 5 Apps (`#apps`)
+**2 การ์ดแนวนอน** (Sea Wander · Histolearn) · กว้าง **550** gap 20 (<1024 → เรียงลง) · r22 shadow 200 · padding 0 · โครง: **แกลเลอรี** → เนื้อ padding 28
+| ชิ้น | ค่า |
+|---|---|
+| แกลเลอรี | แถบเลื่อนแนวนอน (`overflow-x:auto; scroll-snap-type:x proximity`) สูง **309** · gap 12 · padding 12 · พื้น `#F8F9FA` · ภาพคงอัตราส่วน สูง 309 (Sea Wander 5 ภาพ กว้าง 560/635/244/560/596 · Histolearn 3 ภาพ 174) r **12** · `tabindex=0 role=region aria-label="Sea Wander screenshots"` · scrollbar บาง `#CED4DA` · `loading=lazy` + width/height |
+| ชื่อ | Komet 800 **28/35** · ป้าย platform "Mobile app compatible with Android 4.1+" Komet 500 14/17.5 `#6C757D` · ป้ายรางวัล ("UNESCO-Microsoft Hackathon Winner" / "First Runner-up") pill พื้น `#B7E3DA` ข้อความ `#212529` Komet 700 **14/17.5** padding 6/14 r999 · คำอธิบาย 18/22 left |
+| ปุ่ม | **D** "DOWNLOAD" (ลิงก์ภายนอก · apkgk.com / apkpure.com) |
+ภาพ Sea Wander ภาพที่ 5 (นักเรียนถือถ้วย · 584×303) = ภาพถ่ายจริง วางท้ายแถบ · alt ทุกภาพอยู่ใน seed `images[].alt_proposed` (admin แก้ได้)
+
+### 13.10 ส่วน 6 Children’s Books (`#childrens-books` · พื้น `#F8F9FA`)
+| ชิ้น | ค่า |
+|---|---|
+| meta 4 บรรทัด | grid **2×2** gap 20 · แต่ละช่อง พื้น `#FFFFFF` r12 padding 16/20 · Komet 500 **16/22** · ข้อความก่อนเครื่องหมาย ":" = หนา 700 ("Type:" · "Audience:" · "Available languages:" · "Publishers:") · ส่วนที่ doc ทำหนา ("English and Thai") คงหนา · <768 → 1 คอลัมน์ |
+| การ์ดเล่ม | **2 ใบ เรียงลง แถวละ 1 ใบ เต็ม 1120** (gap ระหว่างใบ **30**) · r22 shadow 200 · พื้น `#FFFFFF` · padding **28** · grid 2 คอลัมน์: ซ้าย **ปก 220×265** (ภาพ 663×797 / 429×520 · contain บน `#F8F9FA` r12) · gap **40** · ขวา **คอลัมน์ข้อความ = 1120 − 2×28 − 220 − 40 = 804** (ปุ่ม A min 320 / max 560 → พอดี ชิดซ้ายของคอลัมน์) · ลำดับในคอลัมน์ขวา (gap 16): ป้าย "VOLUME 1:" (H4) → ชื่อ **"WE ALL EAT RICE"** Komet 800 **28/35** → คำอธิบาย 18/22 (กว้างสูงสุด 739) → ปุ่ม **A** "DOWNLOAD (English)" (73 MB / 64 MB · 18 หน้า) ห่างบน 8 → โน้ต Thai · ปรับตามจอ: 1024–1279 container = วิวพอร์ต−48 คอลัมน์ข้อความ ≥ 660 ยังพอดี · **<768 ปกอยู่บนข้อความ (กึ่งกลาง 220×265) ปุ่ม A กว้าง 100%** · โน้ต "Thai version (ภาษาไทย) please contact **Sarakadee Magazine**" 16/22 (ลิงก์ → `https://www.sarakadee.com/contact/` ภายนอก) |
+**responsive:** การ์ดเล่มเป็น 1 คอลัมน์เต็มกว้างทุกขนาดจอ (ไม่มีแบบ 2 คอลัมน์) · <768 ปกอยู่บน (กึ่งกลาง 220×265) ข้อความล่าง · meta 2×2 → 1 คอลัมน์ (<768)
+
+### 13.11 responsive สรุป (1440 / 768 / 390) `[P]` — ตรวจที่ 1280 · 1024 · 768 · 390
+| ค่า | 1440 (≥1280) | 768 (768–1023) | 390 (<768) |
+|---|---|---|---|
+| container | 1120 (x=160) | ซ้าย/ขวา **32** | ซ้าย/ขวา **20** |
+| H1 / subtitle | 36/45 · 24/30 | 32/40 · 22/28 | **28/35 · 20/25** (ls 1.12) |
+| H2 | 36/45 | 32/40 | 28/35 |
+| เนื้อความ | 18/22 justified | 18/24 left | **16/24 left** |
+| ช่วง padding ส่วน | 80/80 | 64/64 | 48/48 |
+| การ์ด Unit (About/แปล) | 4 × 265 | 2 คอลัมน์ | 1 คอลัมน์ (ปก ≤ 320) |
+| แถบเมนูส่วน | 6 แท็บ + dropdown | แท็บเลื่อนแนวนอน สูง 48 | เหมือน 768 |
+| ตารางแปล | ตาราง 6 คอลัมน์ | การ์ดต่อภาษา | การ์ดต่อภาษา |
+| ปุ่ม A | auto 320–560 | auto | 100% |
+| Header/Footer/Back | §9.1 · §11.0 | ตามธีม | ตามธีม |
+
+### 13.12 ภาพ (`design/assets/sh55/` · 15 ไฟล์ · แกะจาก docx · `alt` ใน seed `images[]`)
+| ไฟล์ | px | ที่ใช้ @1440 |
+|---|---|---|
+| `unit-1…4-*-cover.png` | 538×761 · 539×762 · 537×761 · 535×761 | ปกการ์ด About 265×375 · ปกบล็อก Unit 265×375 · ปกการ์ดแปล (ใช้ซ้ำทั้ง 4 ภาษา — doc ใช้ภาพอังกฤษเดียวกัน) |
+| `teachers-guide-cover.png` | **180×255** | ปก §13.6 180×255 · การ์ดแปล 120×170 (ภาพเล็ก — ⚠ ไม่ขยายเกิน 1×) |
+| `app-sea-wander-1…5` | 1529×843 · 713×347 · 597×755 · 1524×842 · 584×303 | แถบแกลเลอรี สูง 309 |
+| `app-histolearn-1…3` | 292×520 ×3 | แถบแกลเลอรี สูง 309 (กว้าง 174) |
+| `book-1-we-all-eat-rice-cover.png` · `book-2-secret-of-spices-cover.jpeg` | 663×797 · 429×520 | ปกเล่ม 220×265 |
+ปกที่ doc ใช้ลิงก์ภาพไปไฟล์ภายนอก (`Teachers-Guide_Bahasa.docx` บนปกคู่มือครู 5 ที่) → **ไม่ทำเป็นลิงก์** (ปกคู่มือครูไม่ใช่ปุ่ม · ปุ่มอยู่ข้างๆ) P-501
+
+### 13.13 ไฟล์ดาวน์โหลด — จับคู่ doc ↔ PDF จริง (seed `files[]` 28 · `downloads_in_doc[]` 19)
+**จุดดาวน์โหลดใน doc = 19** (นับจากไฟล์: 17 คอมเมนต์ "Link to file …" · ไฮไลต์เหลืองมี 16 run · + ลิงก์ภายนอก 2) → **จับคู่ได้ 13 · จับคู่ไม่ได้ 4 · ลิงก์ภายนอก 2**
+| doc (ข้อความ · คอมเมนต์) | PDF จริง (`media/src/2026-11-25/shared-histories/…`) | หลักฐาน | สถานะ |
+|---|---|---|---|
+| "Unit 1" (การ์ด About) + "DOWNLOAD LESSON PLAN AND MATERIALS" (Unit 1) · `U1.pdf` | `1. ABOUT and 3. UNITS/Unit 1_People and Places EN.pdf` | ชื่อไฟล์ U1 = Unit 1 · หน้า 1 "Understanding Shared Histories … Unit 1" · 100 หน้า | ✅ (×2 จุด) |
+| Unit 2 ×2 · `U2.pdf` | `…/Unit 2_Early Centres of Power EN.pdf` | หน้า 1 "Unit 2: Early Centres of Power" · 80 หน้า | ✅ (×2) |
+| Unit 3 ×2 · `U3.pdf` | `…/Unit 3_Rice and Spice EN.pdf` | หน้า 1 "Unit 3: Rice and Spice" · 202 หน้า | ✅ (×2) |
+| Unit 4 ×2 · `U4.pdf` | `…/Unit 4_Envisioning Southeast Asia EN.pdf` | หน้า 1 "Unit 4: Envisioning…" · 198 หน้า | ✅ (×2) |
+| "DOWNLOAD THE GUIDE" · `Guide.pdf` | `2. TEACHER_S GUIDE/Teacher Guide EN.pdf` | หน้า 1 "Teacher's Guide" · 84 หน้า | ✅ |
+| "INTRO LESSON" (การ์ด) + "DOWNLOAD LESSON PLAN AND MATERIALS" (Intro) · `IntroLP.pdf` | `2. TEACHER_S GUIDE/Intro Lesson EN.pdf` | หน้า 1 "INTRODUCTORY LESSON · WHAT DO HISTORIANS DO?" · 13 หน้า | ✅ (×2) |
+| "DOWNLOAD (English)" เล่ม 1 · `WeAllEatRice_EN.pdf` | `5. Children Books/5.1 We All Eat Rice EN.pdf` | ชื่อไฟล์ตรง · 18 หน้า | ✅ |
+| "DOWNLOAD (English)" เล่ม 2 · `SecretOfSpices_EN.pdf` | `5. Children Books/5.2 Secret of Spices EN.pdf` | ชื่อไฟล์ตรง · 18 หน้า | ✅ |
+| "DOWNLOAD" แปล ×4 · `SharedHisSEA_Indonesian/Cambodian/Thai/Vietnamese.pdf` | **ไม่มีไฟล์ชื่อนี้** (โฟลเดอร์ 4.1–4.4 มี 5 ไฟล์/ภาษา: Teacher Guide + Unit 1–4) | — | ✅ ปิดโดย D74(9) (P-490: ปุ่มแยกต่อไฟล์ · ไม่มีไฟล์รวม) |
+| "DOWNLOAD" Sea Wander · Histolearn | ลิงก์ภายนอก (`apkgk.com/com.nashimeteko.SEAWander/download` · `apkpure.com/histolearn/com.histolearnunesco.firebase`) ไม่ใช่ PDF | — | ⚠ P-494 |
+**PDF ที่ doc ไม่ได้ผูกลิงก์ไว้ 20 ไฟล์ (แปล 4 ภาษา × Teacher Guide + Unit 1–4)** → จับคู่ด้วยชื่อไฟล์ (`Unit n_<ภาษา>.pdf` / `Teacher Guide_<ภาษา>.pdf` ไม่กำกวม · หน้าแรกของ PDF ตรงกับภาษา/unit) → ใช้ในตารางแปล §13.8 · รวม 8 + 20 = **28 ไฟล์** ครบทุกไฟล์ในโฟลเดอร์ · ขนาดรวม **495.4 MB** (ไบต์จริงจาก `stat` · D74 ประมาณ ~550 MB) · manifest key `drive-1125/sh55/<ชื่อปลอดภัย>` ให้ media-dev กำหนด — seed จับคู่ด้วย `files[].src`
+PDF แปลของบางภาษา มีหน้าแรกเขียน "ฉบับแปลอย่างไม่เป็นทางการ โปรดอ้างอิงต้นฉบับภาษาอังกฤษ" (Thai teacher guide) → ยังไม่ใส่ข้อความนี้ในหน้า (ไม่อยู่ใน doc) — P-502
+
+### 13.14 ฟิลด์ที่หน้าใช้ — ⛔ ผมไม่แก้ CONTENT-MODEL · เสนอให้ core ยก (D10 ทุกข้อความ/ไฟล์ admin แก้ได้ · หน้า `page` ธรรมดา + ฟิลด์ prefix `sh_th_` · seed `pages-1125-sh55.json`)
+ชนิด: **text** · **wysiwyg** (`<strong>` `<br>` `<a>`) · **file** (attachment PDF · ขนาด/ชื่อไฟล์คำนวณตอน render) · **image** · **repeater** (R)
+| กลุ่ม | ฟิลด์ (เสนอชื่อ) | ชนิด | seed key | ตัวอย่าง |
+|---|---|---|---|---|
+| หน้า | `post_title` · `sh_th_subtitle` · `sh_th_quote` · `sh_th_quote_attr` | text | `page.h1/subtitle/opening_quote` | "UNDERSTANDING SHARED HISTORIES" · "– Dr. Surin Pitsuwan, Former Secretary-General of ASEAN –" |
+| เมนูส่วน | `sh_th_nav` (R 6: `label` · `anchor`(คงที่) · `children` (R: `label` · `anchor`)) | R | `nav[]` | "TEACHER’S GUIDE" → "Introductory Lesson" |
+| About | `sh_th_about_heading` · `sh_th_repo_heading` · `sh_th_repo_body` (wysiwyg 2 ย่อหน้า) · `sh_th_repo_callout` · `sh_th_unit_cards` (R 4: `image` · `label` · `body` (wysiwyg ตัวหนานำหน้า) · `file`) · `sh_th_project_heading` · `sh_th_project_quote` · `sh_th_project_quote_attr` · `sh_th_project_body` (wysiwyg) · `sh_th_endorse_heading` · `sh_th_endorse_text` · `sh_th_endorse_items` (R text ×5) | ผสม | `sections.about` | "Unit 1" · `Unit 1_People and Places EN.pdf` |
+| Teacher’s Guide | `sh_th_tg_heading` (H2 "TEACHER’S GUIDE") · `sh_th_tg_cover` · `sh_th_tg_blocks` (R 2: `heading` · `text`) · `sh_th_tg_file` · `sh_th_tg_btn` (text "DOWNLOAD THE GUIDE") · `sh_th_tg_structure_heading` (H3 "STRUCTURE") · `sh_th_tg_parts` (R 5: `label` · `text`) · `sh_th_tg_intro_card` (`label` · `text` · `file`) | ผสม | `sections.teachers_guide` | "PART 1 — Overview of the project" |
+| Introductory Lesson | `sh_th_il_label` · `sh_th_il_title` · `sh_th_il_summary` · `sh_th_il_why_heading` · `sh_th_il_why` (R 4: `lead` · `text`) · `sh_th_il_file` · `sh_th_il_btn` · `sh_th_il_structure_heading` (H3 "STRUCTURE") · `sh_th_il_steps` (R 5: `title` · `text`) | ผสม | `…introductory_lesson` | "Hook: Asking historian’s questions" |
+| Units | `sh_th_units_heading` (H2 "UNITS") · `sh_th_units` (R 4: `label` · `title` · `cover` · `intro_label` · `lead` · `discover_label` ("Students will discover:" · Unit 3) · `intro_body` (wysiwyg) · `intro_list` (R text) · `file` · `btn` · `structure_label` · `lessons` (R: `label` · `title` · `url`(ว่างได้))) | R | `sections.units.units[]` | Unit 3 lessons ×7 |
+| Translations | `sh_th_tr_heading` (H2 "TRANSLATIONS") · `sh_th_tr_langs` (R 4: `code`(id/km/th/vi · ตั้ง `lang`) · `nav_label` (ชื่อในเมนู/แท็บ/ตาราง: Indonesian…) · **`heading`** ("INDONESIAN"/"KHMER"/"THAI"/"VIETNAMESE" — แสดงเป็น overline เหนือชื่อในแผงภาษา §13.8(ค)) · `title` · `subtitle` · `intro_body` (wysiwyg) · `intro_bold` · `tg_title` · `tg_text` · `tg_file` · `units` (R 4: `label` · `title` · `summary` · `lines` (textarea บรรทัดละข้อ) · `file`)) · หัวคอลัมน์ตาราง `sh_th_tr_cols` | R ซ้อน | `sections.translations` | `Unit 1_Thai.pdf` |
+| Apps | `sh_th_apps_heading` (H2 "APPS") · `sh_th_apps` (R 2: `name` · `platform` · `award` · `desc` · `url` · `btn` · `images` (gallery + alt)) | R | `sections.apps` | Sea Wander |
+| Children’s Books | `sh_th_books_heading` (H2 "CHILDREN’S BOOKS") · `sh_th_book_meta` (R text ×4) · `sh_th_books` (R 2: `heading_raw` · `volume` · `title` · `cover` · `desc` · `file` · `btn` · `note_text` · `note_link_text` · `note_url`) | R | `sections.childrens_books` | "VOLUME 1: WE ALL EAT RICE" |
+**การดึงข้อมูลไฟล์:** ปุ่มทุกปุ่มอ่าน `size_format`/`mime` จาก attachment · "PDF · 4.1 MB" = ทศนิยม 1 ตำแหน่งถ้า <10 MB ไม่งั้นจำนวนเต็ม (MB ฐาน 10 = Finder) · ถ้า admin ไม่แนบไฟล์ → ซ่อนปุ่ม (ไม่แสดงปุ่มเสีย) · `files[]` ใน seed ให้ importer ผูก `src` → attachment (media-dev encode/manifest)
+**importer:** ข้อความใน seed ไม่แก้ตัวอักษร (มี U+00A0 ใน "honai"/"tongkonan" และ `\n` ในย่อหน้า Unit 2 = `<br>`) · รูป → `design/assets/sh55/` · `inline_bold[]` = ช่วงที่ต้องคง `<strong>` กลางย่อหน้า (ในค่า seed เป็นข้อความธรรมดา)
