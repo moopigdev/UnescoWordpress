@@ -10,14 +10,16 @@
   "assets_dir": "design/assets/pages-1124/",
   "note": "ข้อความคัดลอกตรงจาก Figma (รวมคำสะกดผิดต้นฉบับ เช่น \"dowload\") · Lorem Ipsum ใส่ตามนั้น admin แก้ได้ (D68-8) · ไฟล์ภาพทั้งหมดอยู่ใน design/assets/pages-1124/ (ไม่ commit) สร้างด้วย design/tools/build-pages1124.py · ไฟล์ media (gif/STL/PDF/A5 png) อยู่ใน media/src/2026-11-24/ — อ้างชื่อไฟล์ ไม่คัดลอก",
   "media_dir": "media/src/2026-11-24/",
-  "media_manifest": "content/media-manifest.json — entries drive-1124/* (encode ผลที่ media/out/zone5/ · D68) · ฟิลด์ *_manifest_key คู่กับ path media/src"
+  "media_manifest": "content/media-manifest.json — entries drive-1124/* (encode ผลที่ media/out/zone5/ · D68) · ฟิลด์ *_manifest_key คู่กับ path media/src",
+  "figma_lastModified_museums_update": "2026-11-25T04:33:31Z",
+  "d70_1125_note": "บล็อก museums_partnership อัปเดตตาม D70(1) (task design1125) — ดู museums_partnership.figma_2026_11_25"
  },
  "museums_partnership": {
   "node": "3509:2932",
   "page_frame": "3509:2935",
   "frame_size": [
    1440,
-   3512
+   3542
   ],
   "title": "Museums and Partnership",
   "title_note": "ชื่อ = ป้ายหัวเฟรม Figma (3509:2934 · Komet 600 55px ขาวบนกรอบเส้น #DEDCC3 — เป็นป้ายของนักออกแบบ ไม่ใช่เนื้อหาหน้า) = ชื่อเมนู · ไม่มี H1 ในหน้า Figma",
@@ -85,7 +87,7 @@
     "node": "3509:2953",
     "y": 509,
     "h": 144,
-    "gap": 35,
+    "gap": 32,
     "align": "center",
     "items": [
      {
@@ -122,12 +124,17 @@
      },
      {
       "node": "3509:5854",
-      "file": null,
-      "display_w": 237,
+      "file": "design/assets/pages-1124/museums/logo-national-museum-bangkok.png",
+      "file_src_original": "design/assets/pages-1124/museums/logo-national-museum-bangkok-src-2000x1000.png",
+      "image_ref": "ccbe5aa0b413421eea14663752f8666b158f1b2b",
+      "display_w": 288,
       "display_h": 144,
-      "placeholder": true,
-      "placeholder_fill": "#000000 opacity 0.2 (เทา ≈ #CCCCCC บนพื้นขาว)",
-      "name_read_from_image": null
+      "scale_mode": "STRETCH",
+      "image_transform": "[[1,0,0.0021],[0,1,0]] (เลื่อน x 0.2% ≈ 0.6px — ไม่มีนัย · ใช้ภาพต้นฉบับ stretch เต็มกล่อง)",
+      "name_read_from_image": "National Museum Bangkok",
+      "placeholder": false,
+      "replaced_placeholder_2026_11_25": true,
+      "note": "2 ตราในภาพเดียว: (ซ้าย) ตราวงกลมเขียว พระพิฆเนศ — ไม่มีตัวอักษร (เทียบ credits = ตรากรมศิลปากร · ไม่ยืนยัน P-452) · (ขวา) ตราช้างแดง \"NATIONAL MUSEUM BANGKOK\""
      }
     ]
    },
@@ -162,7 +169,7 @@
    "node": "3509:2961",
    "y": 877,
    "w": 1120,
-   "h": 2550,
+   "h": 2625,
    "style": {
     "font": "Komet",
     "weight_regular": 500,
@@ -173,7 +180,7 @@
     "color": "#212529"
    },
    "bold_rule": "ตัวหนา = หัวกลุ่ม (ชื่อพิพิธภัณฑ์/องค์กร/ตำแหน่งกลุ่ม) · ตัวปกติ = รายชื่อบุคคล · ไม่มี hyperlink",
-   "text_raw": "CURATORIAL TEAM\n\nMalay Technology Museum, Brunei Darussalam\nMuhammad Adam bin Ramlee, Curator\nMuhammad Khairun Hazim bin Haji Mat Sani, Curator\n\nMaritime Museum, Brunei Darussalam\nErdi Herman Bin Haji Tiban, Curator\nMuhammad Syahirani bin Haji Sulaiman, Curator\n\nAda Guna Museum, Indonesia\nNyoman Darmawan, Founder and Curator\nPutu Imtan, Public Relations and Educator\n\nNational Museum of Indonesia\nTiomsi Sitorus, Curator\nTitis Kuncoro Wati, Educator\n\nBaba & Nyonya Heritage Museum Melaka, Malaysia\nChan Su-Yen, Director\nLee Yuen Thien, Curator\n\nDepartment of Museums Malaysia\nMohd Syahrul bin Ab Ghani, Curator\nHayati binti Mohamad Zawawi, Curator\n\nAsian Civilisations Museum, Singapore\nClement Onn, Director\nLee Yong Ping Brian, Museum Educator\n\nLee Kong Chian Natural History Museum, Singapore\nSusan Tan Hui Leng, Administrator\nJharyathri Thiagarajah, Museum Educator\nKathy Poh, Historian\n\nFolklore Museum, Institute for Southern Thai Studies, Thailand\nProfessor Suthiwong Phongphaibul,  Founding Director of Institute for Southern Thai Studies\nPanida Phatikomet, Director\nTeera Jantipa, Deputy Director\nApinan Ueaangkun, Deputy Director\nMakawat Wilailak, Head of Office\nObject Donor, Local Wisdom Expert\nKetlada Chotikarn, Administrative Officer\nPassana Vorojsukasem, Administrative Officer\nTaweesak Thongkham, Service Staff\nRungnapa Deacharun, Museum Educator\nPhanadda Thepya, Educator, Professional Level\nPinyo Rattanapong, Educator, Professional Level\nCharin Pirun, Educator, Professional Level\nSompong Kongthong, Museum Educator\nSurasak Sriphet, Museum Educator\nAroon Panngam, Computer Educator\nBenjawan Buakwan, Researcher\nInsacha Duangmuean, Museum Educator\nKandarat Wongsuwan, Curator, \n\nThe National Museum Bangkok, Thailand\nNitaya Kanokmongkol, Director of Office of the National Museums,  The Fine Arts Department\nDuangkamol Kamalanont, Director of the National Museum Bangkok\nArtima Chanopat, Curator\nPanomkorn Nawasalao, Curator\nMuthita Aramrungsub, Curator\nSarun Klinsukon, Curator\n\nPRINCIPAL CURATOR, COORDINATOR AND ADVISORS\nPriya Maholay-Jaradi, Ph.D.\nAnaïs Bongkotkhum Mattez, Ph.D.\nTimothy Winter, Ph.D.\nMaitrii Aung-Thwin, Ph.D.\nAbhirada Komoot, Ph.D.\n\nEDITORIAL ASSOCIATE\nEllen Meleisea\n\nVISUALIZERS\nPitchawut Virutamawongse, Ph.D., Research Playground\nChompoonoot Chompoorath, Ph.D., Research Playground\nNattapong Lekchaichan, Boon Co., Ltd.\nAphakorn Rattanasaksopana, Chiang Mai University\nSuphak Khueanphet, Chiang Mai University\nIsraporn Tewet, Chiang Mai University\nSer Wen Xuan, National University of Singapore\nCleon Lai, National University of Singapore\nSutapat Chakri, The City Connext\nAnawit Jitmana, The City Connext\nThansanavanh Banjong, The City Connext\n\nTEMASEK FOUNDATION\nJames Chan, Senior Director\nSharon Kwek, Project Manager\nJielin Zhuang, Former Project Manager\n\nUNESCO REGIONAL OFFICE IN BANGKOK\nFeng Jing, Ph.D., Chief of Culture Unit\nYoungeun Yoo, Trainee\nMontakarn Suvanatap Kittipaisalsilp, Associate Project Officer\nWaraporn Onnom, Programme Assistant\nKorapat Praputum, Programme Assistant\nJulia Kim-Davies, Partnership Officer\n",
+   "text_raw": "CURATORIAL TEAM\n\nMalay Technology Museum, Brunei Darussalam\nMuhammad Adam bin Ramlee, Curator\nMuhammad Khairun Hazim bin Haji Mat Sani, Curator\n\nMaritime Museum, Brunei Darussalam\nErdi Herman Bin Haji Tiban, Curator\nMuhammad Syahirani bin Haji Sulaiman, Curator\n\nAda Guna Museum, Indonesia\nNyoman Darmawan, Founder and Curator\nPutu Imtan, Public Relations and Educator\n\nNational Museum of Indonesia\nTiomsi Sitorus, Curator\nTitis Kuncoro Wati, Educator\n\nBaba & Nyonya Heritage Museum Melaka, Malaysia\nChan Su-Yen, Director\nLee Yuen Thien, Curator\n\nDepartment of Museums Malaysia\nMohd Syahrul bin Ab Ghani, Curator\nHayati binti Mohamad Zawawi, Curator\n\nAsian Civilisations Museum, Singapore\nClement Onn, Director\nLee Yong Ping Brian, Museum Educator\n\nLee Kong Chian Natural History Museum, Singapore\nSusan Tan Hui Leng, Administrator\nJharyathri Thiagarajah, Museum Educator\nKathy Poh, Historian\n\nFolklore Museum, Institute for Southern Thai Studies, Thailand\nProfessor Suthiwong Phongphaibul,  Founding Director of Institute for Southern Thai Studies\nPanida Phatikomet, Director\nTeera Jantipa, Deputy Director\nApinan Ueaangkun, Deputy Director\nMakawat Wilailak, Head of Office\nObject Donor, Local Wisdom Expert\nKetlada Chotikarn, Administrative Officer\nPassana Vorojsukasem, Administrative Officer\nTaweesak Thongkham, Service Staff\nRungnapa Deacharun, Museum Educator\nPhanadda Thepya, Educator, Professional Level\nPinyo Rattanapong, Educator, Professional Level\nCharin Pirun, Educator, Professional Level\nSompong Kongthong, Museum Educator\nSurasak Sriphet, Museum Educator\nAroon Panngam, Computer Educator\nBenjawan Buakwan, Researcher\nInsacha Duangmuean, Museum Educator\nKandarat Wongsuwan, Curator, \n\nThe National Museum Bangkok, Thailand\nNitaya Kanokmongkol, Director of Office of the National Museums,  The Fine Arts Department\nDuangkamol Kamalanont, Director of the National Museum Bangkok\nArtima Chanopat, Curator\nPanomkorn Nawasalao, Curator\nMuthita Aramrungsub, Curator\nSarun Klinsukon, Curator\n\nPRINCIPAL CURATOR, COORDINATOR AND ADVISORS\nPriya Maholay-Jaradi, Ph.D.\nAnaïs Bongkotkhum Mattez, Ph.D.\nTimothy Winter, Ph.D.\nMaitrii Aung-Thwin, Ph.D.\nAbhirada Komoot, Ph.D.\n\nEDITORIAL ASSOCIATE\nEllen Meleisea\n\nVISUALIZERS\nPitchawut Virutamawongse, Ph.D., Research Playground, 2024\nChompoonoot Chompoorath, Ph.D., Research Playground, 2024\nNattapong Lekchaichan, DaKarnDa Solution Co., Ltd.\nAmnat Khonkhayan, DaKarnDa Solution Co., Ltd.\nThanapol Churmun, DaKarnDa Solution Co., Ltd. Thanpret Churmun, DaKarnDa Solution Co., Ltd.\nAphakorn Rattanasaksopana, Chiang Mai University\nSuphak Khueanphet, Chiang Mai University\nIsraporn Tewet, Chiang Mai University\nSer Wen Xuan, National University of Singapore\nCleon Lai, National University of Singapore\nSutapat Chakri, The City Connext\nAnawit Jitmana, The City Connext\nThansanavanh Banjong, The City Connext\n\nTEMASEK FOUNDATION\nJames Chan, Senior Director\nSharon Kwek, Project Manager\nJielin Zhuang, Former Project Manager\n\nUNESCO REGIONAL OFFICE IN BANGKOK\nFeng Jing, Ph.D., Chief of Culture Unit\nYoungeun Yoo, Trainee\nMontakarn Suvanatap Kittipaisalsilp, Associate Project Officer\nWaraporn Onnom, Programme Assistant\nKorapat Praputum, Programme Assistant\nJulia Kim-Davies, Partnership Officer\n",
    "groups": [
     {
      "heading": "CURATORIAL TEAM",
@@ -303,9 +310,12 @@
     {
      "heading": "VISUALIZERS",
      "entries": [
-      "Pitchawut Virutamawongse, Ph.D., Research Playground",
-      "Chompoonoot Chompoorath, Ph.D., Research Playground",
-      "Nattapong Lekchaichan, Boon Co., Ltd.",
+      "Pitchawut Virutamawongse, Ph.D., Research Playground, 2024",
+      "Chompoonoot Chompoorath, Ph.D., Research Playground, 2024",
+      "Nattapong Lekchaichan, DaKarnDa Solution Co., Ltd.",
+      "Amnat Khonkhayan, DaKarnDa Solution Co., Ltd.",
+      "Thanapol Churmun, DaKarnDa Solution Co., Ltd.",
+      "Thanpret Churmun, DaKarnDa Solution Co., Ltd.",
       "Aphakorn Rattanasaksopana, Chiang Mai University",
       "Suphak Khueanphet, Chiang Mai University",
       "Israporn Tewet, Chiang Mai University",
@@ -340,7 +350,53 @@
     }
    ]
   },
-  "pending": "P-425"
+  "pending": "P-425 · P-450 · P-451 · P-452",
+  "figma_2026_11_25": {
+   "node": "3509:2932",
+   "figma_lastModified": "2026-11-25T04:33:31Z",
+   "frame_size_outer": [
+    1440,
+    3690
+   ],
+   "content_frame": "3509:2935 [0,148 1440×3542]",
+   "text_node": "3509:2961 [160,1025 1120×2625 abs-in-outer]",
+   "final_page_copy": "3521:5367 (page 670:860 Section 3 · โครง/ข้อความ/ภาพเหมือน 3509:2932 ทุกตัว — ตรวจ 42 node)",
+   "render": "design/frames/2026-11-25/museums-3509-2932.png",
+   "decision": "D70(1)",
+   "pending": [
+    "P-450",
+    "P-451",
+    "P-452"
+   ],
+   "text_diff": [
+    {
+     "old": "Pitchawut Virutamawongse, Ph.D., Research Playground",
+     "new": "Pitchawut Virutamawongse, Ph.D., Research Playground, 2024"
+    },
+    {
+     "old": "Chompoonoot Chompoorath, Ph.D., Research Playground",
+     "new": "Chompoonoot Chompoorath, Ph.D., Research Playground, 2024"
+    },
+    {
+     "old": "Nattapong Lekchaichan, Boon Co., Ltd.",
+     "new": "Nattapong Lekchaichan, DaKarnDa Solution Co., Ltd."
+    },
+    {
+     "old": null,
+     "new": "Amnat Khonkhayan, DaKarnDa Solution Co., Ltd."
+    },
+    {
+     "old": null,
+     "new": "Thanapol Churmun, DaKarnDa Solution Co., Ltd. Thanpret Churmun, DaKarnDa Solution Co., Ltd. (สองคน = 2 บรรทัดคั่นด้วย U+2028 ใน text node เดียว · คัดลอกตรง)"
+    }
+   ],
+   "text_stats": {
+    "chars": 3242,
+    "groups": 16,
+    "entries_old": 68,
+    "entries_new": 71
+   }
+  }
  },
  "index": {
   "node": "3509:2964",
