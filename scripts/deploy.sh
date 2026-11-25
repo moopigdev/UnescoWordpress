@@ -181,8 +181,8 @@ if [ "$IMPORT" != 0 ]; then
         # · objects-1124/<trail>/<file> · zone5/<file> (media1124 · manifest drive-1124/*)
         case "$f" in
           .*|*/.*|*..*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
-          objects-1117/*/*/*|intro-1117/*/*/*|objects-1124/*/*/*|zone5/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
-          objects-1117/?*/?*|intro-1117/?*/?*|objects-1124/?*/?*|zone5/?*) ;;
+          objects-1117/*/*/*|intro-1117/*/*/*|objects-1124/*/*/*|objects-1125/*/*/*|zone5/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
+          objects-1117/?*/?*|intro-1117/?*/?*|objects-1124/?*/?*|objects-1125/?*/?*|zone5/?*) ;;   # objects-1125/<trail>/<file> = D75 (sh55)
           */*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
         esac
         [ -f "$MEDIA/$f" ] || sh_die "ไม่พบ $MEDIA/$f"

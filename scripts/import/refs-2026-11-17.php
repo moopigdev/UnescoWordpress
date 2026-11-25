@@ -684,7 +684,7 @@ function sh_import_bundle_1117_files( array $seed, string $dir, string $mediadir
 	}
 	$manifest = isset( $seed['manifest'] ) && is_array( $seed['manifest'] ) ? $seed['manifest'] : array();
 	foreach ( (array) ( isset( $manifest['files'] ) ? $manifest['files'] : array() ) as $f ) {
-		if ( ! is_array( $f ) ) {
+		if ( ! is_array( $f ) || ( function_exists( 'sh_import_media_not_bundled' ) && sh_import_media_not_bundled( $f ) ) ) {
 			continue;
 		}
 		foreach ( array( $f['out'] ?? null, $f['poster'] ?? null, $f['still'] ?? null, $f['fallback']['file'] ?? null ) as $p ) {
