@@ -233,3 +233,107 @@ bash scripts/media/encode-1124.sh          # → scripts/media/zone5_1124.py · 
 | (A5)draw your artefact.png | a5-draw-your-artefact.png | 84,276 | png-template | 5.2 | d0c95ee07393 | PNG 1748×2481 (A5 @300dpi) |
 - ไม่ re-encode/ไม่แปลงอะไร (ไบต์เหมือนต้นฉบับ · sha256 ตรวจ) · STL 3 ไฟล์ ≈ 4.0MB และ PDF A 3.2MB เกิน 3MB แต่เกณฑ์ 3MB ใช้กับ WebM — ไฟล์ดาวน์โหลดคงไว้ตามที่ลูกค้าให้ (D68) · หอยสังข์ใช้ `phra-upagutta-enshrined-in-a-conch-shell.stl` (ตาม D68(6)) · **ไม่มี STL ของควาย** (D68(6) รู้แล้ว) · ไม่ได้เปิด PDF/STL ดูเนื้อหา (ตรวจหัวไฟล์ + จำนวน triangle ตรงขนาดไฟล์)
 - ชื่อ STL ใช้ทำข้อความ "Create your own ___ at life-size" (D68(6)) ได้จาก `src_name` ใน manifest
+
+---
+# media55 — PDF 28 ไฟล์ของหน้า 5.5 Teaching Package (2026-11-25 · D74)
+
+ต้นฉบับ (เจ้าของอนุญาตดาวน์โหลด · อ่านอย่างเดียว): `Unesco/media/src/2026-11-25/shared-histories/` (28 PDF ใน 7 โฟลเดอร์ · `5.4 Web text Shared Histories SEA.docx` ไม่ใช่งานนี้ · ข้าม) → ผล `Unesco/media/out/zone5-55/<กลุ่ม>/<ชื่อ>.pdf` (ไม่ commit · รวม TOT B) · manifest: เพิ่ม 28 entry `drive-1125/sh55/<กลุ่ม>/<ชื่อ>` ท้าย `content/media-manifest.json` (178 entry เดิมไม่เปลี่ยนไบต์ · ตรวจแล้ว) · out = ไบต์เดียวกับต้นฉบับ (sha256 ตรง) ยกเว้น 5 ไฟล์ที่ลดแล้ว (media55b ด้านล่าง · เจ้าของเลือก P-495)
+
+## วิธีรัน
+```bash
+bash scripts/media/encode-1125.sh     # → scripts/media/sh55_1125.py · FORCE=1 คัดลอกใหม่ · ต้องมี pdfinfo/pdfdetach (poppler)
+```
+รันซ้ำได้ผลเดิม (manifest `cmp` ตรงกัน · ไม่มี timestamp) · script `assert` ว่ารายการ PDF ใน src = รายการใน script (28) · หยุดถ้าไฟล์ใดไม่ใช่ `%PDF-` หรือพบ JavaScript/EmbeddedFile/Launch/OpenAction/AA/SubmitForm/RichMedia/Encrypt · ไม่เปิด/ไม่รัน/ไม่แก้ PDF
+
+## ฟิลด์ manifest (ต่อไฟล์)
+`kind:"download"` `category:"pdf"` `usage:"sh55-teaching-package"` `source:"drive-2026-11-25"` · `group` (`units` · `teachers-guide` · `translations/<ภาษา>` · `childrens-books`) · `role` (`unit` · `teacher-guide` · `intro-lesson` · `childrens-book`) · `unit` (1–4/null) · `title` · `lang` (`en` `id` `km` `th` `vi`) · `lang_name` · `src_name` (path ใน Drive ใต้ shared-histories) · `out` · `out_name` · `bytes` · `sha256` · `size_mb` (MB = 1,000,000 B ปัด 1 ตำแหน่ง) · `size_label` (`"PDF · 129.3 MB"` ไว้แสดงตรง ๆ) · `pages` · `page_size` · `format_detail` (`%PDF-1.x`) · `producer` · `security{}` (`javascript`/`embedded_files`/`launch`/`open_action`/`encrypted` = false ทุกไฟล์ · `acroform` · `uri_links` · `link_hosts` · `file_scheme_links`)
+admin เปลี่ยนไฟล์ (D74) → `size_label`/`pages` ต้องคำนวณใหม่จากไฟล์ที่อัปโหลด (wp-dev) — ค่าใน manifest คือของ seed เริ่มต้นเท่านั้น
+
+## ตาราง (วัดจาก ls/pdfinfo จริง · sha256 12 ตัวแรก · ชื่อเต็มใน manifest)
+| กลุ่ม | ชื่อใหม่ | ชื่อเดิม (ใต้ shared-histories) | ภาษา | bytes | MB | หน้า | sha256 |
+|---|---|---|---|---|---|---|---|
+| units | `unit-1-people-and-places-en.pdf` | 1. ABOUT and 3. UNITS/Unit 1_People and Places EN.pdf | en | 28,852,103 | 28.9 | 100 | 10026b24a929 ⚠ลดแล้ว |
+| units | `unit-2-early-centres-of-power-en.pdf` | 1. ABOUT and 3. UNITS/Unit 2_Early Centres of Power EN.pdf | en | 15,345,890 | 15.3 | 80 | f29d213e2ad7 ⚠ลดแล้ว |
+| units | `unit-3-rice-and-spice-en.pdf` | 1. ABOUT and 3. UNITS/Unit 3_Rice and Spice EN.pdf | en | 21,684,775 | 21.7 | 202 | e4d48bb3d88c ⚠ลดแล้ว |
+| units | `unit-4-envisioning-southeast-asia-en.pdf` | 1. ABOUT and 3. UNITS/Unit 4_Envisioning Southeast Asia EN.pdf | en | 17,772,929 | 17.8 | 198 | d2ef7e9a60cd ⚠ลดแล้ว |
+| teachers-guide | `intro-lesson-en.pdf` | 2. TEACHER_S GUIDE/Intro Lesson EN.pdf | en | 4,053,679 | 4.1 | 13 | a372d0dafc35 |
+| teachers-guide | `teacher-guide-en.pdf` | 2. TEACHER_S GUIDE/Teacher Guide EN.pdf | en | 8,416,535 | 8.4 | 84 | 87591e82d40c ⚠ลดแล้ว |
+| translations/indonesian | `teacher-guide-indonesian.pdf` | 4.1 Indonesia/Teacher Guide_Indonesian.pdf | id | 2,342,273 | 2.3 | 89 | 07995ce4e53a |
+| translations/indonesian | `unit-1-indonesian.pdf` | 4.1 Indonesia/Unit 1_Indonesian.pdf | id | 5,524,772 | 5.5 | 125 | 2d0a7f6b2091 |
+| translations/indonesian | `unit-2-indonesian.pdf` | 4.1 Indonesia/Unit 2_Indonesian.pdf | id | 1,841,607 | 1.8 | 81 | d166289d506b |
+| translations/indonesian | `unit-3-indonesian.pdf` | 4.1 Indonesia/Unit 3_Indonesian.pdf | id | 3,699,236 | 3.7 | 248 | d24640ea6cd5 |
+| translations/indonesian | `unit-4-indonesian.pdf` | 4.1 Indonesia/Unit 4_Indonesian.pdf | id | 3,478,014 | 3.5 | 279 | 28cef2900c34 |
+| translations/khmer | `teacher-guide-khmer.pdf` | 4.2 Khmer/Teacher Guide_Khmer.pdf | km | 1,861,217 | 1.9 | 95 | b34c8358ae19 |
+| translations/khmer | `unit-1-khmer.pdf` | 4.2 Khmer/Unit 1_Khmer.pdf | km | 7,887,625 | 7.9 | 114 | 141a7f8080f6 |
+| translations/khmer | `unit-2-khmer.pdf` | 4.2 Khmer/Unit 2_Khmer.pdf | km | 3,906,006 | 3.9 | 90 | 8fe2c9ae1763 |
+| translations/khmer | `unit-3-khmer.pdf` | 4.2 Khmer/Unit 3_Khmer.pdf | km | 6,183,486 | 6.2 | 241 | 7d8f8899f912 |
+| translations/khmer | `unit-4-khmer.pdf` | 4.2 Khmer/Unit 4_Khmer.pdf | km | 4,931,590 | 4.9 | 299 | 68afb20357be |
+| translations/thai | `teacher-guide-thai.pdf` | 4.3 Thai/Teacher Guide_Thai.pdf | th | 2,959,603 | 3.0 | 75 | 37c7aeee2ad1 |
+| translations/thai | `unit-1-thai.pdf` | 4.3 Thai/Unit 1_Thai.pdf | th | 7,517,394 | 7.5 | 137 | b8576b3c2b95 |
+| translations/thai | `unit-2-thai.pdf` | 4.3 Thai/Unit 2_Thai.pdf | th | 4,135,302 | 4.1 | 121 | cdb62439dcef |
+| translations/thai | `unit-3-thai.pdf` | 4.3 Thai/Unit 3_Thai.pdf | th | 6,720,671 | 6.7 | 284 | 805e6418c817 |
+| translations/thai | `unit-4-thai.pdf` | 4.3 Thai/Unit 4_Thai.pdf | th | 3,827,679 | 3.8 | 256 | eda59956d392 |
+| translations/vietnamese | `teacher-guide-vietnamese.pdf` | 4.4 Vietnamese/Teacher Guide_Vietnamese.pdf | vi | 2,487,028 | 2.5 | 67 | 242f688830ab |
+| translations/vietnamese | `unit-1-vietnamese.pdf` | 4.4 Vietnamese/Unit 1_Vietnamese.pdf | vi | 6,526,262 | 6.5 | 132 | e58fa695fad6 |
+| translations/vietnamese | `unit-2-vietnamese.pdf` | 4.4 Vietnamese/Unit 2_Vietnamese.pdf | vi | 6,130,671 | 6.1 | 95 | 2ae585ada892 |
+| translations/vietnamese | `unit-3-vietnamese.pdf` | 4.4 Vietnamese/Unit 3_Vietnamese.pdf | vi | 5,801,774 | 5.8 | 303 | cac4a6842d67 |
+| translations/vietnamese | `unit-4-vietnamese.pdf` | 4.4 Vietnamese/Unit 4_Vietnamese.pdf | vi | 4,868,550 | 4.9 | 280 | b8b554b700f9 |
+| childrens-books | `we-all-eat-rice-en.pdf` | 5. Children Books/5.1 We All Eat Rice EN.pdf | en | 72,583,974 | 72.6 | 18 | 35f36e61d712 |
+| childrens-books | `secret-of-spices-en.pdf` | 5. Children Books/5.2 Secret of Spices EN.pdf | en | 64,002,841 | 64.0 | 18 | 5e406bbd890e |
+
+## ผลตรวจความปลอดภัย (28/28 · ไม่แก้ไฟล์)
+- เป็น PDF จริง (magic `%PDF-`) ทั้ง 28 · ไม่เข้ารหัส · `pdfinfo -js` ว่างทั้งหมด · `pdfdetach -list` = 0 embedded files ทั้งหมด
+- สแกนไบต์ **นอก stream** + ใน ObjStm ที่ inflate ได้ (การสแกนทั้งไฟล์ตรง `/JS` `/AA` ปลอมใน data ของภาพ — ตรวจย้อนดูบริบทแล้วเป็นไบต์สุ่ม ไม่ใช่ dict): ไม่พบ `/JavaScript` `/JS` `/Launch` `/OpenAction` `/AA` `/EmbeddedFile(s)` `/SubmitForm` `/RichMedia` `/GoToR` `/XFA` `/Movie` `/Sound`
+- ที่พบ (ไม่อันตราย แต่ควรรู้ → P-497): ลิงก์ `http(s)` ในไฟล์แปล 4 ภาษา (8–424/ไฟล์) · `file:///C:/Users/User/Downloads/https…` ลิงก์เสียใน Unit 1 ของ 4 ภาษา (รวม 7) · `5.2 Secret of Spices` มี `/AcroForm` (ไม่มี JS)
+- ข้อจำกัด: เป็นการสแกนโครงสร้าง ไม่ใช่ antivirus · ไม่ได้เปิดดูเนื้อหาทุกหน้า
+
+## ข้อเสนอลดขนาด (ยังไม่แทนไฟล์จริง → P-495/P-496)
+ไม่มี ghostscript/qpdf/mutool ในเครื่อง (ไม่ติดตั้งเอง) → ทดลองด้วย macOS Quartz filter "Reduce File Size" ผ่าน Swift PDFKit (ภาพ ≤144ppi + JPEG q0.7) · scratch ถูกลบแล้ว
+| ไฟล์ | ก่อน (B) | หลัง (B) | ลด |
+|---|---|---|---|
+| Unit 3 EN (202 หน้า) | 129,312,661 | 21,684,775 | −83% |
+| Unit 2 EN | 54,062,591 | 15,345,890 | −72% |
+| Unit 1 EN | 42,838,744 | 28,852,103 | −33% |
+| Teacher Guide EN | 14,895,769 | 8,416,535 | −44% |
+| Unit 4 EN | 21,000,946 | 17,772,929 | −15% |
+| 5.1 We All Eat Rice | 72,583,974 | 71,198,418 | −2% (ภาพเต็มหน้า 150ppi Flate อยู่แล้ว) |
+| 5.2 Secret of Spices | 64,002,841 | 63,118,286 | −1% |
+- **ตรวจด้วยตา (Unit 3 EN · render 110dpi ก่อน/หลัง):** หน้า 1 (ปก) · หน้า 59 (ภาพอาหารเต็ม) → แยกไม่ออกที่ขนาดจอ · 202 หน้าเท่าเดิม · pdftotext 315,189 → 308,046 ตัวอักษร (หน้า 20 เหมือนกัน) · ภาพปก 417ppi → 101ppi (พิมพ์จะนุ่มลง) · **ไม่ได้ตรวจ** bookmark/tagged/ลิงก์ในไฟล์ที่ลดแล้ว · ตรวจด้วยตาเฉพาะ Unit 3 (ไฟล์อื่นวัดแต่ขนาด)
+- หนังสือเด็ก: ต้องเข้ารหัสภาพใหม่เป็น JPEG (ghostscript `DCTEncode`) — ประมาณจาก render 3 หน้า ≈ 12–16MB/เล่ม (ประมาณการ ไม่ใช่ไฟล์จริง)
+- Unit 3 EN + Unit 2 EN ลดได้มากด้วยเครื่องมือในเครื่อง · เลขทั้งหมดอยู่ใน P-495/P-496 ให้เจ้าของเลือก · **ไฟล์ใน `out/` ยังเป็นต้นฉบับ**
+
+## ข้อจำกัดที่เจอ
+- ไฟล์รวม 495MB (5 ไฟล์ใหญ่ = 73%) ไม่ใช่ WebM → เกณฑ์ 3MB ของ DOD C ใช้ไม่ได้ (ไฟล์ดาวน์โหลดคงตามลูกค้า เหมือนรอบ zone5 11-24) · โหลดไฟล์ 129MB ผ่านมือถือหนัก → P-495
+- basename ของ out ไม่ซ้ำกันทั้ง manifest (importer ใช้ `media:<basename>`) · ชื่อภาษา: `indonesian` `khmer` `thai` `vietnamese`
+- ไม่ได้ทดสอบเปิด PDF ในเบราว์เซอร์/ตัวอ่านจริงครบ 28 ไฟล์ (pdfinfo อ่านได้ทุกไฟล์ · pdftoppm render หน้าตัวอย่างได้)
+
+---
+# media55b — ลด PDF 5 ไฟล์ใหญ่ (2026-11-25 · เจ้าของเลือก P-495 "ลด 5 ไฟล์ใหญ่")
+ลด **เฉพาะ** Unit 1–4 EN + Teacher Guide EN ด้วย macOS Quartz filter "Reduce File Size" ผ่าน PDFKit (`scripts/media/pdf_reduce.swift` · ภาพ ≤144ppi · JPEG q0.7) → เขียนทับสำเนาใน `media/out/zone5-55/` · **ต้นฉบับใน `media/src` ไม่แตะ** · หนังสือเด็ก 2 เล่ม + ไฟล์แปล 4 ภาษา (20) + Intro Lesson = ไบต์ต้นฉบับ (sha256 ตรง) · รวม out 495.4MB → **325.3MB**
+manifest 5 entry: `bytes` `sha256` `size_mb` `size_label` ใหม่ · `src_bytes` `src_sha256` = ต้นฉบับ · `compressed_from{sha256,bytes,method,filter,decision}`
+
+| ไฟล์ | ก่อน (B / MB) | หลัง (B / MB) | ลด | หน้า | sha256 (12) หลัง |
+|---|---|---|---|---|---|
+| units/unit-1-people-and-places-en | 42,838,744 / 42.8 | 28,852,103 / 28.9 | −33% | 100 | 10026b24a929 |
+| units/unit-2-early-centres-of-power-en | 54,062,591 / 54.1 | 15,345,890 / 15.3 | −72% | 80 | f29d213e2ad7 |
+| units/unit-3-rice-and-spice-en | 129,312,661 / 129.3 | 21,684,775 / 21.7 | −83% | 202 | e4d48bb3d88c |
+| units/unit-4-envisioning-southeast-asia-en | 21,000,946 / 21.0 | 17,772,929 / 17.8 | −15% | 198 | d2ef7e9a60cd |
+| teachers-guide/teacher-guide-en | 14,895,769 / 14.9 | 8,416,535 / 8.4 | −44% | 84 | 87591e82d40c |
+| รวม 5 ไฟล์ | 262,110,711 | 92,072,232 | −65% | | |
+
+## วิธีรัน / ทำซ้ำ
+`bash scripts/media/encode-1125.sh` (ต้อง macOS swiftc + pdftotext) · script คอมไพล์ `pdf_reduce.swift`/`pdf_stats.swift` ลง tmp แล้วลด + ตรวจ (assert หยุดถ้าไม่ผ่าน ไม่เขียนทับ out)
+**Quartz ไม่ byte-deterministic** (สร้างซ้ำ 2 ครั้งต่างกัน ~60 ไบต์ที่ `/ModDate` + `/ID` · ขนาดเท่ากันทุกไบต์) → รันซ้ำ script **ไม่สร้างใหม่** ถ้า out ตรง manifest (`compressed_from.sha256` = sha ต้นฉบับ และ sha256 ของ out ตรง) ⇒ manifest เหมือนเดิมทุกไบต์ (ตรวจ `cmp` แล้ว) · `FORCE=1` สร้างใหม่ (sha จะเปลี่ยน แต่เนื้อหาภาพ/ข้อความเหมือนเดิม)
+
+## ตรวจ (ทุกไฟล์ · ทั้ง 5)
+- จำนวนหน้าเท่าเดิม (100/80/202/198/84) · assert ใน script
+- outline (bookmark) / link annotation / internal-link: ต้นฉบับ **มี 0 ทั้งหมด** (PDFKit + สแกนไบต์ `/Outlines` `/Annots` `/StructTreeRoot` = 0) → ไม่มีอะไรหายจากข้อนี้
+- ข้อความ: `pdftotext` หน้าแรก+หน้าสุดท้าย (normalize ช่องว่าง) เท่าต้นฉบับ (assert) · ทั้งเล่ม: ตัวอักษรไม่นับช่องว่างต่างกัน ≤0.05% และคำที่ต่างเป็นเรื่องการแยก token ของ pdftotext (จุดเดี่ยว `.`/`--`/ลำดับตัวอักษร) ไม่ใช่เนื้อหาหาย
+- ตรวจด้วยตา ~110dpi ต้นฉบับ vs ลด (คู่ซ้าย-ขวา) หน้าปก + ปกหลัง ครบทั้ง 5 ไฟล์ · หน้าใน: Unit 1 หน้า 50 (ภาพถ่ายหมู่บ้าน) · Teacher Guide หน้า 42 (ตาราง+ภาพ) → ดูไม่ออกว่าต่าง · PSNR (หน้าที่ดู): ปก 27.5–31.9 dB (ภาพปกใหญ่ JPEG q0.7) · ปกหลัง 32.8–41.3 · หน้าใน 30.7–∞ (Unit 3 หน้า 101 = 51.0 · Unit 4 หน้า 99 = 39.9) · หน้าในของ Unit 2/3/4 ตรวจด้วยตัวเลขเท่านั้น
+- ความปลอดภัย: สแกนซ้ำหลังลด (ใน script) ไม่พบ JS/Launch/OpenAction/Embedded
+
+## สิ่งที่หายไป/เปลี่ยน (รายงานตามจริง)
+- **`/PageLabels` หาย** (ต้นฉบับมี 1 ชุด: เลขหน้าที่โชว์ใน reader เช่น "48" ของ Lesson 3 → หลังลดจะเป็น 1..N ตามลำดับหน้า) · เลขหน้าที่พิมพ์บนหน้ากระดาษยังอยู่
+- XMP metadata ต่อวัตถุ (`/Metadata` 56–154 → 2) หาย · Producer = "macOS Quartz PDFContext" · วันที่แก้ไข = วันที่ลด
+- ภาพถูกแบ่งเป็นชิ้นเล็กหลายชิ้น (Teacher Guide: 14 → 449 ภาพ) · ภาพปก 417ppi → ~101ppi (พิมพ์จริงจะนุ่มลง) · ภาพลดเป็น JPEG q0.7 (สูญเสียคุณภาพถาวร ใช้เป็นต้นฉบับพิมพ์ไม่ได้ — ต้นฉบับอยู่ใน `media/src`)
+- ไฟล์ที่ลดแล้วไม่ใช่ไบต์เดียวกับ Drive → ถ้าลูกค้าส่งไฟล์ใหม่ ต้องรัน script ใหม่ (FORCE=1)
