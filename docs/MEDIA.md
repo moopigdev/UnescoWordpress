@@ -233,3 +233,27 @@ bash scripts/media/encode-1124.sh          # → scripts/media/zone5_1124.py · 
 | (A5)draw your artefact.png | a5-draw-your-artefact.png | 84,276 | png-template | 5.2 | d0c95ee07393 | PNG 1748×2481 (A5 @300dpi) |
 - ไม่ re-encode/ไม่แปลงอะไร (ไบต์เหมือนต้นฉบับ · sha256 ตรวจ) · STL 3 ไฟล์ ≈ 4.0MB และ PDF A 3.2MB เกิน 3MB แต่เกณฑ์ 3MB ใช้กับ WebM — ไฟล์ดาวน์โหลดคงไว้ตามที่ลูกค้าให้ (D68) · หอยสังข์ใช้ `phra-upagutta-enshrined-in-a-conch-shell.stl` (ตาม D68(6)) · **ไม่มี STL ของควาย** (D68(6) รู้แล้ว) · ไม่ได้เปิด PDF/STL ดูเนื้อหา (ตรวจหัวไฟล์ + จำนวน triangle ตรงขนาดไฟล์)
 - ชื่อ STL ใช้ทำข้อความ "Create your own ___ at life-size" (D68(6)) ได้จาก `src_name` ใน manifest
+
+---
+# media1125 — Dragon-shaped incense tray WebM ใหม่ (2026-11-25 · D75)
+
+ต้นฉบับ (เจ้าของอนุญาตดาวน์โหลด · อ่านอย่างเดียว): `Unesco/media/src/2026-11-25/dragon/Dragon-Shaped Mother-of-Pearl Inlaid Incense Tray.webm` → ผล `Unesco/media/out/objects-1125/dragon/` (ไม่ commit) · manifest: เพิ่ม 1 entry `drive-1125/dragon/…` ท้ายไฟล์ (178 entry เดิมไม่เปลี่ยนไบต์ · `git diff` = +46 บรรทัดล้วน)
+
+```bash
+bash scripts/media/encode-1125.sh     # → scripts/media/dragon_1125.py · FORCE=1 ทำใหม่ · รันซ้ำแล้ว manifest `cmp` ตรงกัน
+```
+
+| | ก่อน (`drive-1117/Dragon/Dragon-shaped incense tray.webm`) | ใหม่ |
+|---|---|---|
+| alpha | ❌ ทึบ (alpha_min 255) | **✅ มี** (alpha_min 0 · src = out · tag `alpha_mode=1`) |
+| ขนาดภาพ | 1440×810 | 1440×810 |
+| fps (container) / เฟรมจริง | 1.667 / 10 เฟรม | 20 / 11 เฟรม (stepped · ~1.82 เฟรม/s) |
+| ความยาว | 6.0 s | 6.05 s |
+| bytes | 148,717 | 220,071 (copy ไม่ re-encode · ≤3MB · ไม่มีเสียง) |
+| out | `objects-1117/dragon/dragon-shaped-incense-tray.webm` | `objects-1125/dragon/dragon-shaped-incense-tray-1125.webm` |
+| fallback | poster-only | **`…-1125.hevc.mov` 739,857 B** (HEVC-alpha hvc1 · 1440×810 · 10fps · 6.1s · ffprobe ยืนยัน codec/tag/duration) · poster 26,824 B |
+
+- **การผูก:** entry ใหม่ `object_slug: dragon-shaped-mother-of-pearl-inlaid-incense-tray` + `replaces_key: drive-1117/Dragon/Dragon-shaped incense tray.webm` + `trail_slug: dragon` (ไม่ลบ entry เดิม) — ใช้ `object_slug` เหมือน Buffalo เพราะ **Dragon เป็น trail หลักของวัตถุ** (seed `hero_video_src = Dragon/Dragon-shaped incense tray.webm`) → `sh_import_object_hero_entry()` คืน entry ใหม่เป็น hero ระดับวัตถุ = ของ Dragon ถูกต้อง (ต่างจาก Sulang ที่ trail ใหม่ไม่ใช่ trail หลักจึงต้อง `object_slug: null`)
+- **Seashell ไม่ถูกแตะ:** seed `hero_video_by_trail.seashell = Seashell/Dragon-shaped.webm` (ไฟล์แยก · manifest `drive-1117/Seashell/Dragon-shaped.webm` → `objects-1117/seashell/dragon-shaped.webm` คงเดิมไบต์) · ⚠️ wp-dev ตรวจว่าตัว refresh/หน้า detail ของ trail Seashell อ่านจาก per-trail key นี้ ไม่ตกไป hero ระดับวัตถุ (ตัว refresh ที่ใช้ `object_slug` ต้องแทนเฉพาะ trail dragon/ค่าระดับวัตถุ)
+- ⚠️ ไฟล์ใหม่เป็น alpha จริง (ของเดิมทึบ) → หน้าที่แสดงต้องใช้ `<source hevc.mov>` ก่อน `<source webm>` + poster (วิธีเดียวกับ Makara/Sulang) · poster ดูด้วยตาแล้ว: มังกรประดับมุก + เส้นร่างมือจุดธูป
+- ยังไม่ได้เล่นใน Safari/iOS จริง (ffprobe ไม่แสดง alpha layer ของ HEVC)
