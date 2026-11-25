@@ -682,7 +682,8 @@ html:not(.sh-js) .sh-hb__viewport {
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.sh-cg__card {
+	.sh-cg__card,
+	.sh-hb__items {
 		transition: none;
 	}
 }
