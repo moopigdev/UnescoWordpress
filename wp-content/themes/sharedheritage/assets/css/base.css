@@ -424,7 +424,7 @@ button {
 	align-items: baseline;
 	gap: 6px;
 	font: var(--sh-type-footer-support);
-	color: var(--sh-color-footer-support);
+	color: #EC7966;
 	white-space: nowrap;
 	visibility: hidden;
 }
@@ -434,6 +434,7 @@ button {
 }
 
 .sh-visitors__num {
+	color: #EC7966;
 	font-weight: var(--sh-fw-komet-bold);
 	font-variant-numeric: tabular-nums;
 }
