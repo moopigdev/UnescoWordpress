@@ -835,6 +835,9 @@ page title = ชื่อ zone 4 "Animal Trails: Reflections & Interpretation"
 | `sh_logo_unesco_footer` | `image` → integer | — (0 = SVG ของ theme) | `3339:5249` SVG 283.1×60 (WP ไม่รับอัปโหลด SVG → theme `assets/img/common/unesco-footer-logo.svg`) | 0 | footer ทุกหน้า | ✔ |
 | `sh_logo_temasek` | `image` → integer | ✔ | `3339:5256` `8bffcba6….png` 3886×1124 → 416×120 | | footer ทุกหน้า | ✔ |
 | `sh_footer_support_text` | `text` → string (default "With the Support of") | ✔ | `3339:5255` | "With the Support of" | footer ทุกหน้า | ✔ |
+| `sh_counter_show` | `true_false` → boolean (default true) | — | D77 (ไม่มีใน Figma) | true | หน้าแรก ตัวนับผู้เข้าชม (ซ่อนได้) | ✔ |
+| `sh_counter_label` | `text` → string (default "Visitors") | — | D77 | "Visitors" | หน้าแรก ตัวนับ (ว่าง = แสดงแต่ตัวเลข) | ✔ |
+| `sh_counter_offset` | `number` → integer (default 0) | — | D77 | 0 | หน้าแรก ตัวนับ = จำนวนจริง + offset · จำนวนจริงเก็บใน option `sh_visit_count` (ไม่ใช่ฟิลด์ · แก้ผ่าน REST settings ไม่ได้ · เพิ่มด้วย `POST /sh/v1/visit` เท่านั้น) | ✔ |
 **เมนู** = เมนู WP (Appearance › Menus) ไม่ใช่ฟิลด์: `Primary` (seed `nav_primary` **6 รายการ** · ผูก location `primary`) · `Utility` (seed `nav_utility` 6 · ผูก location `utility` เมื่อ theme register · ไม่แสดงตั้งแต่ D47) · "Main Page" → หน้าแรก · **"About the Project" (D47) = custom link `site.json nav_primary_links` URL · "Open link in a new tab" (target `_blank`) · Link Relationship `noopener noreferrer`** — URL แก้ที่เมนู (ไม่มี option `sh_about_url` แยก · ที่เดียวกันกับเมนูอื่น) · header ใส่ `rel="noopener noreferrer"` + aria-label "(opens in a new tab)" ให้ทุกรายการที่เปิด new tab เอง · ที่เหลือ custom link `#` (ปลายทางยังไม่กำหนด P-211)
 **โลโก้ UNESCO (SVG)** = asset ของ theme (WP ไม่อนุญาตอัปโหลด SVG · เปิดต้องมี D เพราะเป็นชั้นพิเศษ upload) · footer (D47) ใช้ `assets/img/common/unesco-footer-logo.svg` เมื่อ `sh_logo_unesco_footer` = 0 (admin แทนด้วยภาพ PNG ได้)
 

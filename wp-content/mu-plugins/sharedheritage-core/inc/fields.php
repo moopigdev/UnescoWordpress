@@ -714,6 +714,9 @@ function sh_core_field_groups(): array {
 				$img( 'sh_logo_unesco_footer', 'Footer logo: UNESCO (283×60)', 'Bottom of every page. 0 = the UNESCO logo built into the theme (SVG).' ),
 				$img( 'sh_logo_temasek', 'Footer logo: Temasek Foundation (208×60)', 'Bottom of every page.' ),
 				sh_f( 'sh_footer_support_text', 'text', 'Footer: text above the Temasek logo', array( 'default' => 'With the Support of' ) ),
+				sh_f( 'sh_counter_show', 'true_false', 'Visitor counter: show on the home page', array( 'default' => true, 'ui' => 1 ) ),
+				sh_f( 'sh_counter_label', 'text', 'Visitor counter: label', array( 'default' => 'Visitors' ) ),
+				sh_f( 'sh_counter_offset', 'number', 'Visitor counter: starting offset (added to the real count)', array( 'default' => 0 ) ),
 			),
 		),
 	);

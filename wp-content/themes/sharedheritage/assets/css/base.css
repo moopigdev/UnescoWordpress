@@ -416,6 +416,36 @@ button {
 	object-fit: contain;
 }
 
+/* Visitor counter (D77 · home only): right end of the row, bottom-aligned with the logos. Hidden until JS has the number. */
+.sh-visitors {
+	margin: 0;
+	margin-inline-start: auto;
+	display: flex;
+	align-items: baseline;
+	gap: 6px;
+	font: var(--sh-type-footer-support);
+	color: var(--sh-color-footer-support);
+	white-space: nowrap;
+	visibility: hidden;
+}
+
+.sh-visitors.is-ready {
+	visibility: visible;
+}
+
+.sh-visitors__num {
+	font-weight: var(--sh-fw-komet-bold);
+	font-variant-numeric: tabular-nums;
+}
+
+/* Tablet 768–1023: logos (padding-left 23.8%) + counter do not fit one line → counter wraps to its own line, right end. */
+@media (min-width: 768px) and (max-width: 1023px) {
+	.sh-footer__row {
+		flex-wrap: wrap;
+		row-gap: 10px;
+	}
+}
+
 /* Phones (no Figma frame · §9.1 [P]): logos stacked and centred, gap 30 (D65 amended). */
 @media (max-width: 767px) {
 	.sh-footer__row {
@@ -423,5 +453,9 @@ button {
 		align-items: center;
 		gap: var(--sh-footer-gap-stacked);
 		padding-inline-start: 0;
+	}
+
+	.sh-visitors {
+		margin-inline-start: 0;
 	}
 }

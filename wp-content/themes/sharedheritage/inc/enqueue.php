@@ -108,6 +108,10 @@ function sh_enqueue_assets(): void {
 	sh_enqueue_asset( 'sh-tokens', 'assets/css/tokens.css' );
 	$css_deps = sh_enqueue_asset( 'sh-base', 'assets/css/base.css', array( 'sh-tokens' ) ) ? array( 'sh-base' ) : array( 'sh-tokens' );
 	$js_deps  = sh_enqueue_asset( 'sh-base', 'assets/js/base.js' ) ? array( 'sh-base' ) : array();
+	if ( wp_script_is( 'sh-base', 'enqueued' ) ) {
+		// D77 visitor counter: REST route read by base.js (static JSON, so a cached page is the same for everyone).
+		wp_add_inline_script( 'sh-base', 'window.shVisit=' . wp_json_encode( array( 'url' => esc_url_raw( rest_url( 'sh/v1/visit' ) ) ) ) . ';', 'before' );
+	}
 
 	$slug = sh_current_asset_slug();
 	if ( '' === $slug || 'tokens' === $slug || 'base' === $slug ) {

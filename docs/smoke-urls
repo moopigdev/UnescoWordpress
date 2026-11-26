@@ -119,3 +119,5 @@
 # sh55p (D76): page 5.5 Understanding Shared Histories · its parent page 5.4 Learning Cards · Zone 5 (History banner → 5.5)
 /understanding-shared-histories/
 /shared-histories/
+# counter (D77): visitor counter REST read
+/wp-json/sh/v1/visit
