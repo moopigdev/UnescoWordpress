@@ -136,6 +136,8 @@
 	overflow-wrap: break-word;
 }
 
+.sh-index__item + .sh-index__item { margin-top: 12px; } /* space between bibliography entries · all widths */
+
 .sh-index__link {
 	color: inherit;                 /* Figma keeps #212529 */
 	font-weight: var(--sh-fw-komet-bold);
