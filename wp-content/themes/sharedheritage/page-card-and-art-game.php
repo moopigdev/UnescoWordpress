@@ -13,6 +13,7 @@ get_header();
 $sh_id   = (int) get_queried_object_id();
 $sh_hero = sh_p1124_img( $sh_id, 'sh_cg_hero', array( 'class' => 'sh-cg__hero-img', 'loading' => 'eager', 'fetchpriority' => 'high', 'sizes' => '(min-width: 1168px) 1120px, 100vw' ) );
 $sh_body = sh_p1124_body( $sh_id );
+$sh_h1   = trim( (string) get_post_meta( $sh_id, 'sh_cg_h1', true ) );
 $sh_back = sh_p1124_file_url( $sh_id, 'sh_cg_card_back' );
 $sh_a5   = sh_p1124_file_url( $sh_id, 'sh_cg_template_a5' );
 $sh_btn  = trim( (string) get_post_meta( $sh_id, 'sh_cg_download_label', true ) );
@@ -55,7 +56,7 @@ $sh_data = array(
 		<div class="sh-cg__hero"><?php echo $sh_hero; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core escapes. ?></div>
 	<?php endif; ?>
 	<div class="sh-cg__text">
-		<h1 class="sh-p1124__title"><?php echo esc_html( get_the_title( $sh_id ) ); ?></h1>
+		<h1 class="sh-p1124__title"><?php echo esc_html( '' !== $sh_h1 ? $sh_h1 : get_the_title( $sh_id ) ); ?></h1>
 		<?php if ( '' !== $sh_body ) : ?>
 			<div class="sh-p1124__copy"><?php echo wp_kses_post( $sh_body ); ?></div>
 		<?php endif; ?>
