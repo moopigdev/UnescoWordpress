@@ -438,6 +438,14 @@ button {
 	font-variant-numeric: tabular-nums;
 }
 
+/* Tablet 768–1023: logos (padding-left 23.8%) + counter do not fit one line → counter wraps to its own line, right end. */
+@media (min-width: 768px) and (max-width: 1023px) {
+	.sh-footer__row {
+		flex-wrap: wrap;
+		row-gap: 10px;
+	}
+}
+
 /* Phones (no Figma frame · §9.1 [P]): logos stacked and centred, gap 30 (D65 amended). */
 @media (max-width: 767px) {
 	.sh-footer__row {
