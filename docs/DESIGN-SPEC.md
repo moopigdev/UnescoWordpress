@@ -1769,6 +1769,8 @@ Figma `3339:5227` (Desktop - 1634): `3339:5267` "Your animal guide is..." **30px
 **สำเนาในหน้า Final `670:860` (Section 3):** `3521:5367` (ใหม่ · แทน `3507:1121`) = 42 node ตรงกับ `3509:2932` ทุกตัว (ชนิด/ชื่อ/ข้อความ/ขนาด/fill) → ไม่มีข้อขัดกัน · ใช้ `3509:2932` เป็นอ้างอิงตาม D70
 
 ### 12.2 Garuda sculpture detail — layout ใหม่ "ภาพนิ่งบนสุด · animation ใต้ภาพนิ่ง" (D70-2) — Figma `3521:5219` **Desktop - 1646** (1440×2430) · section ใหม่ `3521:5310` "แก้ไขใหม่" ใน page `998:952` · วัตถุเดียว = `garuda-sculptures` (เดิม `1153:1244` Desktop - 1544 · ยังอยู่ใน Figma · seed `content/seed/d70-1125.json` → `objects_patch[0]`) · **หน้า detail อื่นทุกหน้าไม่เปลี่ยน**
+
+D79: reverted — Garuda uses the default layout; photo_top stays available in admin.
 | # | ส่วน | node · [x,y w×h] (เทียบเฟรม 1440) | ค่า |
 |---|---|---|---|
 | 0 | Header #1 / #02 | `3521:5289` [0,0 1440×86] · `3521:5288` [0,86 1440×64] | เหมือน detail อื่น (§9.1) · เนื้อหาเริ่ม y=150 |

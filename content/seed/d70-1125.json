@@ -10,7 +10,8 @@
  "objects_patch": [
   {
    "slug": "garuda-sculptures",
-   "detail_layout": "photo_top",
+   "detail_layout": "default",
+   "detail_layout_d79_note": "D79 2026-11-26: back to default",
    "detail_layout_values": [
     "default",
     "photo_top"
@@ -180,7 +181,7 @@
     "P-453"
    ],
    "fields": {
-    "detail_layout": "photo_top",
+    "detail_layout": "default",
     "sh_detail_top_image": "top_image_ref"
    }
   }
