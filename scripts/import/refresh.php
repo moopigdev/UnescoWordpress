@@ -28,6 +28,7 @@
  * Steps 2026-11-25-d74 / 2026-11-25-d75 (refresh-2026-11-25-sh55.php · sh55): see that file (5.4 title · Zone 5 card 4 · Dragon incense tray hero — only while the importer's value, else kept_admin).
  * Step 2026-11-26-sh55 (refresh-2026-11-26-sh55.php · sh55p · D76): page 5.5 + 24 PDFs + Zone 5 History banner → 5.5 (only while it is /shared-histories/, else kept_admin).
  * Step 2026-11-26-text (refresh-2026-11-26-text.php · text5152 · D78): pages 5.1 / 5.2 real text + 5.2 heading — only while the importer's Lorem / empty heading, else kept_admin.
+ * Step 2026-11-26-garuda (refresh-2026-11-26-garuda.php · garuda79 · D79): Garuda detail sh_detail_layout photo_top → default — only while it is photo_top, else kept_admin.
  * Re-run a step on purpose: SH_IMPORT_REFRESH=<id>[,<id>] (or "all").
  *
  * @package sharedheritage-core
@@ -46,6 +47,7 @@ require_once __DIR__ . '/refresh-2026-11-25.php'; // 2026-11-25 round (core1125 
 require_once __DIR__ . '/refresh-2026-11-25-sh55.php'; // 2026-11-25 round (sh55 · D74(1)(10) · D75): page 5.4 title · Zone 5 card 4 · Dragon incense tray hero.
 require_once __DIR__ . '/refresh-2026-11-26-sh55.php'; // 2026-11-26 round (sh55p · D76): page 5.5 Understanding Shared Histories + 24 PDFs + Zone 5 History banner.
 require_once __DIR__ . '/refresh-2026-11-26-text.php'; // 2026-11-26 round (text5152 · D78): pages 5.1 / 5.2 real text instead of Lorem + 5.2 on-page heading.
+require_once __DIR__ . '/refresh-2026-11-26-garuda.php'; // 2026-11-26 round (garuda79 · D79): Garuda detail layout photo_top → default.
 // slides.php (zone4slides-1118 · D62) is loaded by import.php: sh_import_refresh_steps_slides() · sh_import_refresh_slides().
 
 /**
@@ -67,7 +69,7 @@ function sh_import_refresh_steps(): array {
 		'2026-11-11-timeline-images' => 'timeline_item sh_thumbnail cards 5/7 (only while still the old imported file) · sh_below_image from seed below_ref (only where empty)',
 		// timeline-swap 2026-11-11 (D45): cards 1·7·9 swap the image on the line (+ mini-map) and the one under the line.
 		'2026-11-11-timeline-swap'   => 'timeline_item cards 1·7·9 on/under the line swapped (only while every field is still the imported image of that card)',
-	) + sh_import_refresh_steps_2026_11_17() + sh_import_refresh_steps_2026_11_18() + sh_import_refresh_steps_slides() + sh_import_refresh_steps_2026_11_19() + sh_import_refresh_steps_pages_1124() + sh_import_refresh_steps_2026_11_24() + sh_import_refresh_steps_2026_11_25() + sh_import_refresh_steps_2026_11_25_howbig() + sh_import_refresh_steps_sh55() + sh_import_refresh_steps_sh55_pv() + sh_import_refresh_steps_text_1126();
+	) + sh_import_refresh_steps_2026_11_17() + sh_import_refresh_steps_2026_11_18() + sh_import_refresh_steps_slides() + sh_import_refresh_steps_2026_11_19() + sh_import_refresh_steps_pages_1124() + sh_import_refresh_steps_2026_11_24() + sh_import_refresh_steps_2026_11_25() + sh_import_refresh_steps_2026_11_25_howbig() + sh_import_refresh_steps_sh55() + sh_import_refresh_steps_sh55_pv() + sh_import_refresh_steps_text_1126() + sh_import_refresh_steps_garuda_1126();
 }
 
 /**
@@ -551,6 +553,15 @@ function sh_import_refresh( array $seed, array $map, array $manifest, array $obj
 				$done[ $step ] = gmdate( 'c' );
 			} else {
 				unset( $done[ $step ] ); // A page is missing: try again on the next import.
+			}
+			continue;
+		}
+		if ( array_key_exists( $step, sh_import_refresh_steps_garuda_1126() ) ) {
+			$ran[] = $step;
+			if ( sh_import_refresh_garuda_1126( $step ) ) {
+				$done[ $step ] = gmdate( 'c' );
+			} else {
+				unset( $done[ $step ] ); // The object is missing: try again on the next import.
 			}
 			continue;
 		}
