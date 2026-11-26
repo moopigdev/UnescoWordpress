@@ -200,7 +200,7 @@ html:has(body.sh55-page) { scroll-padding-top: 88px; }
 	.sh55-h2 { font-size: 36px; line-height: 45px; }
 }
 
-.sh55-text { max-width: 739px; font: var(--sh-fw-komet-regular) 16px/24px var(--sh-font-komet); color: var(--sh-color-black); }
+.sh55-text { max-width: none; font: var(--sh-fw-komet-regular) 16px/24px var(--sh-font-komet); color: var(--sh-color-black); }
 .sh55-text > :first-child { margin-top: 0; }
 .sh55-text p { margin: 0; }
 .sh55-text p + p { margin-top: 22px; }
@@ -237,7 +237,7 @@ html:has(body.sh55-page) { scroll-padding-top: 88px; }
 .sh55-list li { position: relative; padding-left: 20px; margin-top: 12px; }
 .sh55-list li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 8px; height: 8px; border-radius: 50%; background: var(--sh55-teal); }
 
-.sh55-quote { max-width: 739px; margin: 30px 0; padding: 8px 0 8px 28px; border-left: 6px solid var(--sh-color-zone-5); }
+.sh55-quote { max-width: none; margin: 30px 0; padding: 8px 0 8px 28px; border-left: 6px solid var(--sh-color-zone-5); }
 .sh55-quote blockquote { margin: 0; }
 .sh55-quote p { margin: 0; font: var(--sh-fw-komet-regular) 22px/30px var(--sh-font-komet); text-align: left; }
 .sh55-quote figcaption { margin-top: 12px; font: var(--sh-fw-komet-regular) 16px/22px var(--sh-font-komet); color: var(--sh-color-neutral-600); }
@@ -478,7 +478,7 @@ a.sh55-part__card:focus-visible .sh55-cbar { background: var(--sh55-teal); }
 	.sh55-why { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-.sh55-steps { max-width: 739px; margin: 0; padding: 0; list-style: none; counter-reset: sh55-step; }
+.sh55-steps { max-width: none; margin: 0; padding: 0; list-style: none; counter-reset: sh55-step; }
 
 .sh55-step {
 	position: relative;
@@ -604,7 +604,7 @@ a.sh55-part__card:focus-visible .sh55-cbar { background: var(--sh55-teal); }
 .sh55-book__body .sh55-h3 { margin: 0; }
 .sh55-book__body .sh55-h4 { margin: 0; }
 .sh55-book__body .sh55-actions { width: 100%; margin-top: 8px; }
-.sh55-book__desc { max-width: 739px; margin: 0; font: var(--sh-fw-komet-regular) 18px/22px var(--sh-font-komet); }
+.sh55-book__desc { max-width: none; margin: 0; font: var(--sh-fw-komet-regular) 18px/22px var(--sh-font-komet); }
 .sh55-book__note { margin: 0; font: var(--sh-fw-komet-regular) 16px/22px var(--sh-font-komet); }
 
 @media (min-width: 768px) {
