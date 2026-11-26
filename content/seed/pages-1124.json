@@ -1482,7 +1482,6 @@
     "n": 4,
     "node": "3509:2127",
     "figma_name": "Cover4",
-    "target": null,
     "target": "shared-histories",
     "target_frame": "3509:2170",
     "note": "D68-3 เดิม: ยังไม่ลิงก์ (target=null) → D74(1) 2026-11-25: การ์ด 4 ลิงก์หน้าโปสการ์ด 5.4 (ชื่อหน้า D74(12) = Learning Cards · slug shared-histories · URL เดิมคงไว้) · sh_page_card_4_link · soon:false"
@@ -1521,12 +1520,23 @@
    },
    "title": {
     "node": "3509:2148",
-    "text": "Museum Passport"
+    "text": "Museum Passport",
+    "text_before_d78": "Museum Passport"
    },
    "body": {
     "node": "3509:2149",
-    "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
-    "placeholder": "Lorem Ipsum (D68-8) · admin แก้ได้"
+    "text": "Bring your virtual journey to life by visiting any of the 10 participating museums in person and pick up your complimentary Along Animal Trails Museum Passport.\n\nAs you explore the galleries, use your passport to track down the real-life artefacts featured in our virtual exhibition and collect stamps along the way. You can follow a specific animal trail across borders and complete your journey to unlock limited-edition gifts from our museum curators.",
+    "html": "<p>Bring your virtual journey to life by visiting any of the 10 participating museums in person and pick up your complimentary <em class=\"sh-sc\">Along Animal Trails</em> Museum Passport.</p><p>As you explore the galleries, use your passport to track down the real-life artefacts featured in our virtual exhibition and collect stamps along the way. You can follow a specific animal trail across borders and complete your journey to unlock limited-edition gifts from our museum curators.</p>",
+    "runs": [
+     {
+      "start": 124,
+      "end": 143,
+      "text": "Along Animal Trails",
+      "style": "italic + small-caps (Komet Regular SC Italic)"
+     }
+    ],
+    "text_before_d78": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
+    "d78_note": "D78 2026-11-26: ข้อความจริงจาก Figma (GET /nodes 3509:2141,3509:2206) · text = ตรงตัวอักษร ย่อหน้าคั่น \\n\\n · html = <p> ต่อย่อหน้า + <em class=\"sh-sc\"> ครอบ run ที่เป็น Regular SC Italic · runs = ตำแหน่ง · importer ต้องใช้ html (ปัจจุบัน $para() esc_html ข้อความเดียว) · text_before_d78 = Lorem เดิม (ไว้ให้ refresh จับว่ายังเป็นของ importer)"
    },
    "cover_slot": {
     "node": "3509:2151",
@@ -1693,12 +1703,35 @@
    },
    "title": {
     "node": "3509:2213",
-    "text": "Card-and-Art Game"
+    "text": "Maker of Myth: A New Shared Heritage",
+    "text_before_d78": "Card-and-Art Game"
    },
    "body": {
     "node": "3509:2214",
-    "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
-    "placeholder": "Lorem Ipsum (D68-8) · admin แก้ได้"
+    "text": "This hands-on drawing game asks visitors both virtually and physically to become creators of a new kind of heritage.\n\nAt \"The Creator's Loom,\" each player draws three cards from three colour-coded decks. The first is an animal motif (The Spirit), taken from 17 trails -- from the soaring Garuda and the sacred Naga to the gentle deer and the timeless turtle. The second is an object type (The Form), drawn from real museum collections, such as ceramics, textiles, a kris, a shadow puppet or a palm-leaf manuscript. The third is a purpose of use (The Soul), which points to the human story behind an object, from daily life and ritual to trade, statecraft or protection from evil.\n\nUsing these three prompts, players sketch a brand-new hybrid artifact on an A5 canvas sheet and give it a name. They also write a message of peace to people from other countries. They then pin their creation to the Shared Roots Exhibition Wall and claim a limited-edition reward at the front desk.\n\nAs the cards come together, visitors see how cultures across the region have long borrowed from and inspired one another, and they get to add their own story to that shared heritage.",
+    "html": "<p>This hands-on drawing game asks visitors both virtually and physically to become creators of a new kind of heritage.</p><p>At \"The Creator's Loom,\" each player draws three cards from three colour-coded decks. The first is an animal motif (<em class=\"sh-sc\">The Spirit</em>), taken from 17 trails -- from the soaring Garuda and the sacred Naga to the gentle deer and the timeless turtle. The second is an object type (<em class=\"sh-sc\">The Form</em>), drawn from real museum collections, such as ceramics, textiles, a kris, a shadow puppet or a palm-leaf manuscript. The third is a purpose of use (<em class=\"sh-sc\">The Soul</em>), which points to the human story behind an object, from daily life and ritual to trade, statecraft or protection from evil.</p><p>Using these three prompts, players sketch a brand-new hybrid artifact on an A5 canvas sheet and give it a name. They also write a message of peace to people from other countries. They then pin their creation to the Shared Roots Exhibition Wall and claim a limited-edition reward at the front desk.</p><p>As the cards come together, visitors see how cultures across the region have long borrowed from and inspired one another, and they get to add their own story to that shared heritage.</p>",
+    "runs": [
+     {
+      "start": 234,
+      "end": 244,
+      "text": "The Spirit",
+      "style": "italic + small-caps (Komet Regular SC Italic)"
+     },
+     {
+      "start": 389,
+      "end": 397,
+      "text": "The Form",
+      "style": "italic + small-caps (Komet Regular SC Italic)"
+     },
+     {
+      "start": 546,
+      "end": 554,
+      "text": "The Soul",
+      "style": "italic + small-caps (Komet Regular SC Italic)"
+     }
+    ],
+    "text_before_d78": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
+    "d78_note": "D78 2026-11-26: ข้อความจริงจาก Figma (GET /nodes 3509:2141,3509:2206) · text = ตรงตัวอักษร ย่อหน้าคั่น \\n\\n · html = <p> ต่อย่อหน้า + <em class=\"sh-sc\"> ครอบ run ที่เป็น Regular SC Italic · runs = ตำแหน่ง · importer ต้องใช้ html (ปัจจุบัน $para() esc_html ข้อความเดียว) · text_before_d78 = Lorem เดิม (ไว้ให้ refresh จับว่ายังเป็นของ importer)"
    },
    "hidden_in_figma": {
     "node": "3509:2215",
