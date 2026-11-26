@@ -183,8 +183,8 @@ if [ "$IMPORT" != 0 ]; then
           .*|*/.*|*..*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
           zone5-55/*/*/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
           zone5-55/?*/?*/?*|zone5-55/?*/?*) ;;   # PDF หน้า 5.5 (D76): zone5-55/<group>/<file> · zone5-55/translations/<lang>/<file> (ชุดที่ใช้ = manifest drive-1125/sh55/*)
-          objects-1117/*/*/*|intro-1117/*/*/*|objects-1124/*/*/*|objects-1125/*/*/*|zone5/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
-          objects-1117/?*/?*|intro-1117/?*/?*|objects-1124/?*/?*|objects-1125/?*/?*|zone5/?*) ;;   # objects-1125/<trail>/<file> = D75 (sh55)
+          objects-1117/*/*/*|intro-1117/*/*/*|objects-1124/*/*/*|objects-1125/*/*/*|trails-1126/*/*/*|zone5/*/*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
+          objects-1117/?*/?*|intro-1117/?*/?*|objects-1124/?*/?*|objects-1125/?*/?*|trails-1126/?*/?*|zone5/?*) ;;   # objects-1125/<trail>/<file> = D75 (sh55) · trails-1126/<trail>/<file> = D80 (วิดีโอหน้า trail)
           */*) sh_die "ชื่อไฟล์ไม่ปลอดภัย: $f" ;;
         esac
         [ -f "$MEDIA/$f" ] || sh_die "ไม่พบ $MEDIA/$f"
