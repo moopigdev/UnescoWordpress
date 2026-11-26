@@ -9,6 +9,7 @@
 		return;
 	}
 	var links = Array.prototype.slice.call( menu.querySelectorAll( '.sh55-menu__link' ) );
+	var list = menu.firstElementChild; // .sh55-menu__list — the horizontally scrolling strip
 	var reduce = window.matchMedia && window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches;
 
 	function setActive( id ) {
@@ -18,7 +19,9 @@
 			if ( on ) {
 				a.setAttribute( 'aria-current', 'location' );
 				if ( menu.scrollWidth > menu.clientWidth || menu.firstElementChild.scrollWidth > menu.firstElementChild.clientWidth ) {
-					a.scrollIntoView( { inline: 'center', block: 'nearest', behavior: reduce ? 'auto' : 'smooth' } );
+					// scroll ONLY the menu strip sideways — scrollIntoView() also moves the document and fights the reader's own scroll (mobile bounce / stuck)
+					var rl = list.getBoundingClientRect(), ra = a.getBoundingClientRect();
+					list.scrollTo( { left: list.scrollLeft + ra.left - rl.left - ( list.clientWidth - ra.width ) / 2, behavior: reduce ? 'auto' : 'smooth' } );
 				}
 			} else {
 				a.removeAttribute( 'aria-current' );
