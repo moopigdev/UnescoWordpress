@@ -142,6 +142,7 @@ function sh_p1124_field_groups(): array {
 
 	// 5.2 Card-and-Art Game.
 	$cg = array(
+		$text( 'sh_cg_h1', 'Heading on the page (H1)', 'D78: shown above the text instead of the page title. Empty = the page title.' ),
 		$img( 'sh_cg_hero', 'Banner (1120×499)' ),
 		$img( 'sh_cg_card_back', 'Card back (172×250)' ),
 		$img( 'sh_cg_template_a5', 'Template "Draw your artefact" (A5 · 1748×2481 PNG)', 'Shown under the button and used to build the A4 download. Keep the three boxes where they are (see DESIGN-SPEC §11.9).' ),

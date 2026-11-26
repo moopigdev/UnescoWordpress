@@ -176,6 +176,8 @@ function sh_p1124_import_run(): bool {
 	$left     = 0;
 	$spec     = static fn( float $w, float $h ): array => sh_import_spec( $w, $h );
 	$para     = static fn( string $t ): string => '' === trim( $t ) ? '' : '<p>' . esc_html( trim( $t ) ) . '</p>';
+	// D78: pages 5.1 / 5.2 — the seed's body.html (a <p> per paragraph · <em class="sh-sc"> runs) · plain text when a seed has no html.
+	$body     = static fn( array $b ): string => '' !== trim( (string) ( $b['html'] ?? '' ) ) ? wp_kses_post( trim( (string) $b['html'] ) ) : $para( (string) $b['text'] );
 
 	// ---- Museums and Partnership ----
 	$id   = sh_p1124_import_page( 'museums' );
@@ -216,7 +218,7 @@ function sh_p1124_import_run(): bool {
 
 	// ---- 5.1 Museum Passport ----
 	$p    = sh_p1124_seed_page( $seed, 'museum-passport' );
-	$id   = sh_p1124_import_page( 'passport', $para( (string) $p['body']['text'] ) );
+	$id   = sh_p1124_import_page( 'passport', $body( (array) $p['body'] ) );
 	$meta = array(
 		'sh_pp_hero'        => sh_p1124_import_asset( (string) $p['hero_banner']['file'], 'Museum Passport — Along Animal Trails: Creatures and Trails that Bind Southeast Asia', $spec( 1120, 585 ) ),
 		'sh_pp_cover_gif'   => sh_p1124_import_media( $manifest, (string) $p['cover_slot']['gif_manifest_key'], 'Museum passport cover (animated)', 'The Museum Passport cover in ten colours, one after the other' ),
@@ -229,11 +231,12 @@ function sh_p1124_import_run(): bool {
 
 	// ---- 5.2 Card-and-Art Game ----
 	$p    = sh_p1124_seed_page( $seed, 'card-and-art-game' );
-	$id   = sh_p1124_import_page( 'cardgame', $para( (string) $p['body']['text'] ) );
+	$id   = sh_p1124_import_page( 'cardgame', $body( (array) $p['body'] ) );
 	$meta = array(
 		'sh_cg_hero'            => sh_p1124_import_asset( (string) $p['hero_banner']['file'], sh_p1124_cardgame_hero_alt(), sh_import_cardgame_spec_hero() ),
 		'sh_cg_card_back'       => sh_p1124_import_asset( (string) $p['row_geometry']['card_back']['file'], 'Back of a card', $spec( 172, 250 ) ),
 		'sh_cg_template_a5'     => sh_p1124_import_media( $manifest, (string) $p['template_preview']['manifest_key'], 'Draw your artefact (A5 template)', 'Template: draw your artefact' ),
+		'sh_cg_h1'              => (string) $p['title']['text'], // D78: on-page heading "Maker of Myth: …" (the page title stays "Card-and-Art Game").
 		'sh_cg_download_label'  => (string) $p['download_button']['text'],
 		'sh_cg_download_name'   => 'shared-heritage-draw-your-artefact-a4',
 		'sh_cg_hashtag'         => (string) $p['hashtag']['text'],

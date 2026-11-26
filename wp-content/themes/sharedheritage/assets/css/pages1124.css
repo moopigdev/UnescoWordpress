@@ -42,6 +42,12 @@
 	margin-top: 22px;
 }
 
+/* D78: run in Komet Regular SC Italic (5.1 "Along Animal Trails" · 5.2 "The Spirit" / "The Form" / "The Soul") */
+.sh-p1124__copy em.sh-sc {
+	font-style: italic;
+	font-variant: small-caps;
+}
+
 /* ---- Back after the footer (inc/pages-1124.php): footer.php leaves 135 below its logos, Figma/§11.0 uses 110 ---- */
 .sh-p1124-back {
 	margin-top: -25px;
