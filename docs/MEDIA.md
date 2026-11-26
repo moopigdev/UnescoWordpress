@@ -361,3 +361,28 @@ bash scripts/media/encode-1125-dragon.sh     # → scripts/media/dragon_1125.py 
 - **Seashell ไม่ถูกแตะ:** seed `hero_video_by_trail.seashell = Seashell/Dragon-shaped.webm` (ไฟล์แยก · manifest `drive-1117/Seashell/Dragon-shaped.webm` → `objects-1117/seashell/dragon-shaped.webm` คงเดิมไบต์) · ⚠️ wp-dev ตรวจว่าตัว refresh/หน้า detail ของ trail Seashell อ่านจาก per-trail key นี้ ไม่ตกไป hero ระดับวัตถุ (ตัว refresh ที่ใช้ `object_slug` ต้องแทนเฉพาะ trail dragon/ค่าระดับวัตถุ)
 - ⚠️ ไฟล์ใหม่เป็น alpha จริง (ของเดิมทึบ) → หน้าที่แสดงต้องใช้ `<source hevc.mov>` ก่อน `<source webm>` + poster (วิธีเดียวกับ Makara/Sulang) · poster ดูด้วยตาแล้ว: มังกรประดับมุก + เส้นร่างมือจุดธูป
 - ยังไม่ได้เล่นใน Safari/iOS จริง (ffprobe ไม่แสดง alpha layer ของ HEVC)
+
+---
+# trailvideo — วิดีโอใต้แถวรูป Trails ของ Garuda (2026-11-26 · D80)
+
+ต้นฉบับ (เจ้าของอนุญาต · อ่านอย่างเดียว): `Unesco/media/src/2026-11-26/Ada Guna Museum.mp4` → ผล `Unesco/media/out/trails-1126/garuda/` (ไม่ commit) · manifest: เพิ่ม 1 entry `drive-1126/garuda/ada-guna-museum` ท้ายไฟล์ (`git diff` = +48 บรรทัดล้วน · entry เดิมไม่เปลี่ยน)
+
+```bash
+bash scripts/media/encode-1126-trailvideo.sh     # → scripts/media/trailvideo_1126.py · FORCE=1 encode ใหม่ (~4.5 นาที) · env VBITRATE=3500k POSTER_SEC=4.5
+```
+ถ้าไฟล์ out มีอยู่แล้วจะไม่ encode ซ้ำ (manifest เขียนใหม่จาก ffprobe → `cmp` ตรงกัน) · x264 หลายเธรดไม่การันตีไบต์เดิมเมื่อ FORCE
+
+| | ต้นฉบับ | ผล |
+|---|---|---|
+| ไฟล์ | `Ada Guna Museum.mp4` | `ada-guna-museum-1080p.mp4` |
+| video | H.264 Main · 1920×1080 · 60 fps · yuv420p · 15.06 Mbps | H.264 **High** · 1920×1080 · **30 fps** · yuv420p · 3.51 Mbps (libx264 `-preset slow` 2-pass `-b:v 3500k`) |
+| audio | AAC-LC stereo 48 kHz 317 kbps | AAC-LC stereo 48 kHz **130 kbps** (`-b:a 128k`) |
+| ความยาว | 197.73 s | 197.73 s (video) / 197.74 s (audio) |
+| ขนาด | 380,475,020 B (362.9 MiB) | **90,254,411 B (90.3 MB · 86.1 MiB)** · รวม 3.65 Mbps |
+| faststart | — | ✅ atom order `ftyp · moov · free · mdat` (moov อยู่หน้า mdat) |
+| sha256 (out) | — | `f2c52c8606c168870170ece9f7fec2801a49ddb4b8b4ec6f65a0f6fe60c9edbf` (manifest `sha256`) |
+
+- **poster** `ada-guna-museum-1080p.poster.webp` = เฟรม **วินาทีที่ 4.5** (title card "ADA GUNA MUSEUM · Bali, Indonesia." เต็มบนภาพอรุณรุ่งเหนือหมู่บ้าน) · 1920×1080 · cwebp q80 · **127,092 B** · วินาที 0–1 มืด/ยังไม่มีข้อความ · วินาทีที่ 10 = ป้ายหิน "ADAGUNA MUSEUM" (ตัวเลือกสำรอง)
+- **ตรวจตาเทียบต้นฉบับ** (ครอปกลาง 800×450 · วินาที 30 / 100 / 170): ไม่เห็น banding/block · รายละเอียดเนื้อไม้/ขนนก/ขนหมูป่ายังคม · PSNR เฟรมเดี่ยว 38.8 / 38.6 / 37.4 dB
+- ไม่ใช่ asset ตกแต่ง → **ยกเว้นเพดาน 3MB** (manifest `within_limit: null` + `limit_exempt`) · ไม่มี alpha → ไม่ต้อง fallback Safari (mp4 H.264 เล่นได้ทุกเบราว์เซอร์) `fallback: null`
+- ข้อจำกัด: ฟิลด์ `src` ใน manifest ชี้ `media/src/2026-11-26/…` (ไม่ commit) · bitrate คงที่ ~3.5 Mbps → ฉากเคลื่อนไหวเร็วอาจนุ่มกว่า CRF แต่ขนาดไฟล์แน่นอนตามที่เจ้าของเลือก

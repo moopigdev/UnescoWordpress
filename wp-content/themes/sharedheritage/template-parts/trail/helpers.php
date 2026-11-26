@@ -95,3 +95,27 @@ if ( ! function_exists( 'sh_trail_title_parts' ) ) {
 		return array( $title );
 	}
 }
+
+if ( ! function_exists( 'sh_trail_video' ) ) {
+	/**
+	 * The trail page video (D80): sh_trail_video (MP4 file) + sh_trail_video_poster. null = none (nothing rendered).
+	 *
+	 * @param WP_Term $trail Trail term.
+	 * @return array{url:string,poster:string}|null
+	 */
+	function sh_trail_video( WP_Term $trail ): ?array {
+		$id = (int) sh_get_term( 'sh_trail_video', $trail );
+		if ( ! $id || ! wp_attachment_is( 'video', $id ) ) {
+			return null;
+		}
+		$url = (string) wp_get_attachment_url( $id );
+		if ( '' === $url ) {
+			return null;
+		}
+		$poster = (int) sh_get_term( 'sh_trail_video_poster', $trail );
+		return array(
+			'url'    => $url,
+			'poster' => $poster && wp_attachment_is_image( $poster ) ? (string) wp_get_attachment_image_url( $poster, 'full' ) : '',
+		);
+	}
+}

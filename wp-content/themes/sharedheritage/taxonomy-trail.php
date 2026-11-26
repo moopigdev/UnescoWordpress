@@ -16,10 +16,12 @@ $sh_trail = get_queried_object();
 $sh_tiles  = array();
 $sh_layout = array();
 $sh_vars   = '';
+$sh_video  = null;
 if ( $sh_trail instanceof WP_Term ) {
 	$sh_tiles  = sh_trail_tiles( $sh_trail );
 	$sh_layout = sh_json_value( sh_get_term( 'sh_trail_layout', $sh_trail ) );
 	$sh_vars   = sh_trail_layout_vars( $sh_layout, count( $sh_tiles ) );
+	$sh_video  = sh_trail_video( $sh_trail );
 }
 ?>
 <div class="sh-trail" style="<?php echo esc_attr( $sh_vars ); ?>">
@@ -29,13 +31,15 @@ if ( $sh_trail instanceof WP_Term ) {
 		'trail'  => $sh_trail,
 		'layout' => $sh_layout,
 		'tiles'  => $sh_tiles,
+		'video'  => $sh_video,
 	);
 	get_template_part( 'template-parts/trail/cover', null, $sh_part_args );
 	get_template_part( 'template-parts/trail/intro', null, $sh_part_args );
 	get_template_part( 'template-parts/trail/grid', null, $sh_part_args );
+	get_template_part( 'template-parts/trail/video', null, $sh_part_args );
 }
 ?>
-<div class="sh-trail__back">
+<div class="sh-trail__back<?php echo $sh_video ? ' sh-trail__back--after-video' : ''; ?>">
 	<?php
 	get_template_part(
 		'template-parts/common/back-button',

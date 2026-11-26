@@ -389,6 +389,8 @@ function sh_core_field_groups(): array {
 				$color( 'sh_icon_group_color', 'Timeline icon group colour' ),
 				$img( 'sh_chooser_image', 'Zone 4 "choose an animal" image', 'Transparent PNG of the animal on the Zone 4 page. It links to this trail\'s timeline page when one is set; otherwise it is not a link.' ),
 				$img( 'sh_cover_image', 'Trail page cover (1120×497)' ),
+				$video( 'sh_trail_video', 'Trail page video (MP4)', 'mp4', 'Shown under the tiles on this trail\'s page (same width as the cover, with play controls, never plays by itself). H.264 + AAC MP4, 16:9, about 1080p. Empty = no video on this trail.' ),
+				$img( 'sh_trail_video_poster', 'Trail page video: cover picture (16:9)', 'Shown before the video plays. Empty = the browser shows a black box until Play.' ),
 				$page( 'sh_timeline_page', 'Timeline page', 'Empty = this trail has no timeline.' ),
 				$text( 'sh_slide_reflection_title', 'Timeline: Reflection title', 'Animal timeline (D62): the last stop of this trail\'s timeline. Empty = "Reflection". The elephant uses the Timeline page\'s own Reflection fields.' ),
 				$area( 'sh_slide_reflection_body', 'Timeline: Reflection text', 'Paragraphs separated by a blank line · a single line break starts a new line. Empty = no Reflection stop.', 10 ),

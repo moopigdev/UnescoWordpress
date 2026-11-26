@@ -7,6 +7,7 @@
 .sh-trail__cover,
 .sh-trail__intro,
 .sh-trail__grid-wrap,
+.sh-trail__video-wrap,
 .sh-trail__back {
 	padding-inline: max(var(--sh-tablet-margin), calc((100% - var(--sh-container)) / 2));
 }
@@ -91,6 +92,19 @@
 
 .sh-trail__empty {
 	padding-block: var(--sh-space-30);
+}
+
+/* ---- Video (D80): under the tiles, 1120 wide like the cover · 16:9 · 40 above (same as heading → tiles) ---- */
+.sh-trail__video-wrap {
+	margin-top: var(--sh-space-40);
+}
+
+.sh-trail__video {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	background: var(--sh-color-neutral-900);
+	border-radius: var(--sh-radius-card);
 }
 
 /* Tile (§3.6): 184 square · fill = trail tile colour + image · hover → 210 (+14.13% box, 0.3s ease-in-out) */
@@ -181,6 +195,11 @@
 		margin-top: var(--sh-trail-back-gap, calc(1536px - 1481.228px));
 		padding-bottom: var(--sh-trail-back-pad, calc(1632px - 1586px));
 	}
+}
+
+/* With a video the Back button follows the video: 40 below it (after the D49 rule above so it wins at 1168px+) */
+.sh-trail__back--after-video {
+	margin-top: var(--sh-space-40);
 }
 
 /* ---- Fluid below the full 1440 layout (D5: responsive as appropriate) ---- */
