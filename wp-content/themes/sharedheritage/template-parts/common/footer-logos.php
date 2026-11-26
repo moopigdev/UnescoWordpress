@@ -61,4 +61,5 @@ $sh_footer_img = static function ( int $id, string $class, string $fallback ): s
 			?>
 		</div>
 	<?php endif; ?>
+	<?php get_template_part( 'template-parts/common/visitor-counter' ); ?>
 </div>

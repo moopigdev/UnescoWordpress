@@ -193,3 +193,8 @@ wp --path="$WP" litespeed-purge all || true
 
 ### staging
 รัน `scripts/deploy.sh staging` จาก commit ก่อนหน้า (idempotent) · หรือ hPanel › WordPress › Staging สร้างใหม่จาก prod
+
+## รอบ 2026-11-26 (counter · D77) — ตัวนับผู้เข้าชมหน้าแรก
+- **ส่งโค้ดอย่างเดียว** (`--no-import` · mu-plugin `inc/counter.php` + theme `base.js/base.css` + partial) · **ไม่มี refresh step · ไม่ต้อง import** (ค่าเริ่มต้น: แสดง · ป้าย "Visitors" · offset 0 มาจาก default ของ setting) · ตัวนับเริ่ม 0 เมื่อมี POST แรก (สร้างแถว option `sh_visit_count` เอง)
+- หลัง deploy: **purge LiteSpeed cache** (deploy.sh ทำให้แล้ว) เพื่อให้หน้าแรกมีกล่องตัวนับ · แก้ป้าย/ซ่อนใน Settings › Shared Heritage แล้วระบบ purge เอง
+- smoke: `/wp-json/sh/v1/visit` ต้อง 200 · `curl -X POST` ด้วย UA เบราว์เซอร์ปกติ = +1 (ทดสอบบน prod จะบวกตัวเลขจริง 1 — ใช้ GET ตรวจแทน)

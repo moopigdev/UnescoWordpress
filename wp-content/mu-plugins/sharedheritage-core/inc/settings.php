@@ -87,6 +87,14 @@ function sh_core_settings_page(): void {
 				echo '<p>' . wp_get_attachment_image( $id, 'medium' ) . '</p>';
 			}
 			echo '<p class="description">' . esc_html__( 'Attachment ID (0 = none).', 'sharedheritage' ) . '</p>';
+		} elseif ( 'true_false' === $field['type'] ) {
+			echo '<input type="hidden" name="' . esc_attr( $name ) . '" value="0"><input type="checkbox" id="' . esc_attr( $name ) . '" name="' . esc_attr( $name ) . '" value="1"' . checked( (bool) get_option( $name ), true, false ) . '>';
+		} elseif ( 'number' === $field['type'] ) {
+			echo '<input type="number" class="small-text" id="' . esc_attr( $name ) . '" name="' . esc_attr( $name ) . '" value="' . esc_attr( (string) (int) $value ) . '">';
+			if ( 'sh_counter_offset' === $name ) {
+				/* translators: %s: number */
+				echo '<p class="description">' . esc_html( sprintf( __( 'Real count now: %s (read-only). Shown on the site: real count + offset.', 'sharedheritage' ), number_format_i18n( sh_visit_real_count() ) ) ) . '</p>';
+			}
 		} else {
 			echo '<input type="text" class="regular-text" id="' . esc_attr( $name ) . '" name="' . esc_attr( $name ) . '" value="' . esc_attr( (string) $value ) . '">';
 		}
