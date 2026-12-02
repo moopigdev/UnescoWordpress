@@ -7918,7 +7918,7 @@
      }
     ],
     "meta_node": "3554:2907",
-    "meta_raw": "SSection : Trade and Maritime Navigation\nPeriod: Twentieth century CE\nMaterial: Hardwood\nDimensions: Length 45 cm, height 23 cm, width 11.5 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies, Thailand\nOther information / Object biography: Sourced from the personal collection of Mr Hem Sando Sen, \nHouse No. 22, Village No. 8, Koh Taeo Sub-district, Mueang Songkhla District, Songkhla Province (ritual donation). \nExhibited in the Recreation Exhibition Room (Hong Nanthanakon), Folklore Museum, Institute of Southern Thai Studies.",
+    "meta_raw": "Section : Trade and Maritime Navigation\nPeriod: Twentieth century CE\nMaterial: Hardwood\nDimensions: Length 45 cm, height 23 cm, width 11.5 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies, Thailand\nOther information / Object biography: Sourced from the personal collection of Mr Hem Sando Sen, \nHouse No. 22, Village No. 8, Koh Taeo Sub-district, Mueang Songkhla District, Songkhla Province (ritual donation). \nExhibited in the Recreation Exhibition Room (Hong Nanthanakon), Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "123f336c843eb66e2c5e4e786ee4053c7e69f1a3",
     "top_node": "3554:2902",
     "top_fit": {
@@ -7974,7 +7974,8 @@
     "steps_distinct_runs": 3,
     "notes": [
      "P-560: Figma meta_raw ขึ้นต้น \"SSection\" (พิมพ์ผิด) → meta[0].label = Section · meta_raw คงเดิม"
-    ]
+    ],
+    "meta_raw_figma": "SSection : Trade and Maritime Navigation\nPeriod: Twentieth century CE\nMaterial: Hardwood\nDimensions: Length 45 cm, height 23 cm, width 11.5 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies, Thailand\nOther information / Object biography: Sourced from the personal collection of Mr Hem Sando Sen, \nHouse No. 22, Village No. 8, Koh Taeo Sub-district, Mueang Songkhla District, Songkhla Province (ritual donation). \nExhibited in the Recreation Exhibition Room (Hong Nanthanakon), Folklore Museum, Institute of Southern Thai Studies."
    },
    {
     "order": 6,
