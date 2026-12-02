@@ -4,8 +4,8 @@
    "figma_file_key": "EhcqSXTMEArlrfSGUQVCwl",
    "page": "3101:609 \"Page : Detail Zone4 ALL\"",
    "section": "3380:6109 \"Section 55\"",
-   "lastModified": "2026-11-18T10:16:00Z",
-   "version": "2423151963173076093",
+   "lastModified": "2026-11-30T10:44:44Z",
+   "version": "2427608922680159152",
    "extracted_by": "design-dev zone4slides-1118 (design/tools/build-zone4slides-1118.py)"
   },
   "decision": "D62 (2026-11-18) · BACKLOG #44",
@@ -24,9 +24,9 @@
   },
   "counts": {
    "animals": 16,
-   "slide_frames": 125,
+   "slide_frames": 126,
    "reflections": 16,
-   "distinct_image_refs": 474,
+   "distinct_image_refs": 478,
    "refs_without_file": 0
   },
   "asset_files": {
@@ -292,6 +292,10 @@
    "110cbc8a60ebac973320b59b9ef4bc5522429d3e": "design/assets/zone4-slides/110cbc8a60ebac973320b59b9ef4bc5522429d3e.png",
    "50f9d801484729f5997a072cbc3dad1baaa27fd4": "design/assets/zone4-slides/50f9d801484729f5997a072cbc3dad1baaa27fd4.png",
    "92abece6234ae491b6658c321d5baa7b68835ea0": "design/assets/zone4-slides/92abece6234ae491b6658c321d5baa7b68835ea0.png",
+   "123f336c843eb66e2c5e4e786ee4053c7e69f1a3": "design/assets/123f336c843eb66e2c5e4e786ee4053c7e69f1a3.png",
+   "62808879e8170b242980950a0738bb37f04483c8": "design/assets/zone4-slides/62808879e8170b242980950a0738bb37f04483c8.png",
+   "74a113db05d9fc3fe1fe9eaac90536a3b2d58f68": "design/assets/zone4-slides/74a113db05d9fc3fe1fe9eaac90536a3b2d58f68.png",
+   "363f066c721230ea031ebfbeb67314916fa0ddbc": "design/assets/zone4-slides/363f066c721230ea031ebfbeb67314916fa0ddbc.png",
    "516da04935207c1ba47b37735d68906f1688568a": "design/assets/516da04935207c1ba47b37735d68906f1688568a.png",
    "e3408c04cd43f56e842b4b98e6ba8705937a9eb8": "design/assets/zone4-slides/e3408c04cd43f56e842b4b98e6ba8705937a9eb8.png",
    "b3318bb07b80b37b20d7cb1bcce38d0869aa8069": "design/assets/zone4-slides/b3318bb07b80b37b20d7cb1bcce38d0869aa8069.png",
@@ -559,8 +563,6 @@
       "value": "Lee Kong Chian Natural History Museum"
      }
     ],
-    "meta_node": "3380:6132",
-    "meta_raw": "Section : Sky\nScientific Name / Taxonomy: Pavo muticus\nCollection: Lee Kong Chian Natural History Museum",
     "top_image_ref": "b71be8a773a5b47af37b791e732abb7566535d0b",
     "top_node": "3380:6120",
     "top_fit": {
@@ -636,8 +638,6 @@
       "value": "Data recorded and catalogued in 1990 (B.E. 2533).\nExhibited in the Metalwork and Metallurgy Culture Room (Hong Watthanatham Khruang Lo-ha lae Lo-hat),\nFolklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3380:6145",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nPlace of Production / Findspot: Mueang Nakhon Si Thammarat District, Nakhon Si Thammarat Province\nMaterial: Sterling Silver / Argentum Alloy (Lo-ha Ngoen)\nDimensions: Width 4.2 cm, Length 5.5 cm, Height 5.2 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Data recorded and catalogued in 1990 (B.E. 2533). \nExhibited in the Metalwork and Metallurgy Culture Room (Hong Watthanatham Khruang Lo-ha lae Lo-hat), \nFolklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "1d24155538535e062669478cd8f4833324e5c204",
     "top_node": "3380:6140",
     "top_fit": {
@@ -722,8 +722,6 @@
       "value": "Excellent / complete pristine condition (Saphap Sombun)."
      }
     ],
-    "meta_node": "3380:6169",
-    "meta_raw": "Section : Mythology & Folklore\nMaterial: Discontinuous supplementary weft patterned cotton (Pha Fai Tho Yok Dok)\nDimensions: Width 48 cm, Length 47 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Woven by Mrs. Plek Nuiphol. Exhibited in the Local Textile Exhibition Room \n(Hong Pha Tho Phuen Mueang), Folklore Museum, Institute of Southern Thai Studies. \nCondition: Excellent / complete pristine condition (Saphap Sombun).",
     "top_image_ref": "74d1002259ce666e97365ca0605221a43664eef4",
     "top_node": "3380:6164",
     "top_fit": {
@@ -843,8 +841,6 @@
       "value": "A beautiful niello buckle work carved with Persian numerals.\nIt was worn as a waist accessories and an amulet dated early 20th century."
      }
     ],
-    "meta_node": "3383:6186",
-    "meta_raw": "Section : Materials Science & Technology\nMedia Resources Unit, Department of Museums Malaysia\nPeranakan Pending (top) Period: 20th century Place of production / Findspot: Straits Settlement in Malaya Material: Solid gold Dimensions: Length: 15.5 cm, Width: 11.5 cm Collection: The National Textile Museum, Department of Museums Malaysia Other information / Object biography: A solid gold Nyonya buckle embossed with \nmystical Chinese motifs of phoenix, quilin and flowers. It is of Chinese workmanship \nand was originally from Straits Settlement dated early 20th century.\nMalay Pending (bottom)\nPeriod: Early 20th century Place of production / Findspot: Malaysia Material: Brass and niello Dimensions: Length: 31.5 cm, Width: 13.2 cm Collection: The Perak Museum, Department of Museums Malaysia\nOther information / Object biography: A beautiful niello buckle work carved with Persian numerals. \nIt was worn as a waist accessories and an amulet dated early 20th century.",
     "top_image_ref": "27791d458325dd25a52fad737cb1b1bdade7b0ad",
     "top_node": "3383:6181",
     "top_fit": {
@@ -975,8 +971,6 @@
       "value": "240 cm; 107 cm"
      }
     ],
-    "meta_node": "3383:6203",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: 20th century\nPlace of Production / Findspot: Java, Indonesia\nMaterial: Cotton, Natural Dye\nCollection: Museum Nasional Indonesia\nDimensions: 240 cm; 107 cm",
     "top_image_ref": "116bede85c3911bfcdf71aede9779cf641133b47",
     "top_node": "3383:6198",
     "top_fit": {
@@ -1107,8 +1101,6 @@
       "value": "Malay Technology Museum, Brunei Darussalam"
      }
     ],
-    "meta_node": "3383:6220",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: Late 18th – 19th century\nPlace of Production / Findspot: Kampong Ayer, Brunei Darussalam\nMaterial: Copper / brass\nDimensions: Length 17 cm, Width 5 cm\nCollection: Malay Technology Museum, Brunei Darussalam",
     "top_image_ref": "95aea043dc8e258b631fd3b0540ae979fd61ee87",
     "top_node": "3383:6215",
     "top_fit": {
@@ -1243,8 +1235,6 @@
       "value": "E1389.1963.HA.181"
      }
     ],
-    "meta_node": "3383:6237",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: Reign of the Sultan Abdul Samad 1859–1880\nPlace of Production / Findspot: Selangor, Malaysia\nMaterial: Silver, wooden base and metal\nDimensions: Length 33.4, Width 19.2, Height 15.2 cm\nCollection: Department of Museums Malaysia\nOther Information / Object Biography: E1389.1963.HA.181",
     "top_image_ref": "4d1043a9b379ad2b7a6830f8e6714345174a9281",
     "top_node": "3383:6232",
     "top_fit": {
@@ -1375,8 +1365,6 @@
       "value": "Museum Nasional Indonesia"
      }
     ],
-    "meta_node": "3383:6254",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: 20th century\nPlace of Production / Findspot: Papua\nMaterial: Fiber, cassowary feet, pig tail\nDimensions: Length 30 cm, Width 40 cm\nCollection: Museum Nasional Indonesia",
     "top_image_ref": "500951e9f4ab56e27f5014bfa98804ff813e81cc",
     "top_node": "3383:6249",
     "top_fit": {
@@ -1506,8 +1494,6 @@
       "value": "Lee Kong Chian Natural History Museum, Singapore"
      }
     ],
-    "meta_node": "3383:6290",
-    "meta_raw": "Section : Sky\nScientific Names / Taxonomy: Anthracoceros albirostris (Oriental Pied Hornbill); Buceros rhinoceros (Rhinoceros Hornbill)\nCollection: Lee Kong Chian Natural History Museum, Singapore",
     "top_image_ref": "a162a2c9fa090298337752cecdf8f4238188395a",
     "top_node": "3383:6285",
     "top_fit": {
@@ -1653,8 +1639,6 @@
       "value": "Asian Civilisations Museum, Singapore"
      }
     ],
-    "meta_node": "3383:6312",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nPeriod: Early 20th century\nPlace of Production / Findspot: Sarawak, Sarebas River\nMaterial: Wood, pigments\nDimensions: Length 100 cm, Width 20 cm, Height 80 cm\nCollection: Asian Civilisations Museum, Singapore",
     "top_image_ref": "a207cad72fa7fb2f8cde25d30c478eff84a04acf",
     "top_node": "3383:6307",
     "top_fit": {
@@ -1778,8 +1762,6 @@
       "value": "Malay Technology Museum, Brunei Darussalam"
      }
     ],
-    "meta_node": "3383:6335",
-    "meta_raw": "Section : Harnessing Nature’s Power\nMaterial: Copper\nDimensions: Height 17.9 cm, Width 14.8 cm\nCollection: Malay Technology Museum, Brunei Darussalam",
     "top_image_ref": "aa4bbada80d7cac3f53baaf7639865e0c0a0a825",
     "top_node": "3383:6330",
     "top_fit": {
@@ -1874,8 +1856,6 @@
       "value": "Malay Technology Museum, Brunei Darussalam"
      }
     ],
-    "meta_node": "3383:6354",
-    "meta_raw": "Section : Craft of Everyday\nPeriod: Late 18th – 19th century\nPlace of Production / Findspot: Kampong Ayer, Brunei Darussalam\nMaterial: Copper / brass\nDimensions: Length 24 cm, Height 12 cm, Width 16.5 cm\nCollection: Malay Technology Museum, Brunei Darussalam",
     "top_image_ref": "584a6c1f562e53f054e7200f904d7d2882e54eb4",
     "top_node": "3383:6349",
     "top_fit": {
@@ -1982,8 +1962,6 @@
       "value": "Malay Technology Museum, Brunei Darussalam"
      }
     ],
-    "meta_node": "3383:6373",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: Late 18th – 19th century\nPlace of Production / Findspot: Belait, Brunei Darussalam\nMaterial: Copper / brass\nDimensions: Height 33.5 cm, Width 30 cm, Top Cover 13.5 cm\nCollection: Malay Technology Museum, Brunei Darussalam",
     "top_image_ref": "91bad596cd2f450646528df77a1c47167eebd073",
     "top_node": "3383:6368",
     "top_fit": {
@@ -2114,8 +2092,6 @@
       "value": "Height 26.5 cm, Diameter 17.3 cm"
      }
     ],
-    "meta_node": "3383:6440",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: Late 19th century\nPlace of Production / Findspot: West Kalimantan, Indonesia\nMaterial: Hornbill head, rattan, beads, cotton, bird feathers, glass\nCollection: Museum Nasional Indonesia\nDimensions: Height 26.5 cm, Diameter 17.3 cm",
     "top_image_ref": "26e1ad11f5630af8cbab77c1e6e917f889200036",
     "top_node": "3383:6435",
     "top_fit": {
@@ -2246,8 +2222,6 @@
       "value": "Malay Technology Museum, Brunei Darussalam"
      }
     ],
-    "meta_node": "3383:6463",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: Late 19th century\nPlace of Production / Findspot: Temburong, Brunei Darussalam\nMaterial: Steel\nDimensions: Length 70 cm, Width 8 cm\nCollection: Malay Technology Museum, Brunei Darussalam",
     "top_image_ref": "84b02bb48f6ff7702bfef3939aa0f9d412ce0e52",
     "top_node": "3383:6458",
     "top_fit": {
@@ -2397,8 +2371,6 @@
       "value": "Alcedo atthis bengalensis Gmelin, 1778; Coraciiformes: Alcedinidae"
      }
     ],
-    "meta_node": "3383:6486",
-    "meta_raw": "Section : Sky\nScientific Name / Taxonomy: Alcedo atthis bengalensis Gmelin, 1778; Coraciiformes: Alcedinidae",
     "top_image_ref": "f676cb36481e163da2a630cc858dc1786c175e6a",
     "top_node": "3383:6481",
     "top_fit": {
@@ -2514,8 +2486,6 @@
       "value": "Folklore Museum, The Institute for Southern Thai Studies"
      }
     ],
-    "meta_node": "3383:6520",
-    "meta_raw": "Section : Cosmology Religion &Spirituality\nCollection: Folklore Museum, The Institute for Southern Thai Studies",
     "top_image_ref": "39d5c14128c68966828268ea711871bc7fdc1379",
     "top_node": "3383:6515",
     "top_fit": {
@@ -2602,8 +2572,6 @@
       "value": "Accession No. 1999-00795."
      }
     ],
-    "meta_node": "3383:6549",
-    "meta_raw": "Section : Mythology & Folklore\nPeriod: Late 19th or early 20th century\nPlace of Production / Findspot: Myanmar, Mandalay\nMaterial: Lacquered and gilded wood, inlaid glass and mirrors\nDimensions: Length 55 cm, Height 53 cm, Width 47 cm\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: Accession No. 1999-00795.",
     "top_image_ref": "ab09b8f64e9edaae0ad85955f3ba07f11c3de966",
     "top_node": "3383:6544",
     "top_fit": {
@@ -2715,8 +2683,6 @@
       "value": "National Museum Bangkok"
      }
     ],
-    "meta_node": "3383:6574",
-    "meta_raw": "Section : Harnessing Nature’s Power\nPeriod: Swan-Shaped Holy Water Pot\nPeriod: 19th century\nPlace of Production / Findspot: Thailand\nMaterial: Wood, glass\nDimensions: Height 35 cm, Width 18 cm\nCollection: National Museum Bangkok",
     "top_image_ref": "fe44628e8519c2b0e126065128f36b1c3e15d58a",
     "top_node": "3383:6569",
     "top_fit": {
@@ -2851,8 +2817,6 @@
       "value": "King Rama VII received the object during\nhis royal visit to Northern Thailand in 1926 and later bestowed it upon the museum."
      }
     ],
-    "meta_node": "3383:6602",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nPeriod: 16th–17th century CE\nPlace of Production / Findspot: Thailand\nMaterial: Bronze\nDimensions: Height 20 cm, Length 30.7 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: King Rama VII received the object during \nhis royal visit to Northern Thailand in 1926 and later bestowed it upon the museum.",
     "top_image_ref": "555b5f5831caf55d4219d9e76e4475b00c72a406",
     "top_node": "3383:6597",
     "top_fit": {
@@ -2984,8 +2948,6 @@
       "value": "National Museum Bangkok"
      }
     ],
-    "meta_node": "3383:6633",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nPeriod: 1925 AD\nPlace of Production / Findspot: Thailand\nMaterial: Wood, brass, silk\nDimensions: Height 94 cm, Width 35.5 cm\nCollection: National Museum Bangkok",
     "top_image_ref": "080a929ac60d7b89c846928cc25ac529ebe9e48b",
     "top_node": "3383:6628",
     "top_fit": {
@@ -3065,8 +3027,6 @@
       "value": "Department of Museums Malaysia"
      }
     ],
-    "meta_node": "3383:6657",
-    "meta_raw": "Section : Trade and Maritime Navigation\nPlace of Production / Findspot: Pattani, Narathiwat, or Yala, Southern Thailand\nMaterial: Hardwood (Cengal – Neobalanocarpus heimii, Meranti – Shorea genus, \nJelutung – Dyera costulata, or Pulai – Alstonia angustiloba)\nDimensions: Length 100 cm, Height 40 cm\nCollection: Department of Museums Malaysia",
     "top_image_ref": "f39551b04413bc95b7f846406e2eb480813320e2",
     "top_node": "3383:6652",
     "top_fit": {
@@ -3193,8 +3153,6 @@
       "value": "Brunei Darussalam Maritime Museum"
      }
     ],
-    "meta_node": "3383:6684",
-    "meta_raw": "Section : Trade and Maritime Navigation\nPeriod: 15th–16th centuries AD\nPlace of Production / Findspot: Jingdezhen, Jiangxi Province, China\nMaterial: Chinese blue and white ceramic\nCollection: Brunei Darussalam Maritime Museum",
     "top_image_ref": "6ecc01bcebbb21c722920db84dd6869bab24f057",
     "top_node": "3383:6679",
     "top_fit": {
@@ -3286,8 +3244,6 @@
       "value": "Brunei Darussalam Maritime Museum, Brunei Museum Department"
      }
     ],
-    "meta_node": "3383:6707",
-    "meta_raw": "Section : Crafts of Everyday\nCollection: Brunei Darussalam Maritime Museum, Brunei Museum Department",
     "top_image_ref": "5fdf8209ecb60741cebacf58af4993da61b9617d",
     "top_node": "3383:6702",
     "top_fit": {
@@ -3430,8 +3386,6 @@
       "value": "Department of Museums Malaysia"
      }
     ],
-    "meta_node": "3384:6730",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: 19th century\nPlace of Production / Findspot: Kelantan\nMaterial: Kemuning wood (Murraya paniculata), brass plating and bare cast iron\nDimensions: Length 49.5 cm, Width 15.3 cm\nCollection: Department of Museums Malaysia",
     "top_image_ref": "4e44cf5c589890bdecabf25f9c207445a7d6ebde",
     "top_node": "3384:6725",
     "top_fit": {
@@ -3562,8 +3516,6 @@
       "value": "Probably purchased in the early 1900s by the late\nMr. Chan Cheng Siew for his house, which is now the Baba & Nyonya Heritage Museum.\nCurrently only one set is on display, on the first floor."
      }
     ],
-    "meta_node": "3384:6754",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: Early 1900s\nMaterial: Bronze\nDimensions: Height 78 cm, Width 20 cm, Depth 38 cm\nCollection: Baba & Nyonya Heritage Museum\nOther Information / Object Biography: Probably purchased in the early 1900s by the late \nMr. Chan Cheng Siew for his house, which is now the Baba & Nyonya Heritage Museum. \nCurrently only one set is on display, on the first floor.",
     "top_image_ref": "d8e8089d341c480d2342c54fe8bc8e09093b3a80",
     "top_node": "3384:6749",
     "top_fit": {
@@ -3694,8 +3646,6 @@
       "value": "Gallus gallus domesticus (Linnaeus, 1758); Galliformes: Phasianidae"
      }
     ],
-    "meta_node": "3385:46",
-    "meta_raw": "Section : Land\nDomestic Chicken\nScientific Name / Taxonomy: Gallus gallus domesticus (Linnaeus, 1758); Galliformes: Phasianidae",
     "top_image_ref": "6dcc33410dc899cbbe5b8857043a546e3143f9aa",
     "top_node": "3385:41",
     "top_fit": {
@@ -3814,8 +3764,6 @@
       "value": "Donated by Mrs. Krip. Exhibited in the Knife and Weaponry Room\n(Hong Mit lae Satthrawut), Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3385:1104",
-    "meta_raw": "Section : Cosmology Religion & Sprituality\nPlace of Production / Findspot: Tha Khae Sub-district, Tha Chang District, Surat Thani Province\nMaterial: Hardwood (Mai Nuea Khaeng) and Forged Iron (Lo-ha Lek)\nDimensions: Blade (Forged Carbon Steel) — Length 16.5 cm, Width 1.9 cm. Handle (Indigenous Hardwood) — \nLength 64 cm. Handle Apex — carved to resemble a rooster's comb (Hngon Kai).\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Donated by Mrs. Krip. Exhibited in the Knife and Weaponry Room \n(Hong Mit lae Satthrawut), Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "2725c38457e6000c9503d2326c28f398baa66a7a",
     "top_node": "3385:1099",
     "top_fit": {
@@ -3907,8 +3855,6 @@
       "value": "Sourced from the collection of Mrs. Chong Kaeotui, Ban Thale Noi,\nPha Nang Thong Sub-district, Khuan Khanun District, Phatthalung Province. Data recorded on 9 January 1996.\nExhibited in the Metalwork and Metallurgy Culture Room (Hong Watthanatham Khruang Lo-ha lae Lo-hat),\nFolklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3385:1072",
-    "meta_raw": "Section : Materials Science & Technology\nMaterial: Cast heavy-gauge brass alloy and indigenous hardwood\nDimensions: Width 10 cm, Length 19.5 cm, Height 19.8 cm (Note: companion registry variants from \nNakhon Si Thammarat record dimensions of 10 cm × 18 cm × 17.5 cm — preserved as given in source)\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Sourced from the collection of Mrs. Chong Kaeotui, Ban Thale Noi, \nPha Nang Thong Sub-district, Khuan Khanun District, Phatthalung Province. Data recorded on 9 January 1996. \nExhibited in the Metalwork and Metallurgy Culture Room (Hong Watthanatham Khruang Lo-ha lae Lo-hat), \nFolklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "05f9b7bfdddff6762555ed1830f93c14f28267bb",
     "top_node": "3385:1067",
     "top_fit": {
@@ -4004,8 +3950,6 @@
       "value": "Malay Technology Museum, Brunei Darussalam"
      }
     ],
-    "meta_node": "3385:1089",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nPeriod: Late 18th – 19th century\nPlace of Production / Findspot: Kampong Ayer, Brunei Darussalam\nMaterial: Gold-plated copper\nDimensions: Length 17.5 cm, Height 14 cm\nCollection: Malay Technology Museum, Brunei Darussalam",
     "top_image_ref": "07f27c17d012320195599f9ad64154604479273c",
     "top_node": "3385:1084",
     "top_fit": {
@@ -4100,8 +4044,6 @@
       "value": "National Museum Bangkok"
      }
     ],
-    "meta_node": "3385:1120",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nPeriod: Prehistoric, ca. 1,700–2,300 years ago\nPlace of Production / Findspot: Ban Ta Phed, Phanom Thuan District, Kanchanaburi Province, Thailand\nMaterial: Bronze\nDimensions: Height 16 cm, Width 8 cm\nCollection: National Museum Bangkok",
     "top_image_ref": "9dcb2eb7fb8f6f4f5cf906d62c4ac5f20041f634",
     "top_node": "3385:1115",
     "top_fit": {
@@ -4197,8 +4139,6 @@
       "value": "Display at the National Museum, Kuala Lumpur"
      }
     ],
-    "meta_node": "3385:1152",
-    "meta_raw": "Section : Trade and Maritime Navigation\nPlace of Production / Findspot: Perak, Malaysia\nMaterial: Tin\nDimensions: Height 6.1 cm, Width 8.5 cm, Weight 0.070 gram\nCollection: Department of Museums Malaysia\nOther Information / Object Biography: Display at the National Museum, Kuala Lumpur",
     "top_image_ref": "6aee510fb62b2f923dfe09dd2a0f3c51cbf70608",
     "top_node": "3385:1147",
     "top_fit": {
@@ -4318,8 +4258,6 @@
       "value": "Baba & Nyonya Heritage Museum"
      }
     ],
-    "meta_node": "3385:1186",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: Late 18th to early 20th century\nPlace of Production / Findspot: Likely southern China or Southeast Asia\nMaterial: Clay\nDimensions: Height 75 cm, Diameter 57 cm\nCollection: Baba & Nyonya Heritage Museum",
     "top_image_ref": "bff160e2fcc70f432b86b7d9ee22c8d94b15cf2b",
     "top_node": "3385:1181",
     "top_fit": {
@@ -4415,8 +4353,6 @@
       "value": "Exhibited in the Arts and Crafts Room, Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3385:1264",
-    "meta_raw": "Section : Crafts of Everyday\nPlace of Production / Findspot: Mueang Pattani District, Pattani Province\nMaterial: Hardwood\nDimensions: Carved Wood (Elephant Motif) — Width 7 cm, Length 26 cm, Thickness 2.5 cm. Carved Wood (Horse Motif) — \nWidth 10.5 cm, Length 32.5 cm, Thickness 3 cm. Carved Wood (Twin Ducks & Single Chicken Motif) — Width 8.5 cm, \nLength 32 cm, Thickness 2.5 cm. Carved Wood (Combined Elephant & Horse Motif) — Width 9 cm, Length 35 cm, Thickness 2 cm.\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Exhibited in the Arts and Crafts Room, Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "81ff45de2fb3304c58b133cbb4a291793824f968",
     "top_node": "3385:1259",
     "top_fit": {
@@ -4500,8 +4436,6 @@
       "value": "Malay Technology Museum, Brunei Darussalam"
      }
     ],
-    "meta_node": "3385:1232",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: Late 18th – 19th century\nPlace of Production / Findspot: Belait, Brunei Darussalam\nMaterial: Copper / brass\nDimensions: Height 33.5 cm, Width 30 cm, Top Cover 13.5 cm\nCollection: Malay Technology Museum, Brunei Darussalam",
     "top_image_ref": "91bad596cd2f450646528df77a1c47167eebd073",
     "top_node": "3385:1227",
     "top_fit": {
@@ -4620,8 +4554,6 @@
       "value": "Gallus gallus domesticus (Linnaeus, 1758); Galliformes: Phasianidae"
      }
     ],
-    "meta_node": "3385:1301",
-    "meta_raw": "Section : Land\nDomestic Chicken\nScientific Name / Taxonomy: Gallus gallus domesticus (Linnaeus, 1758); Galliformes: Phasianidae",
     "top_image_ref": "bd7959146459c9f5e60c233f47a35d292bc5f34b",
     "top_node": "3385:1296",
     "top_fit": {
@@ -4707,8 +4639,6 @@
       "value": "Hand-forged by Master Bladesmith Pichai Kaewkhao. Exhibited in the Knife and\nWeaponry Room (Hong Mit lae Satthrawut), Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3385:1280",
-    "meta_raw": "Section : Ruiling Diplomacy & Defense\nPlace of Production / Findspot: Mueang Pattani District, Pattani Province\nMaterial: Indigenous Hardwoods (Mai Nuea Khaeng), Composite Pattern-Welded Iron (Lek Nuea Prhasom), \nand Brass Alloy (Lo-ha Thong Luang)\nDimensions: Hilt — Made of Orange Jessamine Wood (Mai Kaeo Dee Pli), hand-carved into the form of a rooster's head, \nfitted with a brass ferrule collar (Pluok Rat) and brass hand-guard (Krong); Length 10.3 cm, Width 5.5 cm. Blade — \nForged from composite pattern-welded iron (Lek Prhasom), creating a Mai Phok pattern, with a curved profile and tapered, \nsharp point; Length 19 cm, Base Width 2.5 cm. Sheath — Made of Hill Neem Wood (Mai Sadao Chang); the throat (Pak Fak) \nis inlaid with the dense heartwood of East Indian Ebony (Mai Sao Dam); Length 20.5 cm, Width 4 cm.\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Hand-forged by Master Bladesmith Pichai Kaewkhao. Exhibited in the Knife and \nWeaponry Room (Hong Mit lae Satthrawut), Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "88fbe97e09101bf9ff242fa148780734eea546d5",
     "top_node": "3385:1275",
     "top_fit": {
@@ -4879,8 +4809,6 @@
       "value": "Accession No. 1994-00506"
      }
     ],
-    "meta_node": "3385:4158",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nPeriod: 11th or 12th century\nPlace of Production / Findspot: Vietnam\nMaterial: Sandstone\nDimension: Length 56 cm, Height 41 cm, Width 25 cm\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: Accession No. 1994-00506",
     "top_image_ref": "a5b102081ec7d326f7e8f6fafae6da0f14acdf57",
     "top_node": "3385:4153",
     "top_fit": {
@@ -4963,8 +4891,6 @@
       "value": "Excellent / complete pristine condition (Saphap Sombun)."
      }
     ],
-    "meta_node": "3385:4177",
-    "meta_raw": "Section : Mythology & Folklore\nMaterial: Discontinuous supplementary weft patterned cotton (Pha Fai Tho Yok Dok)\nDimensions: Width 48 cm, Length 47 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Woven by Mrs. Plek Nuiphol. Exhibited in the Local Textile Exhibition Room \n(Hong Pha Tho Phuen Mueang), Folklore Museum, Institute of Southern Thai Studies. \nCondition: Excellent / complete pristine condition (Saphap Sombun).",
     "top_image_ref": "74d1002259ce666e97365ca0605221a43664eef4",
     "top_node": "3385:4172",
     "top_fit": {
@@ -5076,8 +5002,6 @@
       "value": "Ada Guna Museum"
      }
     ],
-    "meta_node": "3385:4192",
-    "meta_raw": "Collection: Ada Guna Museum",
     "top_image_ref": "5482a9c4d4f1798557d5d5f086b98cb17b1698f3",
     "top_node": "3385:4187",
     "top_fit": {
@@ -5157,8 +5081,6 @@
       "value": "Contributed by Mr. Pracha and Mrs. Namthip Chantharadeeying.\nExhibited in the Metalwork and Metallurgy Culture Room, Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3385:4208",
-    "meta_raw": "Section : Materials Science & Technology\nMaterial: Brass alloy\nDimensions: Rim Diameter: 19 cm, Base Diameter: 11.8 cm, Height: 14 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Contributed by Mr. Pracha and Mrs. Namthip Chantharadeeying. \nExhibited in the Metalwork and Metallurgy Culture Room, Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "39a656089607d4cee58c799f1f2c9e2a59c70738",
     "top_node": "3385:4203",
     "top_fit": {
@@ -5241,8 +5163,6 @@
       "value": "Original Heirloom Piece: Transferred via ritual donation by Phra Athikan Prathom Pathamo,\nthe late Abbot of Wat Thai Yo, from Village No. 8, Koh Yo Sub-district, Mueang Songkhla District, Songkhla Province. Accessioned\ninto the permanent collection vaults of the Folklore Museum on 9 October 2014. Modern Replica Piece: Hand-loomed and donated\nby Ms. Ubolsri Attaphan, sourced from Mueang Songkhla District, Songkhla Province. Exhibited in the Local Textile Exhibition Room\n(Hong Pha Tho Pheurm Mueang), Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3385:4240",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nLocal Name: Pha Hum Thammasan / ผ้าหุ้มธรรมมาสน (ผ้าทอเกาะยอ)\nMaterial: Supplemented supplementary-weft (Yok Dok) handwoven cotton, embellished with antique Southern glass beads\nDimensions: Width 28 cm, Length 360 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Original Heirloom Piece: Transferred via ritual donation by Phra Athikan Prathom Pathamo, \nthe late Abbot of Wat Thai Yo, from Village No. 8, Koh Yo Sub-district, Mueang Songkhla District, Songkhla Province. Accessioned \ninto the permanent collection vaults of the Folklore Museum on 9 October 2014. Modern Replica Piece: Hand-loomed and donated \nby Ms. Ubolsri Attaphan, sourced from Mueang Songkhla District, Songkhla Province. Exhibited in the Local Textile Exhibition Room \n(Hong Pha Tho Pheurm Mueang), Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "c6bb8717a4c6c3229cf6d32bc567a67c17ffaff7",
     "top_node": "3385:4235",
     "top_fit": {
@@ -5353,8 +5273,6 @@
       "value": "Accession No. 2009-03021. Credit Line: Gift of Sunny Chan Hean Kee."
      }
     ],
-    "meta_node": "3433:46",
-    "meta_raw": "Section : Mythology & Folklore\nPeriod: Late 19th–early 20th century\nPlace of Production / Findspot: Kuala Lumpur, British Malaya\nMaterial: Overglaze polychrome porcelain\nDimensions: Height 2.9 cm, Diameter 20 cm\nCollection: Peranakan Museum\nOther Information / Object Biography: Accession No. 2009-03021. Credit Line: Gift of Sunny Chan Hean Kee.",
     "top_image_ref": "4c25c52d99426f564eb6ae52961736e2a9a4fcb6",
     "top_node": "3433:41",
     "top_fit": {
@@ -5426,8 +5344,6 @@
       "value": "Gallus gallus domesticus (Linnaeus, 1758); Galliformes: Phasianidae"
      }
     ],
-    "meta_node": "3385:4256",
-    "meta_raw": "Section : Land\nDomestic Chicken\nScientific Name / Taxonomy: Gallus gallus domesticus (Linnaeus, 1758); Galliformes: Phasianidae",
     "top_image_ref": "27791d458325dd25a52fad737cb1b1bdade7b0ad",
     "top_node": "3385:4251",
     "top_fit": {
@@ -5506,8 +5422,6 @@
       "value": "Sourced from the collection of Mrs. Chong Kaeotui, Ban Thale Noi,\nPha Nang Thong Sub-district, Khuan Khanun District, Phatthalung Province. Data recorded on 9 January 1996.\nExhibited in the Metalwork and Metallurgy Culture Room (Hong Watthanatham Khruang Lo-ha lae Lo-hat),\nFolklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3385:4283",
-    "meta_raw": "Section : Materials Science & Technology\nMaterial: Cast heavy-gauge brass alloy and indigenous hardwood\nDimensions: Width 10 cm, Length 19.5 cm, Height 19.8 cm (Note: companion registry variants from \nNakhon Si Thammarat record dimensions of 10 cm × 18 cm × 17.5 cm — preserved as given in source)\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Sourced from the collection of Mrs. Chong Kaeotui, Ban Thale Noi, \nPha Nang Thong Sub-district, Khuan Khanun District, Phatthalung Province. Data recorded on 9 January 1996. \nExhibited in the Metalwork and Metallurgy Culture Room (Hong Watthanatham Khruang Lo-ha lae Lo-hat), \nFolklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "05f9b7bfdddff6762555ed1830f93c14f28267bb",
     "top_node": "3385:4278",
     "top_fit": {
@@ -5591,8 +5505,6 @@
       "value": "Asian Civilisations Museum"
      }
     ],
-    "meta_node": "3447:46",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nPeriod: Late 19th or early 20th century\nPlace of Production / Findspot: China\nMaterial: Porcelain\nDimensions: Height 6.5 cm, Diameter 28.8 cm\nCollection: Asian Civilisations Museum",
     "top_image_ref": "5580c7462255fd34553952f7690d929627ba92b4",
     "top_node": "3447:41",
     "top_fit": {
@@ -5671,8 +5583,6 @@
       "value": "Brunei Darussalam Maritime Museum"
      }
     ],
-    "meta_node": "3448:61",
-    "meta_raw": "Section : Trade and Maritime Navigation\nPeriod: Ming Dynasty, 15th–17th century\nPlace of Production / Findspot: China\nMaterial: Chinese Blue & White Ceramic\nCollection: Brunei Darussalam Maritime Museum",
     "top_image_ref": "fed4d39918f4f6c8b0813bd43801e2db78cd9d4a",
     "top_node": "3448:56",
     "top_fit": {
@@ -5792,8 +5702,6 @@
       "value": "Baba & Nyonya Heritage Museum"
      }
     ],
-    "meta_node": "3448:76",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: Possibly made in the 1900s\nPlace of Production / Findspot: China\nMaterial: Porcelain\nDimensions: Jar — Height 20 cm, Diameter 30 cm; Lid — Height 12 cm, Diameter 32 cm\nCollection: Baba & Nyonya Heritage Museum",
     "top_image_ref": "dfa063959ffbb0b9c809e4e73d440bd184b3db3b",
     "top_node": "3448:71",
     "top_fit": {
@@ -5888,8 +5796,6 @@
       "value": "Museum Nasional Indonesia"
      }
     ],
-    "meta_node": "3448:91",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: 1954\nPlace of Production / Findspot: Pekalongan, Central Java\nMaterial: Cotton\nDimensions: Length 248 cm, Width 107 cm\nCollection: Museum Nasional Indonesia",
     "top_image_ref": "35fd6d5b1abd8bc423de2b0294f49539aa75b9d9",
     "top_node": "3448:86",
     "top_fit": {
@@ -5976,8 +5882,6 @@
       "value": "Accession No. 2012-00390."
      }
     ],
-    "meta_node": "3448:107",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: 15th century\nPlace of Production / Findspot: Northern Vietnam\nMaterial: Stoneware\nDimensions: Length 17 cm, Width 17 cm, Height 15.5 cm\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: Accession No. 2012-00390.",
     "top_image_ref": "9cce130205202ccc33e60e1623361aa09448e65a",
     "top_node": "3448:102",
     "top_fit": {
@@ -6080,8 +5984,6 @@
       "value": "Lee Kong Chian Natural History Museum, Singapore"
      }
     ],
-    "meta_node": "3468:4946",
-    "meta_raw": "Section : Creatures Nature & Ecological Wisdom\nCollection: Lee Kong Chian Natural History Museum, Singapore",
     "top_image_ref": "141b0b92cb9645616a531aacf98e5a35307030d8",
     "top_node": "3468:4941",
     "top_fit": {
@@ -6208,8 +6110,6 @@
       "value": "Donated by Phra Athikan Prathom Pathamo,\noriginally from Wat Thai, Village No. 8, Koh Yo Sub-district, Mueang Songkhla District,\nSongkhla Province. Exhibited in the Metalwork and Metallurgy Culture Room\n(Hong Watthanatham Phra Khruang Loha lae Lohat), Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3468:4962",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nMaterial: Blackened Cast Brass Alloy (Lo-ha Thong Luang Rom Dam)\nDimensions: Mouth Width 5 cm, Base Width 7 cm, Height 9.8 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Donated by Phra Athikan Prathom Pathamo, \noriginally from Wat Thai, Village No. 8, Koh Yo Sub-district, Mueang Songkhla District, \nSongkhla Province. Exhibited in the Metalwork and Metallurgy Culture Room \n(Hong Watthanatham Phra Khruang Loha lae Lohat), Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "946674fbccd99b7f9b434678b4bceb93e3df5f6b",
     "top_node": "3468:4957",
     "top_fit": {
@@ -6297,8 +6197,6 @@
       "value": "Accession No. 2014-00577."
      }
     ],
-    "meta_node": "3468:4977",
-    "meta_raw": "Section : Mythology & Folklore\nPeriod: 11th century (Ly dynasty)\nPlace of Production / Findspot: Northern Vietnam\nMaterial: Earthenware\nDimensions: 71 x 74 x 13 cm\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: Accession No. 2014-00577.",
     "top_image_ref": "b30444adeeb2071de65a9fed00b9779eedc5886b",
     "top_node": "3468:4972",
     "top_fit": {
@@ -6381,8 +6279,6 @@
       "value": "Malay Technology Museum, Brunei Darussalam"
      }
     ],
-    "meta_node": "3468:4992",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nPeriod: Late 18th – 19th century\nPlace of Production / Findspot: Kampong Ayer, Brunei Darussalam\nMaterial: Gold-plated copper\nDimensions: Length 17.5 cm, Height 14 cm\nCollection: Malay Technology Museum, Brunei Darussalam",
     "top_image_ref": "f4af80acd1e0106fb8dc24110a0b423b23e5e11f",
     "top_node": "3468:4987",
     "top_fit": {
@@ -6465,8 +6361,6 @@
       "value": "Malay Technology Museum, Brunei Darussalam"
      }
     ],
-    "meta_node": "3468:5007",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: Late 18th – 19th century\nPlace of Production / Findspot: Kampong Ayer, Brunei Darussalam\nMaterial: Copper / brass\nDimensions: W: 18 cm, H: 10 cm, Chain length: 36 cm\nCollection: Malay Technology Museum, Brunei Darussalam",
     "top_image_ref": "534ab2d89f54725aafe357281b09f091769059f5",
     "top_node": "3468:5002",
     "top_fit": {
@@ -6581,8 +6475,6 @@
       "value": "Malay Technology Museum, Brunei"
      }
     ],
-    "meta_node": "3468:5022",
-    "meta_raw": "Period: 16th century or earlier\nPlace of Production / Findspot: Kampong Ayer, Brunei Darussalam\nMaterial: Copper / brass\nDimensions: L: 101.7 cm, H: 17 cm, Weight 23.36 kg.\nCollection: Malay Technology Museum, Brunei",
     "top_image_ref": "fb672b02b4561b935f9c71de8a3c1416547f4671",
     "top_node": "3468:5017",
     "top_fit": {
@@ -6705,8 +6597,6 @@
       "value": "Received from the Royal Ceremonial Section, Royal Palace."
      }
     ],
-    "meta_node": "3468:5037",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: Ca. 18th–19th century CE\nPlace of Production / Findspot: London, United Kingdom\nMaterial: Wood, iron, silver and gold\nDimensions: Length 131 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: Received from the Royal Ceremonial Section, Royal Palace.",
     "top_image_ref": "c5643e230e7d3bd68b3b1a4d3e9b0af49d7b1b64",
     "top_node": "3468:5032",
     "top_fit": {
@@ -6805,8 +6695,6 @@
       "value": "Exhibited at Phra Thinang Phrommetthada (Lower Floor),\nPhra Wiman Complex, National Museum Bangkok."
      }
     ],
-    "meta_node": "3468:5053",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: 20th century AD\nPlace of Production / Findspot: Vietnam\nMaterial: Wood, mother of pearl\nDimensions: Length 73 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: Exhibited at Phra Thinang Phrommetthada (Lower Floor), \nPhra Wiman Complex, National Museum Bangkok.",
     "top_image_ref": "e77030efaac4104909a66f69a65c1a512b19923c",
     "top_node": "3468:5048",
     "top_fit": {
@@ -6940,8 +6828,6 @@
       "value": "Probably purchased in the early 1900s by the late\nMr. Chan Cheng Siew for his house, which is now the Baba & Nyonya Heritage Museum.\nCurrently only one set is on display, on the first floor."
      }
     ],
-    "meta_node": "3468:5068",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: Early 1900s\nMaterial: Bronze\nDimensions: Height 78 cm, Width 20 cm, Depth 38 cm\nCollection: Baba & Nyonya Heritage Museum\nOther Information / Object Biography: Probably purchased in the early 1900s by the late \nMr. Chan Cheng Siew for his house, which is now the Baba & Nyonya Heritage Museum. \nCurrently only one set is on display, on the first floor.",
     "top_image_ref": "d8e8089d341c480d2342c54fe8bc8e09093b3a80",
     "top_node": "3468:5063",
     "top_fit": {
@@ -7007,7 +6893,7 @@
    "first_frame": "3468:5084",
    "frame_count": 5
   },
-  "trail_object_count": 5,
+  "trail_object_count": 6,
   "items": [
    {
     "order": 1,
@@ -7044,8 +6930,6 @@
       "value": "Lee Kong Chian Natural History Museum"
      }
     ],
-    "meta_node": "3468:5091",
-    "meta_raw": "Section : Land\nScientific Name / Taxonomy: Capricornis sumatraensis (Bechstein, 1799); Artiodactyla: Bovidae\nPeriod: 1930\nPlace of Production / Findspot: Malaysia\nCollection: Lee Kong Chian Natural History Museum",
     "top_image_ref": "ca0459166c96140444dcc3ff38129c7c2e9c9fab",
     "top_node": "3468:5086",
     "top_fit": {
@@ -7087,9 +6971,7 @@
     ],
     "steps_count": 3,
     "steps_distinct_runs": 3,
-    "notes": [
-     "ไม่อยู่ trails.json object_slugs ของ trail นี้"
-    ]
+    "notes": []
    },
    {
     "order": 2,
@@ -7130,8 +7012,6 @@
       "value": "Museum Nasional Indonesia"
      }
     ],
-    "meta_node": "3468:5107",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nPeriod: 20th century\nPlace of Production / Findspot: North Sumatra\nMaterial: Wood, Buffalo horn\nDimensions: Length: 20 cm, Width: 8.5 cm\nCollection: Museum Nasional Indonesia",
     "top_image_ref": "f982921e0bd967deee3c9fefa4dc7e318a46c409",
     "top_node": "3468:5102",
     "top_fit": {
@@ -7218,8 +7098,6 @@
       "value": "Accession No. 2010-00503. Anonymous gift."
      }
     ],
-    "meta_node": "3468:5123",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nPeriod: Late 19th or early 20th century\nPlace of Production / Findspot: Thailand\nMaterial: Lacquered wood with inlaid mother-of-pearl\nDimensions: Diameter 24.0 cm, Height 15.3cm\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: Accession No. 2010-00503. Anonymous gift.",
     "top_image_ref": "529469f31a23b91395aed72fcb8f13819fd38875",
     "top_node": "3468:5118",
     "top_fit": {
@@ -7307,8 +7185,6 @@
       "value": "This object exists on online inventory, Accession No. 1996-00120."
      }
     ],
-    "meta_node": "3468:5138",
-    "meta_raw": "Section : Materials Science & Technology\nPeriod: 300 BC to AD 200\nPlace of Production / Findspot: Dong Marum, Lopburi, Thailand\nDimensions: Height: 21.6 cm, Width: 33.5 cm, Width: 10.8 cm\nMaterial: Earthenware\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: This object exists on online inventory, Accession No. 1996-00120.",
     "top_image_ref": "f61936e4c0c2ffc51100e34a52624686ff57c046",
     "top_node": "3468:5133",
     "top_fit": {
@@ -7391,8 +7267,6 @@
       "value": "Malay Technology Museum, Brunei Darussalam"
      }
     ],
-    "meta_node": "3468:5154",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: Late 18th – 19th century\nPlace of Production / Findspot: Kampong Ayer, Brunei Darussalam\nMaterial: Copper / brass\nDimensions: Length 36.5 cm, Height 15.5 cm, Width 10 cm\nCollection: Malay Technology Museum, Brunei Darussalam",
     "top_image_ref": "fcc3d774a024dbeb87bc7754df4d1895d9534fed",
     "top_node": "3468:5149",
     "top_fit": {
@@ -7467,7 +7341,7 @@
   "figma_row": {
    "label": "Horse",
    "first_frame": "3470:5170",
-   "frame_count": 6
+   "frame_count": 7
   },
   "trail_object_count": 7,
   "items": [
@@ -7514,8 +7388,6 @@
       "value": "This object exists on online inventory, Accession No. XXXX-11755."
      }
     ],
-    "meta_node": "3470:5177",
-    "meta_raw": "Section : Cosmology Religion & Sprituality\nPeriod: Early 20th century\nPlace of Production / Findspot: Probably Karo Batak (acquired in Aceh province, Kutacane)\nMaterial: Water buffalo bone\nDimensions: Height: 39 cm, Width: 4.9 cm\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: This object exists on online inventory, Accession No. XXXX-11755.",
     "top_image_ref": "4c7db83dd4b12e55aaa43dda402f81249d8fb4b5",
     "top_node": "3470:5172",
     "top_fit": {
@@ -7606,8 +7478,6 @@
       "value": "Sourced from the private collection of\nMrs. Tueanjai Isarapruk, Pak Thong Village, Kho Hong Sub-district, Hat Yai District,\nSongkhla Province. Official museum documentation recorded on 25 October 2010.\nExhibited in the History and Ethnology Room (Hong Prawattisat lae Chattiphan),\nFolklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3470:5194",
-    "meta_raw": "Section : Materials Science & Technology\nMaterial: Cast Brass Alloy (Thong Luang)\nDimensions: Width 3.2 cm, Length 10 cm, Height 10 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Sourced from the private collection of \nMrs. Tueanjai Isarapruk, Pak Thong Village, Kho Hong Sub-district, Hat Yai District, \nSongkhla Province. Official museum documentation recorded on 25 October 2010. \nExhibited in the History and Ethnology Room (Hong Prawattisat lae Chattiphan), \nFolklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "1ab2780a81d5014d9f3fc054bae10b45beaaccb9",
     "top_node": "3470:5189",
     "top_fit": {
@@ -7691,8 +7561,6 @@
       "value": "Department of Museums Malaysia"
      }
     ],
-    "meta_node": "3470:5209",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nPeriod: 1940s\nPlace of Production / Findspot: Kota Belud, Sabah\nMaterial: Cotton threads\nDimensions: Length: 95 cm, Width: 99.5 cm\nCollection: Department of Museums Malaysia",
     "top_image_ref": "c34dee3e947ef49c30a87b991e6daf5f47ece720",
     "top_node": "3470:5204",
     "top_fit": {
@@ -7828,8 +7696,6 @@
       "value": "Hand-loomed and donated by Ms. Ubolsri Attaphan, sourced\nfrom Mueang Songkhla District, Songkhla Province. Exhibited in the Local Textile Exhibition Room\n(Hong Pha Tho Pheurm Mueang), Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3470:5224",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nLocal Name: Pha Hum Thammasan / ผ้าหุ้มธรรมมาสน (ผ้าทอเกาะยอ)\nMaterial: Supplemented supplementary-weft (Yok Dok) handwoven cotton, \nembellished with antique Southern glass beads\nDimensions: Width 28 cm, Length 360 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Original Heirloom Piece: Transferred via \nritual donation by Phra Athikan Prathom Pathamo, the late Abbot of Wat Thai Yo, \nfrom Village No. 8, Koh Yo Sub-district, Mueang Songkhla District, Songkhla Province. \nAccessioned into the permanent collection vaults of the Folklore Museum on 9 October 2014. \nModern Replica Piece: Hand-loomed and donated by Ms. Ubolsri Attaphan, sourced \nfrom Mueang Songkhla District, Songkhla Province. Exhibited in the Local Textile Exhibition Room \n(Hong Pha Tho Pheurm Mueang), Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "c6bb8717a4c6c3229cf6d32bc567a67c17ffaff7",
     "top_node": "3470:5219",
     "top_fit": {
@@ -7879,6 +7745,102 @@
    {
     "order": 5,
     "figma_frame": "Horse 5",
+    "node": "3554:2900",
+    "frame_size": [
+     1472,
+     940
+    ],
+    "object_slug": "traditional-maritime-boxes-in-horse-design",
+    "object_match": "override",
+    "title": "Traditional maritime boxes in horse design",
+    "title_raw": "Traditional maritime boxes in horse design",
+    "title_node": "3554:2901",
+    "meta": [
+     {
+      "label": "Section",
+      "value": "Trade and Maritime Navigation"
+     },
+     {
+      "label": "Period",
+      "value": "Twentieth century CE"
+     },
+     {
+      "label": "Material",
+      "value": "Hardwood"
+     },
+     {
+      "label": "Dimensions",
+      "value": "Length 45 cm, height 23 cm, width 11.5 cm"
+     },
+     {
+      "label": "Collection",
+      "value": "Folklore Museum, The Institute for Southern Thai Studies, Thailand"
+     },
+     {
+      "label": "Other information / Object biography",
+      "value": "Sourced from the personal collection of Mr Hem Sando Sen,\nHouse No. 22, Village No. 8, Koh Taeo Sub-district, Mueang Songkhla District, Songkhla Province (ritual donation).\nExhibited in the Recreation Exhibition Room (Hong Nanthanakon), Folklore Museum, Institute of Southern Thai Studies."
+     }
+    ],
+    "top_image_ref": "123f336c843eb66e2c5e4e786ee4053c7e69f1a3",
+    "top_node": "3554:2902",
+    "top_fit": {
+     "mode": "STRETCH",
+     "transform": [
+      [
+       1.1986,
+       0.0,
+       -0.09909
+      ],
+      [
+       0.0,
+       0.90343,
+       0.04624
+      ]
+     ]
+    },
+    "large_image_ref": "62808879e8170b242980950a0738bb37f04483c8",
+    "large_node": "3554:2916",
+    "large_fit": {
+     "mode": "FILL"
+    },
+    "large_size": [
+     352,
+     282
+    ],
+    "steps": [
+     "74a113db05d9fc3fe1fe9eaac90536a3b2d58f68",
+     "363f066c721230ea031ebfbeb67314916fa0ddbc",
+     "62808879e8170b242980950a0738bb37f04483c8"
+    ],
+    "steps_nodes": [
+     "3554:2910",
+     "3554:2912",
+     "3554:2914"
+    ],
+    "steps_fit": [
+     {
+      "mode": "FILL"
+     },
+     {
+      "mode": "FILL"
+     },
+     {
+      "mode": "FILL"
+     }
+    ],
+    "steps_size": [
+     352,
+     282
+    ],
+    "steps_count": 3,
+    "steps_distinct_runs": 3,
+    "notes": [
+     "P-560: Figma meta_raw ขึ้นต้น \"SSection\" (พิมพ์ผิด) → meta[0].label = Section · meta_raw คงเดิม"
+    ]
+   },
+   {
+    "order": 6,
+    "figma_frame": "Horse 6",
     "node": "3470:5247",
     "frame_size": [
      1314,
@@ -7919,8 +7881,6 @@
       "value": "Given by Khun Nartnikorn (Tai Na Pombejra) on 25 March 1954."
      }
     ],
-    "meta_node": "3470:5254",
-    "meta_raw": "Section : Performing Arts\nPeriod: 20th century CE\nPlace of Production / Findspot: Thailand\nMaterial: Leather\nDimensions: Length 62 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: Given by Khun Nartnikorn (Tai Na Pombejra) on 25 March 1954.",
     "top_image_ref": "516da04935207c1ba47b37735d68906f1688568a",
     "top_node": "3470:5249",
     "top_fit": {
@@ -7965,8 +7925,8 @@
     "notes": []
    },
    {
-    "order": 6,
-    "figma_frame": "Horse 6",
+    "order": 7,
+    "figma_frame": "Horse 7",
     "node": "3470:5263",
     "frame_size": [
      1164,
@@ -8003,8 +7963,6 @@
       "value": "Exhibited in the Arts and Crafts Room,\nFolklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3470:5270",
-    "meta_raw": "Section : Crafts of Everyday\nPlace of Production / Findspot: Mueang Pattani District, Pattani Province\nMaterial: Hardwood\nDimensions: Carved Wood (Elephant Motif) — Width 7 cm, Length 26 cm, \nThickness 2.5 cm. Carved Wood (Horse Motif) — Width 10.5 cm, Length 32.5 cm, \nThickness 3 cm. Carved Wood (Twin Ducks & Single Chicken Motif) — Width 8.5 cm, \nLength 32 cm, Thickness 2.5 cm. Carved Wood (Combined Elephant & Horse Motif) — \nWidth 9 cm, Length 35 cm, Thickness 2 cm.\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Exhibited in the Arts and Crafts Room, \nFolklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "cc4e001f8047164c724b38fc1a73ce32a9f33ebf",
     "top_node": "3470:5265",
     "top_fit": {
@@ -8119,8 +8077,6 @@
       "value": "Lee Kong Chian Natural History Museum"
      }
     ],
-    "meta_node": "3472:46",
-    "meta_raw": "Section : Land\nScientific Name / Taxonomy: Tragulus napu\nPeriod: 1903\nPlace of Production / Findspot: Indonesia\nCollection: Lee Kong Chian Natural History Museum",
     "top_image_ref": "704930793b6f281dde2830acd0f37e28de9d340d",
     "top_node": "3472:41",
     "top_fit": {
@@ -8190,8 +8146,6 @@
       "value": "Muntiacus muntjak; Artiodactyla: Cervidae"
      }
     ],
-    "meta_node": "3472:2939",
-    "meta_raw": "Section : Land\nScientific Name / Taxonomy: Muntiacus muntjak; Artiodactyla: Cervidae",
     "top_image_ref": "b252691186f2250fa8478b0020b9b48b2e47a54c",
     "top_node": "3472:2934",
     "top_fit": {
@@ -8275,8 +8229,6 @@
       "value": "Department of Museums Malaysia"
      }
     ],
-    "meta_node": "3472:2954",
-    "meta_raw": "Section : Trade and Maritime Navigation\nPeriod: between 17th–18th century (undated)\nPlace of Production / Findspot: Kelantan\nMaterial: Gold\nDimensions: Diameter 9.24 mm, Weight 0.62 gram\nCollection: Department of Museums Malaysia",
     "top_image_ref": "4bc608a17d389d8eabe6f6392b7a0c3f980e4e7a",
     "top_node": "3472:2949",
     "top_fit": {
@@ -8371,8 +8323,6 @@
       "value": "Given by Khun Nartnikorn (Tai Na Pombejra) on 25 March 1954."
      }
     ],
-    "meta_node": "3472:2969",
-    "meta_raw": "Period: Ca. 20th century CE\nPlace of Production / Findspot: Thailand\nMaterial: Leather\nDimensions: Length 39.5 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: Given by Khun Nartnikorn (Tai Na Pombejra) on 25 March 1954.",
     "top_image_ref": "ca9cdb3ef9202164a2bd721137776bb4ff703cee",
     "top_node": "3472:2964",
     "top_fit": {
@@ -8518,8 +8468,6 @@
       "value": "Accession No. 2010-00503. Anonymous gift."
      }
     ],
-    "meta_node": "3472:2992",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nPeriod: Late 19th or early 20th century\nPlace of Production / Findspot: Thailand\nMaterial: Lacquered wood with inlaid mother-of-pearl\nDimensions: Diameter 24.0 cm, Height 15.3cm\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: Accession No. 2010-00503. Anonymous gift.",
     "top_image_ref": "630cb20137b6a5a3ee6aeb37c75bf732ed450654",
     "top_node": "3472:2987",
     "top_fit": {
@@ -8587,8 +8535,6 @@
       "value": "Ada Guna Museum"
      }
     ],
-    "meta_node": "3472:3009",
-    "meta_raw": "Section : Mythology & Folklore\nCollection: Ada Guna Museum",
     "top_image_ref": "00a782a99781c5c158be9dbf0965a614b1d653c8",
     "top_node": "3472:3004",
     "top_fit": {
@@ -8670,8 +8616,6 @@
       "value": "Contributed by Mr. Pracha and\nMrs. Namthip Chantharadeeying. Exhibited in the Metalwork and Metallurgy\nCulture Room, Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3472:3025",
-    "meta_raw": "Section : Materials Science & Technology\nMaterial: Brass alloy\nDimensions: Rim Diameter: 19 cm, Base Diameter: 11.8 cm, Height: 14 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Contributed by Mr. Pracha and \nMrs. Namthip Chantharadeeying. Exhibited in the Metalwork and Metallurgy \nCulture Room, Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "d19540b88a89dbac920d48fe598128e923e80b81",
     "top_node": "3472:3020",
     "top_fit": {
@@ -8802,8 +8746,6 @@
       "value": "Museum Nasional Indonesia"
      }
     ],
-    "meta_node": "3472:3043",
-    "meta_raw": "Section : Performing Arts\nPeriod: Early 20th century\nPlace of Production / Findspot: Cirebon, West Java\nMaterial: Cotton, Natural Dye\nDimensions: Length 258 cm, Width 107 cm\nCollection: Museum Nasional Indonesia",
     "top_image_ref": "d46c3eed4b482336001b369301842dce195cf710",
     "top_node": "3472:3038",
     "top_fit": {
@@ -8895,8 +8837,6 @@
       "value": "Donated by Mr. Pracha and\nMrs. Namthip Chanthadeeying. Official museum documentation recorded\non 22 May 1995. Exhibited in the History and Ethnology Room\n(Hong Prawattisat lae Chattiphan), Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3472:3058",
-    "meta_raw": "Section : Craft of Everyday\nMaterial: High-Fired Underglaze Blue and White Stoneware \n(Din Phao Nuea Kraeng Khluan Khao Khian Lai Khram)\nDimensions: Length 13.5 cm, Height 11.8 cm, Width 6 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Donated by Mr. Pracha and \nMrs. Namthip Chanthadeeying. Official museum documentation recorded \non 22 May 1995. Exhibited in the History and Ethnology Room \n(Hong Prawattisat lae Chattiphan), Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "b4ca11c74f707a246160d8b982f6159b823f7068",
     "top_node": "3472:3053",
     "top_fit": {
@@ -8980,8 +8920,6 @@
       "value": "The pivot head is crafted into a lion (Singha)\nfigure encased in gold plating, featuring a gold tail running along the spine.\nThe two handles are entirely sheathed in gold, with the handle tips intricately\ndecorated with a granulated beadwork pattern (Lai Chut Khai Pla) shaped like\na budding lotus. Exhibited in the Knives and Traditional Weapons Room\n(Hong Mit lae Satrawut), Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3472:3075",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPlace of Production / Findspot: Mueang Yala District, Yala Province\nMaterial: Forged Steel and Repoussé Gold Sheet (Loha Thongkham lae Lek)\nDimensions: Blade Length 17.5 cm, Width 5.5 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: The pivot head is crafted into a lion (Singha) \nfigure encased in gold plating, featuring a gold tail running along the spine. \nThe two handles are entirely sheathed in gold, with the handle tips intricately \ndecorated with a granulated beadwork pattern (Lai Chut Khai Pla) shaped like \na budding lotus. Exhibited in the Knives and Traditional Weapons Room \n(Hong Mit lae Satrawut), Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "c6b7c0b356e962f48b6ad783d6b120166321bea7",
     "top_node": "3472:3070",
     "top_fit": {
@@ -9083,8 +9021,6 @@
       "value": "Donated by Phra Athikan Prathom Pathamo,\noriginally from Wat Thai, Village No. 8, Koh Yo Sub-district, Mueang Songkhla District,\nSongkhla Province. Exhibited in the Metalwork and Metallurgy Culture Room\n(Hong Watthanatham Phra Khruang Loha lae Lohat), Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3472:3100",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nMaterial: Blackened Cast Brass Alloy (Lo-ha Thong Luang Rom Dam)\nDimensions: Mouth Width 5 cm, Base Width 7 cm, Height 9.8 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Donated by Phra Athikan Prathom Pathamo, \noriginally from Wat Thai, Village No. 8, Koh Yo Sub-district, Mueang Songkhla District, \nSongkhla Province. Exhibited in the Metalwork and Metallurgy Culture Room \n(Hong Watthanatham Phra Khruang Loha lae Lohat), Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "946674fbccd99b7f9b434678b4bceb93e3df5f6b",
     "top_node": "3472:3095",
     "top_fit": {
@@ -9178,8 +9114,6 @@
       "value": "National Museum Bangkok"
      }
     ],
-    "meta_node": "3472:3116",
-    "meta_raw": "Section : Mythology & Folklore\nPeriod: Lopburi art, 12th century AD / 17th Buddhist century\nPlace of Production / Findspot: Prasat Ku Suan Taeng, Ban Mai Chai Phot District, \nBuriram Province\nMaterial: Sandstone\nCollection: National Museum Bangkok",
     "top_image_ref": "60e6ad514fdbf3dccc29cb0228fdd48fd599816d",
     "top_node": "3472:3111",
     "top_fit": {
@@ -9275,8 +9209,6 @@
       "value": "The Shiva image, originally enshrined in the Mahakaset\ntemple in Sukhothai, was moved to the Devasathan (Royal Brahmin Office of the Thai Royal Court),\nBangkok, in the early Rattanakosin period. Later, King Rama VI ordered the divine statues,\nincluding this one, to be moved and exhibited at the National Museum Bangkok."
      }
     ],
-    "meta_node": "3472:3136",
-    "meta_raw": "Section : Mythology & Folklore\nPeriod: Sukhothai period, 14th century\nPlace of Production / Findspot: The statue is believed to be a Shiva image mentioned in \nthe Wat Pa Mamuang inscription No. 4, recording that King Thammaracha (Lithai) had the \nstatue enshrined in Mahakaset temple, Sukhothai Province.\nDimensions: Height 172 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: The Shiva image, originally enshrined in the Mahakaset \ntemple in Sukhothai, was moved to the Devasathan (Royal Brahmin Office of the Thai Royal Court), \nBangkok, in the early Rattanakosin period. Later, King Rama VI ordered the divine statues, \nincluding this one, to be moved and exhibited at the National Museum Bangkok.",
     "top_image_ref": "806d425157007713ffe30ef7aee7f26d3d25ebea",
     "top_node": "3472:3131",
     "top_fit": {
@@ -9359,8 +9291,6 @@
       "value": "Malay Technology Museum, Brunei Darussalam"
      }
     ],
-    "meta_node": "3472:3153",
-    "meta_raw": "Section : Materials Science & Technology\nPeriod: Late 18th – 19th century\nPlace of Production / Findspot: Kampong Ayer, Brunei Darussalam\nMaterial: Copper / brass\nDimensions: Width: 30.8 cm, Height: 25 cm, Top Cover Diameter: 20.5 cm\nCollection: Malay Technology Museum, Brunei Darussalam",
     "top_image_ref": "836f2e86d9922fde18dddccba60610ce7c6ec14b",
     "top_node": "3472:3148",
     "top_fit": {
@@ -9440,8 +9370,6 @@
       "value": "Contributed by Mr. Pracha and\nMrs. Namthip Chantharadeeying. Exhibited in the Metalwork and Metallurgy\nCulture Room, Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3472:3180",
-    "meta_raw": "Section : Materials Science & Technology\nMaterial: Brass alloy\nDimensions: Rim Diameter: 19 cm, Base Diameter: 11.8 cm, Height: 14 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Contributed by Mr. Pracha and \nMrs. Namthip Chantharadeeying. Exhibited in the Metalwork and Metallurgy \nCulture Room, Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "61c4ba460fafcc384dbb79956b105034fc92333f",
     "top_node": "3472:3165",
     "top_fit": {
@@ -9524,8 +9452,6 @@
       "value": "Exhibited in the Arts and Crafts Room (Hong Silpa Hattakam),\nFolklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3472:3195",
-    "meta_raw": "Section : Materials Science & Technology\nPlace of Production / Findspot: Tha Khuen Sub-district, Tha Sala District, Nakhon Si Thammarat Province\nMaterial: Indigenous Hardwood\nDimensions: Piscine/Fish Form — Width 10 cm, Length 25 cm; Serpent/Ophidian Form — Width 12 cm, \nLength 20 cm, Height 10.5 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Exhibited in the Arts and Crafts Room (Hong Silpa Hattakam), \nFolklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "889555dfc8efc7171aab192a502c5914f3f7ce44",
     "top_node": "3472:3188",
     "top_fit": {
@@ -9605,8 +9531,6 @@
       "value": "Folklore Museum, The Institute for Southern Thai Studies"
      }
     ],
-    "meta_node": "3472:3216",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nCollection: Folklore Museum, The Institute for Southern Thai Studies",
     "top_image_ref": "e8fb5f119ee849a35bcc97b9c62ad23eff06db46",
     "top_node": "3472:3209",
     "top_fit": {
@@ -9678,8 +9602,6 @@
       "value": "Folklore Museum, The Institute for Southern Thai Studies"
      }
     ],
-    "meta_node": "3472:3237",
-    "meta_raw": "Section : Trade and Maritime Navigation\nMaterial: Wood\nCollection: Folklore Museum, The Institute for Southern Thai Studies",
     "top_image_ref": "7936aafd9b47fc021b3a9f45ea4a65d9f4591832",
     "top_node": "3472:3230",
     "top_fit": {
@@ -9763,8 +9685,6 @@
       "value": "Folklore Museum, The Institute for Southern Thai Studies"
      }
     ],
-    "meta_node": "3472:3257",
-    "meta_raw": "Section : Crafts of Everyday\nMaterial: Wood\nCollection: Folklore Museum, The Institute for Southern Thai Studies",
     "top_image_ref": "e658da652bde84877fb3f98d47a9edd87103e135",
     "top_node": "3472:3250",
     "top_fit": {
@@ -9848,8 +9768,6 @@
       "value": "Department of Museums Malaysia"
      }
     ],
-    "meta_node": "3472:3277",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: 20th century\nPlace of Production / Findspot: Indonesia\nMaterial: Solid gold\nDimensions: Length: 6.5 cm, Width: 6 cm\nCollection: Department of Museums Malaysia",
     "top_image_ref": "903447de0db382f54bd5c9a24d9b3c371a231876",
     "top_node": "3472:3270",
     "top_fit": {
@@ -9956,8 +9874,6 @@
       "value": "Master carver I Nyoman Kampih"
      }
     ],
-    "meta_node": "3472:3297",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: 1960s\nPlace of Production / Findspot: Tegallalang, Bali, Indonesia\nMaterial: Wood\nCollection: Ada Guna Museum, Bali\nOther Information / Object Biography: Master carver I Nyoman Kampih",
     "top_image_ref": "f8c5cd34a1ea9d76d030ea43ae9db65295dcbe96",
     "top_node": "3472:3290",
     "top_fit": {
@@ -10069,8 +9985,6 @@
       "value": "Received from the Royal Ceremonial Section, Royal Palace."
      }
     ],
-    "meta_node": "3472:3317",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: Ca. 18th–19th century CE\nPlace of Production / Findspot: London, United Kingdom\nMaterial: Wood, iron, silver and gold\nDimensions: Length 131 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: Received from the Royal Ceremonial Section, Royal Palace.",
     "top_image_ref": "c5643e230e7d3bd68b3b1a4d3e9b0af49d7b1b64",
     "top_node": "3472:3310",
     "top_fit": {
@@ -10137,8 +10051,6 @@
       "value": "Folklore Museum, The Institute for Southern Thai Studies"
      }
     ],
-    "meta_node": "3472:3345",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nCollection: Folklore Museum, The Institute for Southern Thai Studies",
     "top_image_ref": "8bb34a5dc77a6b55ad14d63bb310d774dad33101",
     "top_node": "3472:3338",
     "top_fit": {
@@ -10240,8 +10152,6 @@
       "value": "Lee Kong Chian Natural History Museum"
      }
     ],
-    "meta_node": "3473:3376",
-    "meta_raw": "Section : Waters\nScientific Name / Taxonomy: Crocodylus porosus (Schneider, 1801)\nPeriod: 1887\nPlace of Production / Findspot: Indonesia, Java\nCollection: Lee Kong Chian Natural History Museum",
     "top_image_ref": "773ebd36616770a06247a476e207c14605842acb",
     "top_node": "3473:3371",
     "top_fit": {
@@ -10345,8 +10255,6 @@
       "value": "Lee Kong Chian Natural History Museum"
      }
     ],
-    "meta_node": "3473:3394",
-    "meta_raw": "Section : Waters\nScientific Name / Taxonomy: Crocodylus porosus\nPeriod: 1887\nPlace of Production / Findspot: Singapore\nCollection: Lee Kong Chian Natural History Museum",
     "top_image_ref": "a711d8d8d8846c4c877cd69a0e02ea06ba325d01",
     "top_node": "3473:3389",
     "top_fit": {
@@ -10430,8 +10338,6 @@
       "value": "Display at the National Museum, Kuala Lumpur"
      }
     ],
-    "meta_node": "3473:3411",
-    "meta_raw": "Section : Mythology & Folklore\nPeriod: 7th century AD\nPlace of Production / Findspot: Kampung Sungai Mas, Kuala Muda, Kedah\nMaterial: Granite\nDimensions: Height 90 cm, Width 29 cm, Length 120 cm\nCollection: Display at the National Museum, Kuala Lumpur",
     "top_image_ref": "ca271cc94941b877c2ce71bf9324a9fcebf04971",
     "top_node": "3473:3406",
     "top_fit": {
@@ -10518,8 +10424,6 @@
       "value": "Acquired with funds from Friends of ACM through\nGala Dinner 2003. Accession No. 2004-00906."
      }
     ],
-    "meta_node": "3473:3428",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nPeriod: 18th or 19th century\nPlace of Production / Findspot: Malay Peninsula, Pattani\nMaterial: Jackfruit tree wood, zinc, brass and copper plates\nDimensions: Length 130.5 cm, Width 71.3 cm, Height 177.3 cm\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: Acquired with funds from Friends of ACM through \nGala Dinner 2003. Accession No. 2004-00906.",
     "top_image_ref": "aa5a60c757f8ad23264d66259982961f304d7851",
     "top_node": "3473:3423",
     "top_fit": {
@@ -10606,8 +10510,6 @@
       "value": "Accession No. 2014-00949."
      }
     ],
-    "meta_node": "3473:3445",
-    "meta_raw": "Section : Trade and Maritime Navigation\nPeriod: Late 14th or 15th century\nPlace of Production / Findspot: Northern Vietnam\nMaterial: Stoneware\nDimensions: Diameter 38 cm, Height 60 cm\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: Accession No. 2014-00949.",
     "top_image_ref": "1566c278721d896b9ae2b6752ca75cb1bacae87e",
     "top_node": "3473:3440",
     "top_fit": {
@@ -10717,8 +10619,6 @@
       "value": "Discovered during the excavation of Prasat Phako, Chok Chai District."
      }
     ],
-    "meta_node": "3473:3470",
-    "meta_raw": "Section : Harnessing Nature’s Power\nPeriod: 11th–12th century\nPlace of Production / Findspot: Prasat Phako, Chok Chai District, Nakhon Ratchasima Province\nMaterial: Gold plaque\nDimensions: Width 4.5 cm, Length 5 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: Discovered during the excavation of Prasat Phako, Chok Chai District.",
     "top_image_ref": "f88765ccf3d561b26a3eb16b7c7a469c9ce1c6f1",
     "top_node": "3473:3465",
     "top_fit": {
@@ -10797,8 +10697,6 @@
       "value": "Sourced from the personal collection of\nMr. Hem Sando Sen, House No. 22, Village No. 8, Koh Taeo Sub-district,\nMueang Songkhla District, Songkhla Province (ritual donation).\nExhibited in the Recreation Exhibition Room (Hong Nanthanakon), Folklore Museum,\nInstitute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3473:3526",
-    "meta_raw": "Section : Trade and Maritime Navigation\nMaterial: Indigenous Hardwood\nDimensions: Width 8 cm, Length 15 cm, Height 6 cm.\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Sourced from the personal collection of \nMr. Hem Sando Sen, House No. 22, Village No. 8, Koh Taeo Sub-district, \nMueang Songkhla District, Songkhla Province (ritual donation). \nExhibited in the Recreation Exhibition Room (Hong Nanthanakon), Folklore Museum, \nInstitute of Southern Thai Studies.",
     "top_image_ref": "586ad4fb771284ed468eb5e15193fb5780917833",
     "top_node": "3473:3521",
     "top_fit": {
@@ -10878,8 +10776,6 @@
       "value": "Museum Nasional Indonesia"
      }
     ],
-    "meta_node": "3473:3555",
-    "meta_raw": "Section : Trade and Maritime Navigation\nPeriod: 20th century\nPlace of Production / Findspot: North Sulawesi\nMaterial: Abaca banana fiber\nCollection: Museum Nasional Indonesia",
     "top_image_ref": "32991915b466d587934c20580beb38ef51168aaa",
     "top_node": "3473:3550",
     "top_fit": {
@@ -10966,8 +10862,6 @@
       "value": "Donated by Mr. Yothin and Mrs. Wiwan Tharahirunchot in 2021."
      }
     ],
-    "meta_node": "3473:3583",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: 12th century\nPlace of Production / Findspot: Phnom Dongrek Kiln, Buriram Province\nMaterial: Pottery (ceramic)\nDimensions: Width 8 cm, Length 12 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: Donated by Mr. Yothin and Mrs. Wiwan Tharahirunchot in 2021.",
     "top_image_ref": "39ea812ce6658fc456bb0e3fad9f2baf79a08969",
     "top_node": "3473:3578",
     "top_fit": {
@@ -11050,8 +10944,6 @@
       "value": "Probably purchased in the early 1900s by the late\nMr. Chan Cheng Siew for his house, which is now the Baba & Nyonya Heritage Museum.\nCurrently only one set is on display, on the first floor."
      }
     ],
-    "meta_node": "3473:3612",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: Early 1900s\nMaterial: Bronze\nDimensions: Height 78 cm, Width 20 cm, Depth 38 cm\nCollection: Baba & Nyonya Heritage Museum\nOther Information / Object Biography: Probably purchased in the early 1900s by the late \nMr. Chan Cheng Siew for his house, which is now the Baba & Nyonya Heritage Museum. \nCurrently only one set is on display, on the first floor.",
     "top_image_ref": "d8e8089d341c480d2342c54fe8bc8e09093b3a80",
     "top_node": "3473:3607",
     "top_fit": {
@@ -11158,8 +11050,6 @@
       "value": "Donated by Mr. Sakorn Wittayanukorn on 2 February 1958."
      }
     ],
-    "meta_node": "3473:3659",
-    "meta_raw": "Section : Waters\nPeriod: 21st century\nPlace of Production / Findspot: Thailand\nDimensions: (1) Width 18.5 cm, Length 1.1 cm; (2) Width 18 cm, Length 1 cm; (3) Width 15.8 cm, \nLength 1 cm; (4) Width 14 cm, Length 0.6 cm\nCollection: National Museum Bangkok\nSpecimen / Object Biography: Donated by Mr. Sakorn Wittayanukorn on 2 February 1958.",
     "top_image_ref": "e9dfc82da2b638cb313a5f774b2cc019286c3228",
     "top_node": "3473:3654",
     "top_fit": {
@@ -11255,8 +11145,6 @@
       "value": "Lee Kong Chian Natural History Museum, Singapore"
      }
     ],
-    "meta_node": "3473:3679",
-    "meta_raw": "Section : Waters\nName: Skeleton of Singapore’s First Recorded Sperm Whale (Physeter macrocephalus)\nPeriod: 2015\nPlace of Production / Findspot: Discovered off Jurong Island, Singapore\nDimensions: Length 1,060 cm\nCollection: Lee Kong Chian Natural History Museum, Singapore",
     "top_image_ref": "c2359718650956296585d6e4ac3415e017a748f3",
     "top_node": "3473:3674",
     "top_fit": {
@@ -11344,8 +11232,6 @@
       "value": "Donated by Upasika Panawi, 20 Soi Nana Nuea,\nPhra Khanong District, Bangkok province, to the National Museum Bangkok on 31 October 1990"
      }
     ],
-    "meta_node": "3473:3707",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nScientific Name / Taxonomy: Pristis pristis\nPeriod: 21st century\nFindspot: Jao Pho Khao Tok Shrine, located inside Ratchakhrue Worawihan Temple, \nTalat Phlu, Thon Buri District, Bangkok\nDimensions: Length 155 cm, Width 26 cm (PPT: Length 122 cm, Width 28 cm)\nCollection: National Museum Bangkok\nSpecimen / Object Biography: Donated by Upasika Panawi, 20 Soi Nana Nuea, \nPhra Khanong District, Bangkok province, to the National Museum Bangkok on 31 October 1990",
     "top_image_ref": "b48dfe7dc50001bc87021bf55c32a3cfe9b25b56",
     "top_node": "3473:3702",
     "top_fit": {
@@ -11428,8 +11314,6 @@
       "value": "Exhibited in the Arts and Crafts Room (Hong Silpa Hattakam),\nFolklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3473:3735",
-    "meta_raw": "Section : Materials Science & Technology\nPlace of Production / Findspot: Tha Khuen Sub-district, Tha Sala District, \nNakhon Si Thammarat Province\nMaterial: Indigenous Hardwood\nDimensions: Piscine/Fish Form — Width 10 cm, Length 25 cm; Serpent/Ophidian Form — \nWidth 12 cm, Length 20 cm, Height 10.5 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Exhibited in the Arts and Crafts Room (Hong Silpa Hattakam), \nFolklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "61b5533e60f6db7b7aa54d0822fab8581ed552de",
     "top_node": "3473:3730",
     "top_fit": {
@@ -11529,8 +11413,6 @@
       "value": "Given by Pol Gen Monchai Phankhongchuen on 11 August 1976. Provenance unknown."
      }
     ],
-    "meta_node": "3473:3764",
-    "meta_raw": "Section : Trade and Maritime Navigation\nPeriod: Ca. 16th century CE\nPlace of Production / Findspot: Thailand\nMaterial: Ceramic, glazed\nDimensions: Height 6.8 cm, Width 14 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: Given by Pol Gen Monchai Phankhongchuen on 11 August 1976. Provenance unknown.",
     "top_image_ref": "f66ce01fe6ca79ac55347f2de8043e34902e7eba",
     "top_node": "3473:3759",
     "top_fit": {
@@ -11618,8 +11500,6 @@
       "value": "Accession No. 2014-00949."
      }
     ],
-    "meta_node": "3473:3793",
-    "meta_raw": "Section : Trade and Maritime Navigation\nPeriod: Late 14th or 15th century\nPlace of Production / Findspot: Northern Vietnam\nMaterial: Stoneware\nDimensions: Diameter 38 cm, Height 60 cm\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: Accession No. 2014-00949.",
     "top_image_ref": "1566c278721d896b9ae2b6752ca75cb1bacae87e",
     "top_node": "3473:3788",
     "top_fit": {
@@ -11702,8 +11582,6 @@
       "value": "National Museum Bangkok"
      }
     ],
-    "meta_node": "3473:3828",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: Ca. 12th century CE\nPlace of Production / Findspot: Thailand\nMaterial: Ceramic, glazed\nDimensions: Length 18 cm, Width 7.3 cm\nCollection: National Museum Bangkok",
     "top_image_ref": "3a00c1a664f6e617c121980cc01324ffc63dbf29",
     "top_node": "3473:3823",
     "top_fit": {
@@ -11798,8 +11676,6 @@
       "value": "Contributed by Mr. Pichai Kaewkhao.\nExhibited in the Knives and Weaponry Room (Hong Mit lae Sattrawut),\nFolklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3473:3856",
-    "meta_raw": "Section : Ruiling Diplomacy & Defense\nPlace of Production / Findspot: Mueang Pattani District, Pattani Province\nMaterial: Stingray caudal spine (barb) and animal horn\nDimensions: Blade (Stingray Spine/Barb) — Length 16.3 cm, Blade Width 1.3 cm; \nBase Width 1.8 cm; Hilt (Handle) — Made of animal horn, Length 8 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Contributed by Mr. Pichai Kaewkhao. \nExhibited in the Knives and Weaponry Room (Hong Mit lae Sattrawut), \nFolklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "7e984172c4332ec3645dd8a3f4ec0819db59437f",
     "top_node": "3473:3851",
     "top_fit": {
@@ -11897,8 +11773,6 @@
       "value": "Labrador Nature Reserve on 10 October 2025"
      }
     ],
-    "meta_node": "3473:3904",
-    "meta_raw": "Section : Waters\nScientific Name / Taxonomy: Tridacna squamosa\nCollection: Lee Kong Chain Natural History Museum\nOther Information / Object Biography: Labrador Nature Reserve on 10 October 2025",
     "top_image_ref": "bf537081ccbb4bd3f5550cf25bb079a041162c51",
     "top_node": "3473:3899",
     "top_fit": {
@@ -11989,8 +11863,6 @@
       "value": "The Neptune Cup Sponge (Cliona patera) is shaped like a cup or goblet, growing to over a metre\nin both height and diameter — a scale, by some accounts, large enough for a small child to sit inside\nits basin. It lives in marine soft sediment habitats across the Indo-West Pacific, with populations\nrecorded in Singapore, Thailand, and the islands of Koh Rong Sanloem and Koh Koun in Cambodia.\nThe Neptune Sponge was described by the naturalist Thomas Hardwicke in 1820, thus making it\nthe first sponge species formally described from the island of Singapore. Its unusual shape and\nimmense size captured scientific and public attention for the next two centuries.\nThis specimen in the LKCNHM was collected more than 100 years ago, from a time when the sponge\nwas still a familiar presence in regional waters. Its elegant goblet-like form and unusual size made\nit a coveted museum specimen, fuelling over-collection and rapid decline: abundant in the early 1900s,\nit had gone entirely unseen by the late 1900s.\nIn 2011, two living Neptune Cup Sponges were discovered in the Singapore Straits, within a marine\nenvironment heavily transformed by coastal reclamation. Since then, populations have been found in\nvarious parts of Southeast Asia. In a region where coastal environments are under sustained pressure,\nthe Neptune Cup Sponge's reappearance in profoundly altered waters is a reminder that the natural\nworld can still surprise."
      }
     ],
-    "meta_node": "3473:3924",
-    "meta_raw": "Section : Waters\nScientific Name / Taxonomy: Cliona patera\nPlace of Production / Findspot: Singapore\nCollection: Lee Kong Chian Natural History Museum\nCaption:\nThe Neptune Cup Sponge (Cliona patera) is shaped like a cup or goblet, growing to over a metre \nin both height and diameter — a scale, by some accounts, large enough for a small child to sit inside \nits basin. It lives in marine soft sediment habitats across the Indo-West Pacific, with populations \nrecorded in Singapore, Thailand, and the islands of Koh Rong Sanloem and Koh Koun in Cambodia. \nThe Neptune Sponge was described by the naturalist Thomas Hardwicke in 1820, thus making it \nthe first sponge species formally described from the island of Singapore. Its unusual shape and \nimmense size captured scientific and public attention for the next two centuries.\nThis specimen in the LKCNHM was collected more than 100 years ago, from a time when the sponge \nwas still a familiar presence in regional waters. Its elegant goblet-like form and unusual size made \nit a coveted museum specimen, fuelling over-collection and rapid decline: abundant in the early 1900s, \nit had gone entirely unseen by the late 1900s.\nIn 2011, two living Neptune Cup Sponges were discovered in the Singapore Straits, within a marine \nenvironment heavily transformed by coastal reclamation. Since then, populations have been found in \nvarious parts of Southeast Asia. In a region where coastal environments are under sustained pressure, \nthe Neptune Cup Sponge's reappearance in profoundly altered waters is a reminder that the natural \nworld can still surprise.",
     "top_image_ref": "27dfed4794552ed367815d33e497ba1367dc0149",
     "top_node": "3473:3919",
     "top_fit": {
@@ -12073,8 +11945,6 @@
       "value": "Contributed by Mr. Thaweesak Thongkham. Maintained in\nthe Repository Rooms (Hong Khlang), Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3473:3953",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nPlace of Production / Findspot: Koh Yo Sub-district, Mueang Songkhla District, Songkhla Province\nMaterial: Natural conch shell (Turbinella pyrum)\nDimensions: Width 19 cm, Length 24 cm, Circumference 22 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Contributed by Mr. Thaweesak Thongkham. Maintained in \nthe Repository Rooms (Hong Khlang), Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "54608347dd29a352da0d52b630e6ae203787e211",
     "top_node": "3473:3948",
     "top_fit": {
@@ -12157,8 +12027,6 @@
       "value": "Contributed by Mr. Thaweesak Thongkham. Maintained in\nthe Repository Rooms (Hong Khlang), Folklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3473:3982",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nPlace of Production / Findspot: Koh Yo Sub-district, Mueang Songkhla District, Songkhla Province\nMaterial: Natural conch shell (Turbinella pyrum)\nDimensions: Width 19 cm, Length 24 cm, Circumference 22 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Contributed by Mr. Thaweesak Thongkham. Maintained in \nthe Repository Rooms (Hong Khlang), Folklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "ce47142d0b666dd2443b738657c8f0dc12b648ca",
     "top_node": "3473:3977",
     "top_fit": {
@@ -12286,8 +12154,6 @@
       "value": "Sourced from Mr. Chinwut Samitimetha.\nExhibited in the Metalwork and Metallurgy Culture Room, Folklore Museum, Institute of\nSouthern Thai Studies. Data recorded on 12 February 1996."
      }
     ],
-    "meta_node": "3473:4010",
-    "meta_raw": "Section : Cosmology Religion & Sprituality\nMaterial: Brass alloy\nDimensions: Width 8.7 cm (note: source text also states 2.7 cm in the body text elsewhere \n— both figures preserved as given in the original), Length 7.4 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Sourced from Mr. Chinwut Samitimetha. \nExhibited in the Metalwork and Metallurgy Culture Room, Folklore Museum, Institute of \nSouthern Thai Studies. Data recorded on 12 February 1996.",
     "top_image_ref": "d8363614af7e044420cc0923dc36e2da6ee474ac",
     "top_node": "3473:4005",
     "top_fit": {
@@ -12374,8 +12240,6 @@
       "value": "Accession No. 2010-00503. Anonymous gift."
      }
     ],
-    "meta_node": "3473:4057",
-    "meta_raw": "Section : Cosmology Religion & Spirituality\nPeriod: Late 19th or early 20th century\nPlace of Production / Findspot: Thailand\nMaterial: Lacquered wood with inlaid mother-of-pearl\nDimensions: Diameter 24.0 cm, Height 15.3cm\nCollection: Asian Civilisations Museum\nOther Information / Object Biography: Accession No. 2010-00503. Anonymous gift.",
     "top_image_ref": "529469f31a23b91395aed72fcb8f13819fd38875",
     "top_node": "3473:4033",
     "top_fit": {
@@ -12475,8 +12339,6 @@
       "value": "Bronze drums are evidence linking advanced metallurgical knowledge to rituals,\nbeliefs, and relationships among people in Southeast Asia. They have been found in numerous areas,\nincluding southern China, Myanmar, Thailand, Laos, Cambodia, Malaysia, Indonesia, and the Philippines.\nIt is believed that bronze drums were used in prayers for rain and fertile soil. In some regions, they were\nalso associated with death rituals. Furthermore, some drums are decorated with aquatic animal motifs\nsuch as frogs, pairs of frogs, or shellfish."
      }
     ],
-    "meta_node": "3473:4068",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nPeriod: Prehistoric period\nPlace of Production / Findspot: Thung Yang District, Uttaradit Province\nDimensions: Height 53 cm, Diameter 65 cm\nCollection: National Museum Bangkok\nSpecimen/Object biography: Discovered in Thung Yang District, Uttaradit Province. \nSent by Mr. Hueng Mongkol in 1927.\nOther Information: Bronze drums are evidence linking advanced metallurgical knowledge to rituals, \nbeliefs, and relationships among people in Southeast Asia. They have been found in numerous areas, \nincluding southern China, Myanmar, Thailand, Laos, Cambodia, Malaysia, Indonesia, and the Philippines. \nIt is believed that bronze drums were used in prayers for rain and fertile soil. In some regions, they were \nalso associated with death rituals. Furthermore, some drums are decorated with aquatic animal motifs \nsuch as frogs, pairs of frogs, or shellfish.",
     "top_image_ref": "8fd8ed15d394606ff7b71fd4c56fdf288daa8130",
     "top_node": "3473:4063",
     "top_fit": {
@@ -12576,8 +12438,6 @@
       "value": "Conch shells are religious utensils used in Vajrayana (Tantric)\nBuddhist rituals. They are used to hold water, and the water inside is considered sacred."
      }
     ],
-    "meta_node": "3473:4097",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nPeriod: 12th century\nPlace of Production / Findspot: Phnom Dongrek Kiln, Buriram Province\nMaterial: Stoneware\nDimensions: Height 16 cm, Length 25 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: Conch shells are religious utensils used in Vajrayana (Tantric) \nBuddhist rituals. They are used to hold water, and the water inside is considered sacred.",
     "top_image_ref": "2f620d0990ad26d5c03ab90a17e447bb5c348a05",
     "top_node": "3473:4092",
     "top_fit": {
@@ -12696,8 +12556,6 @@
       "value": "Baba & Nyonya Heritage Museum"
      }
     ],
-    "meta_node": "3473:4125",
-    "meta_raw": "Section : Ceremonies Rituals & Festivals\nPeriod: 18th century\nPlace of Production / Findspot: Chaozhou, China\nMaterial: Papaya, camphor wood, carved and gilded with lacquer painting\nDimensions: Body — Height 23.5 cm, Width 14 cm, Length 34 cm; Cover — Height 17 cm, Width 13.5 cm, Length 34 cm\nCollection: Baba & Nyonya Heritage Museum",
     "top_image_ref": "27a86d08473a47193fb7c3f97942c9cdd46beb78",
     "top_node": "3473:4120",
     "top_fit": {
@@ -12782,8 +12640,6 @@
       "value": "Exhibited in the Coins and Currency Room (Hong Rian lae Ngoentra),\nFolklore Museum, Institute of Southern Thai Studies."
      }
     ],
-    "meta_node": "3473:4153",
-    "meta_raw": "Section : Trade and Maritime Navigation\nPlace of Production / Findspot: Pak Phanang District, Nakhon Si Thammarat Province\nMaterial: Cowrie shell; metal (replica shell money)\nDimensions: Bia Chan Cowrie Group — average length 1.5–2.5 cm per shell. Bia Nang Cowrie Group \n— average length 3.5–5.0 cm per shell. Replica Metal Shell Money (Bia Loha) — average length 1.5–2.2 cm, \nwidth 1.0–1.4 cm per piece.\nCollection: Folklore Museum, The Institute for Southern Thai Studies\nOther Information / Object Biography: Exhibited in the Coins and Currency Room (Hong Rian lae Ngoentra), \nFolklore Museum, Institute of Southern Thai Studies.",
     "top_image_ref": "73730ed25f57ed2576ea6231a0d6c93fdfbb6810",
     "top_node": "3473:4148",
     "top_fit": {
@@ -12866,8 +12722,6 @@
       "value": "Baba & Nyonya Heritage Museum"
      }
     ],
-    "meta_node": "3473:4181",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: 18th century\nPlace of Production / Findspot: Guangdong, China\nMaterial: Ebony wood, carved and inlaid with handcrafted mother-of-pearl\nDimensions: Table — Diameter 115 cm, Height 87 cm; Stool — Height 50.5 cm, Width 35 cm, Length 45 cm\nCollection: Baba & Nyonya Heritage Museum",
     "top_image_ref": "0ba79979c814cf5a64f672737dd5a0dffd7b3fb9",
     "top_node": "3473:4176",
     "top_fit": {
@@ -12951,8 +12805,6 @@
       "value": "National Museum Indonesia"
      }
     ],
-    "meta_node": "3473:4209",
-    "meta_raw": "Section : Crafts of Everyday\nPeriod: Early 19th century\nPlace of Production / Findspot: Maluku, Indonesia\nMaterial: Seashells, rattan\nDimensions: Width 3 cm, Diameter 19 cm\nCollection: National Museum Indonesia",
     "top_image_ref": "58fe33e1ceb0595b982c5b8b31c24ad6152d5489",
     "top_node": "3473:4204",
     "top_fit": {
@@ -13052,8 +12904,6 @@
       "value": "Exhibited at Phra Thinang Phrommetthada (Lower Floor),\nPhra Wiman Complex, National Museum Bangkok."
      }
     ],
-    "meta_node": "3473:4237",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nPeriod: 20th century AD\nPlace of Production / Findspot: Vietnam\nMaterial: Wood, mother of pearl\nDimensions: Length 73 cm\nCollection: National Museum Bangkok\nOther Information / Object Biography: Exhibited at Phra Thinang Phrommetthada (Lower Floor), \nPhra Wiman Complex, National Museum Bangkok.",
     "top_image_ref": "e77030efaac4104909a66f69a65c1a512b19923c",
     "top_node": "3473:4232",
     "top_fit": {
@@ -13121,8 +12971,6 @@
       "value": "National Museum Bangkok"
      }
     ],
-    "meta_node": "3473:4265",
-    "meta_raw": "Section : Ruling Diplomacy & Defense\nCollection: National Museum Bangkok",
     "top_image_ref": "db46ce24fbe6ec13896b088c15c5b9f762da6b1b",
     "top_node": "3473:4260",
     "top_fit": {
