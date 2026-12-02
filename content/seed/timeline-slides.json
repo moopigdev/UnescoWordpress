@@ -4,8 +4,8 @@
    "figma_file_key": "EhcqSXTMEArlrfSGUQVCwl",
    "page": "3101:609 \"Page : Detail Zone4 ALL\"",
    "section": "3380:6109 \"Section 55\"",
-   "lastModified": "2026-11-18T10:16:00Z",
-   "version": "2423151963173076093",
+   "lastModified": "2026-11-30T10:44:44Z",
+   "version": "2427608922680159152",
    "extracted_by": "design-dev zone4slides-1118 (design/tools/build-zone4slides-1118.py)"
   },
   "decision": "D62 (2026-11-18) · BACKLOG #44",
@@ -24,9 +24,9 @@
   },
   "counts": {
    "animals": 16,
-   "slide_frames": 125,
+   "slide_frames": 126,
    "reflections": 16,
-   "distinct_image_refs": 474,
+   "distinct_image_refs": 478,
    "refs_without_file": 0
   },
   "asset_files": {
@@ -292,6 +292,10 @@
    "110cbc8a60ebac973320b59b9ef4bc5522429d3e": "design/assets/zone4-slides/110cbc8a60ebac973320b59b9ef4bc5522429d3e.png",
    "50f9d801484729f5997a072cbc3dad1baaa27fd4": "design/assets/zone4-slides/50f9d801484729f5997a072cbc3dad1baaa27fd4.png",
    "92abece6234ae491b6658c321d5baa7b68835ea0": "design/assets/zone4-slides/92abece6234ae491b6658c321d5baa7b68835ea0.png",
+   "123f336c843eb66e2c5e4e786ee4053c7e69f1a3": "design/assets/123f336c843eb66e2c5e4e786ee4053c7e69f1a3.png",
+   "62808879e8170b242980950a0738bb37f04483c8": "design/assets/zone4-slides/62808879e8170b242980950a0738bb37f04483c8.png",
+   "74a113db05d9fc3fe1fe9eaac90536a3b2d58f68": "design/assets/zone4-slides/74a113db05d9fc3fe1fe9eaac90536a3b2d58f68.png",
+   "363f066c721230ea031ebfbeb67314916fa0ddbc": "design/assets/zone4-slides/363f066c721230ea031ebfbeb67314916fa0ddbc.png",
    "516da04935207c1ba47b37735d68906f1688568a": "design/assets/516da04935207c1ba47b37735d68906f1688568a.png",
    "e3408c04cd43f56e842b4b98e6ba8705937a9eb8": "design/assets/zone4-slides/e3408c04cd43f56e842b4b98e6ba8705937a9eb8.png",
    "b3318bb07b80b37b20d7cb1bcce38d0869aa8069": "design/assets/zone4-slides/b3318bb07b80b37b20d7cb1bcce38d0869aa8069.png",
@@ -7007,7 +7011,7 @@
    "first_frame": "3468:5084",
    "frame_count": 5
   },
-  "trail_object_count": 5,
+  "trail_object_count": 6,
   "items": [
    {
     "order": 1,
@@ -7087,9 +7091,7 @@
     ],
     "steps_count": 3,
     "steps_distinct_runs": 3,
-    "notes": [
-     "ไม่อยู่ trails.json object_slugs ของ trail นี้"
-    ]
+    "notes": []
    },
    {
     "order": 2,
@@ -7467,7 +7469,7 @@
   "figma_row": {
    "label": "Horse",
    "first_frame": "3470:5170",
-   "frame_count": 6
+   "frame_count": 7
   },
   "trail_object_count": 7,
   "items": [
@@ -7879,6 +7881,105 @@
    {
     "order": 5,
     "figma_frame": "Horse 5",
+    "node": "3554:2900",
+    "frame_size": [
+     1472,
+     940
+    ],
+    "object_slug": "traditional-maritime-boxes-in-horse-design",
+    "object_match": "override",
+    "title": "Traditional maritime boxes in horse design",
+    "title_raw": "Traditional maritime boxes in horse design",
+    "title_node": "3554:2901",
+    "meta": [
+     {
+      "label": "Section",
+      "value": "Trade and Maritime Navigation"
+     },
+     {
+      "label": "Period",
+      "value": "Twentieth century CE"
+     },
+     {
+      "label": "Material",
+      "value": "Hardwood"
+     },
+     {
+      "label": "Dimensions",
+      "value": "Length 45 cm, height 23 cm, width 11.5 cm"
+     },
+     {
+      "label": "Collection",
+      "value": "Folklore Museum, The Institute for Southern Thai Studies, Thailand"
+     },
+     {
+      "label": "Other information / Object biography",
+      "value": "Sourced from the personal collection of Mr Hem Sando Sen,\nHouse No. 22, Village No. 8, Koh Taeo Sub-district, Mueang Songkhla District, Songkhla Province (ritual donation).\nExhibited in the Recreation Exhibition Room (Hong Nanthanakon), Folklore Museum, Institute of Southern Thai Studies."
+     }
+    ],
+    "meta_node": "3554:2907",
+    "meta_raw": "Section : Trade and Maritime Navigation\nPeriod: Twentieth century CE\nMaterial: Hardwood\nDimensions: Length 45 cm, height 23 cm, width 11.5 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies, Thailand\nOther information / Object biography: Sourced from the personal collection of Mr Hem Sando Sen, \nHouse No. 22, Village No. 8, Koh Taeo Sub-district, Mueang Songkhla District, Songkhla Province (ritual donation). \nExhibited in the Recreation Exhibition Room (Hong Nanthanakon), Folklore Museum, Institute of Southern Thai Studies.",
+    "top_image_ref": "123f336c843eb66e2c5e4e786ee4053c7e69f1a3",
+    "top_node": "3554:2902",
+    "top_fit": {
+     "mode": "STRETCH",
+     "transform": [
+      [
+       1.1986,
+       0.0,
+       -0.09909
+      ],
+      [
+       0.0,
+       0.90343,
+       0.04624
+      ]
+     ]
+    },
+    "large_image_ref": "62808879e8170b242980950a0738bb37f04483c8",
+    "large_node": "3554:2916",
+    "large_fit": {
+     "mode": "FILL"
+    },
+    "large_size": [
+     352,
+     282
+    ],
+    "steps": [
+     "74a113db05d9fc3fe1fe9eaac90536a3b2d58f68",
+     "363f066c721230ea031ebfbeb67314916fa0ddbc",
+     "62808879e8170b242980950a0738bb37f04483c8"
+    ],
+    "steps_nodes": [
+     "3554:2910",
+     "3554:2912",
+     "3554:2914"
+    ],
+    "steps_fit": [
+     {
+      "mode": "FILL"
+     },
+     {
+      "mode": "FILL"
+     },
+     {
+      "mode": "FILL"
+     }
+    ],
+    "steps_size": [
+     352,
+     282
+    ],
+    "steps_count": 3,
+    "steps_distinct_runs": 3,
+    "notes": [
+     "P-560: Figma meta_raw ขึ้นต้น \"SSection\" (พิมพ์ผิด) → meta[0].label = Section · meta_raw คงเดิม"
+    ],
+    "meta_raw_figma": "SSection : Trade and Maritime Navigation\nPeriod: Twentieth century CE\nMaterial: Hardwood\nDimensions: Length 45 cm, height 23 cm, width 11.5 cm\nCollection: Folklore Museum, The Institute for Southern Thai Studies, Thailand\nOther information / Object biography: Sourced from the personal collection of Mr Hem Sando Sen, \nHouse No. 22, Village No. 8, Koh Taeo Sub-district, Mueang Songkhla District, Songkhla Province (ritual donation). \nExhibited in the Recreation Exhibition Room (Hong Nanthanakon), Folklore Museum, Institute of Southern Thai Studies."
+   },
+   {
+    "order": 6,
+    "figma_frame": "Horse 6",
     "node": "3470:5247",
     "frame_size": [
      1314,
@@ -7965,8 +8066,8 @@
     "notes": []
    },
    {
-    "order": 6,
-    "figma_frame": "Horse 6",
+    "order": 7,
+    "figma_frame": "Horse 7",
     "node": "3470:5263",
     "frame_size": [
      1164,
