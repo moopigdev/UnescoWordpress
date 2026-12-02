@@ -3,7 +3,7 @@
  * Importer: Zone 4 slides of the 16 animals other than the elephant (D62 · task zone4slides-1118 · DESIGN-SPEC §4.5d ·
  * seed content/seed/timeline-slides.json · CONTENT-MODEL §3 + §4).
  *
- * Data: one `timeline_item` per slide (import key `timeline:<trail slug>:<order>` — the elephant's keys are
+ * Data: one `timeline_item` per slide (import key `timeline:<trail slug>:<order>` (sh_slide_import_key: Horse 5-7 keep the old keys) — the elephant's keys are
  * `timeline:elephant:<n>` and are never touched): post_title = the slide title (Figma text) · sh_trail · sh_object · sh_card_order ·
  * sh_card_meta = the Figma info text · sh_thumbnail = top image 250×141 (on the line + mini-map) · sh_step_1..3 = the bottom row
  * (adjacent duplicates dropped) · no bottom row (Bird 1) = sh_below_image = the large image. Reflection = term meta of the trail
@@ -23,6 +23,30 @@ if ( ! defined( 'ABSPATH' ) && ! defined( 'SH_IMPORT_CLI' ) && 'cli' !== PHP_SAP
 }
 
 require_once __DIR__ . '/slide-image.php';
+
+/**
+ * Slides whose order moved after the first import (D82 · horse4: Horse got a new slide 5 → Nang Talung 5→6, Cake Molds 6→7):
+ * trail slug => object slug => the key part. The key stays what the first import made (`timeline:horse:5` / `:6`), the new
+ * slide gets its object slug — so a site imported before and a fresh import find the same posts. Other slides: key = order.
+ */
+const SH_SLIDE_KEY_PARTS = array(
+	'horse' => array(
+		'nang-talung-puppetry-horse'                                      => '5',
+		'wooden-cold-press-cake-molds-with-elephant-horse-and-fowl-motifs' => '6',
+		'traditional-maritime-boxes-in-horse-design'                      => 'traditional-maritime-boxes-in-horse-design',
+	),
+);
+
+/**
+ * Import key of a slide: `timeline:<trail>:<key part>` (the elephant's `timeline:elephant:<n>` are never touched here).
+ *
+ * @param string               $trail Trail slug.
+ * @param array<string, mixed> $it    Seed item.
+ */
+function sh_slide_import_key( string $trail, array $it ): string {
+	$obj = isset( $it['object_slug'] ) ? (string) $it['object_slug'] : '';
+	return 'timeline:' . $trail . ':' . ( isset( SH_SLIDE_KEY_PARTS[ $trail ][ $obj ] ) ? SH_SLIDE_KEY_PARTS[ $trail ][ $obj ] : (int) $it['order'] );
+}
 
 /** Folder (inside the assets dir / bundle) of the baked slide images. */
 const SH_SLIDES_WEB_DIR = 'zone4-slides-web';
@@ -220,7 +244,7 @@ function sh_import_slides( array $slides ): bool {
  */
 function sh_import_slide_item( array $slides, WP_Term $term, array $it ): bool {
 	$n   = (int) $it['order'];
-	$key = 'timeline:' . $term->slug . ':' . $n;
+	$key = sh_slide_import_key( $term->slug, $it );
 	$ttl = (string) $it['title'];
 	list( $id, $write ) = sh_imp_post(
 		'timeline_item',
