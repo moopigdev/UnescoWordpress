@@ -176,8 +176,8 @@
      "order": 8,
      "row": 2,
      "col": 3,
-     "object_slug": null,
-     "match_basis": null,
+     "object_slug": "sumatran-serow",
+     "match_basis": "tile+hover",
      "tile_name": "Ele 17",
      "tile_ref": "17ca901679fbccd2201ee208d5718a801ad1f905",
      "hover_ref": "ae0eeb5d0b3083ca430f5b2931eb08ac018c450a",
@@ -191,7 +191,9 @@
       184.0
      ],
      "candidate_slug": "sumatran-serow",
-     "candidate_basis": "component set \"Buffalo 6\" (Materials section \"Buffalo\" 3377:5538 · variant 3377:5555) = ช่องที่ 6 ของ Buffalo trail · sumatran-serow = วัตถุ Buffalo ที่ seed ถือไว้เป็นลำดับ 6 (trail_order null · hold_no_frame_in_figma_2026_11_17 · ไม่มี frame รายละเอียดใน Figma) · D57: ช่องนี้แสดงภาพ ไม่ลิงก์ (object_slug null)"
+     "candidate_basis": "component set \"Buffalo 6\" (Materials section \"Buffalo\" 3377:5538 · variant 3377:5555) = ช่องที่ 6 ของ Buffalo trail · sumatran-serow = วัตถุ Buffalo ที่ seed ถือไว้เป็นลำดับ 6 (trail_order null · hold_no_frame_in_figma_2026_11_17 · ไม่มี frame รายละเอียดใน Figma) · D57: ช่องนี้แสดงภาพ ไม่ลิงก์ (object_slug null)",
+     "trail": "buffalo",
+     "d81_note": "2026-12-02 D81: ช่องนี้ลิงก์ได้แล้ว (เดิม object_slug null · D57) · tile_ref/hover_ref = ภาพช่อง 6 ของ Buffalo trail"
     },
     {
      "order": 9,

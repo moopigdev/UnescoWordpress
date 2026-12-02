@@ -2660,9 +2660,10 @@
     "perminaken",
     "monk-s-alms-bowl",
     "buffalo-shaped-water-container",
-    "calapa-with-buffalo-shape"
+    "calapa-with-buffalo-shape",
+    "sumatran-serow"
    ],
-   "object_count": 5,
+   "object_count": 6,
    "title_on_trail_page": "Buffalo Trail",
    "title_on_trail_page_raw": "Buffalo Trail",
    "description": "The water buffalo (Bubalus bubalis) has lived alongside the peoples of Southeast Asia for centuries. Domesticated from wild ancestors, it became an indispensable companion in monsoon agriculture, wet-rice fields and the village economies that sustained communities across the region. Through its role in farming and daily life, the buffalo has helped shape both the landscapes and livelihoods of Southeast Asia.",
@@ -2678,7 +2679,7 @@
    "trail_page_layout": {
     "frame_size": [
      1440.0,
-     1184.0
+     1416.0
     ],
     "cover": [
      160.0,
@@ -2708,7 +2709,7 @@
     "title_color": "#212529",
     "back_button": [
      160.0,
-     1088.0,
+     1320.0,
      115.0,
      50.0
     ]
@@ -2788,27 +2789,41 @@
      ],
      "object_slug": "calapa-with-buffalo-shape",
      "frame_id": "1079:573"
+    },
+    {
+     "order": 6,
+     "tile_image_ref": "17ca901679fbccd2201ee208d5718a801ad1f905.png",
+     "tile_image_hover_ref": "ae0eeb5d0b3083ca430f5b2931eb08ac018c450a.png",
+     "tile_node": "3552:3983",
+     "tile_hover_node": "3377:5556",
+     "bbox": [
+      160.0,
+      1063.2,
+      184.0,
+      184.0
+     ],
+     "object_slug": "sumatran-serow",
+     "frame_id": "1080:1510"
     }
    ],
    "tile_bg_page_sampled": "#DEDCC3",
-   "tiles_total": 5,
+   "tiles_total": 6,
    "figma_2026_11_17": {
     "lastModified": "2026-11-17T03:50:23Z",
     "page_frame": "3377:4633",
     "materials_section": "3377:5466"
    },
-   "materials_without_tile": [
-    {
-     "materials_set": "3377:5554",
-     "set_name": "Buffalo 6",
-     "default_ref": "17ca901679fbccd2201ee208d5718a801ad1f905.png"
-    }
-   ],
    "cover_crop_ref": "3114e8d68368447995ae59b86fca1bb2c528c5b5.crop-3377-4636.png",
    "cover_crop_size": [
     2240,
     980
-   ]
+   ],
+   "figma_2026_12_02": {
+    "lastModified": "2026-11-30T10:44:44Z",
+    "page_frame": "3377:4633",
+    "tile_rows": "Frame 114549 3552:4005 [160,829.2 1120×418] = แถว 1 (Frame 114472 · 5 ช่อง) + แถว 2 (Frame 114473 3552:3981 · ช่อง 6 ที่ x=160) · ช่องไฟ 50",
+    "by": "serow (D81)"
+   }
   },
   {
    "slug": "phoenix",

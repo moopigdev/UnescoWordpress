@@ -23266,7 +23266,61 @@
     "buffalo"
    ],
    "collection": "Lee Kong Chian Natural History Museum",
+   "period": "1930",
+   "place_of_production": "Malaysia",
+   "scientific_name": "Capricornis sumatraensis (Bechstein, 1799); Artiodactyla: Bovidae",
    "caption": "The Sumatran serow (Capricornis sumatraensis) is a rugged goat-antelope that lives on steep, forested mountains in Sumatra and the Thai-Malay Peninsula. It can be identified by its coarse dark coat, pale patches on the throat and face, a stiff upright mane, and short, slightly curved horns that both males and females have. This skull specimen is on display at the LKCNHM gallery. Serows are found in rugged rainforest between about 200 and 3,000 meters in elevation. They are able to move confidently along cliffs and rocky ledges, often staying near hillsides and caves which give them shelter and safe vantage points. Because they need large, connected areas of wild hillside forest, their presence helps scientists judge how healthy and intact these landscapes are. The serow is well-known across Sumatra. In local languages it is sometimes called the \"forest goat,\" and it appears in stories about their amazing climbing skills. Tales have been told of how serows sleep while hanging by their horns or hook their horns into rock to scale cliffs, highlighting their agility, even if they are not literally true. Historically, serows have been hunted for food and for parts used in traditional medicine. Illegal trade continues to threaten them in Indonesia despite existing laws. The Sumatran serow is listed as Vulnerable on the IUCN Red List, mainly due to poaching and habitat loss. Protecting steep forest habitats, limiting road-building, and stopping illegal trade are key steps to keep this unique mountain mammal from disappearing.",
+   "info_rows": [
+    {
+     "label": "Scientific Name / Taxonomy",
+     "key": "scientific_name",
+     "value": "Capricornis sumatraensis (Bechstein, 1799); Artiodactyla: Bovidae"
+    },
+    {
+     "label": "Period",
+     "key": "period",
+     "value": "1930"
+    },
+    {
+     "label": "Place of Production / Findspot",
+     "key": "place_of_production",
+     "value": "Malaysia"
+    },
+    {
+     "label": "Collection",
+     "key": "collection",
+     "value": "Lee Kong Chian Natural History Museum"
+    }
+   ],
+   "trail_order": {
+    "buffalo": 6
+   },
+   "detail_style": {
+    "panel_bg": "#DEDCC3",
+    "title_color": "#212529",
+    "text_color": "#495057",
+    "collection_color": "#343A40",
+    "meta_color": "#343A40",
+    "source_frame": "1080:1510"
+   },
+   "detail_style_mode": "generic",
+   "primary_frame": "1080:1510",
+   "hero_video_src": "Buffalo/Sumatran Serow.webm",
+   "hero_video_by_trail": {
+    "buffalo": "Buffalo/Sumatran Serow.webm"
+   },
+   "tile_image_ref": "17ca901679fbccd2201ee208d5718a801ad1f905.png",
+   "tile_image_hover_ref": "ae0eeb5d0b3083ca430f5b2931eb08ac018c450a.png",
+   "tiles_by_trail": {
+    "buffalo": {
+     "order": 6,
+     "tile_image_ref": "17ca901679fbccd2201ee208d5718a801ad1f905.png",
+     "tile_image_hover_ref": "ae0eeb5d0b3083ca430f5b2931eb08ac018c450a.png",
+     "tile_node": "3552:3983",
+     "tile_hover_node": "3377:5556",
+     "materials_set": "3377:5554"
+    }
+   },
    "figma": [
     {
      "page": "Page 2.1 ALL GIF trails",
@@ -23276,8 +23330,8 @@
      "section_name_in_figma": "Buffalo Trails",
      "title_node": "1080:1534",
      "caption_node": "1080:1536",
-     "collection_node": "1080:1535",
-     "meta_node": null,
+     "collection_node": null,
+     "meta_node": "3377:4457",
      "hero_images": [
       {
        "node": "1080:1514",
@@ -23375,8 +23429,8 @@
      ],
      "style": {
       "frame_size": [
-       1440,
-       1739
+       1440.0,
+       1862.0
       ],
       "hero": [
        {
@@ -23392,7 +23446,7 @@
       ],
       "back_button": [
        160.0,
-       1640.0,
+       1763.0,
        115.0,
        50.0
       ],
@@ -23408,7 +23462,7 @@
          160.0,
          1020.0,
          740.0,
-         600.0
+         700.0
         ]
        },
        {
@@ -23424,30 +23478,90 @@
       ],
       "panel_gap": 22.0,
       "panel_node": "1080:1532",
-      "panel_bg": "#E1DEC6",
+      "panel_bg": "#DEDCC3",
       "panel_has_fill": true,
-      "panel_y": 960,
-      "panel_h": 779,
-      "title_color": "#534741",
+      "panel_y": 960.0,
+      "panel_h": 902.0,
+      "title_color": "#212529",
       "collection_color": "#343A40",
       "caption_color": "#495057",
-      "meta_color": null
+      "meta_color": "#343A40",
+      "text_col": {
+       "node": "1080:1533",
+       "name": "Frame 12683",
+       "bbox": [
+        160.0,
+        1020.0,
+        740.0,
+        700.0
+       ],
+       "padding_top": 0
+      },
+      "image_col": {
+       "node": "1080:1537",
+       "name": "Frame 12760",
+       "bbox": [
+        922.0,
+        1020.0,
+        358.0,
+        377.0
+       ]
+      },
+      "images": [
+       {
+        "order": 1,
+        "node": "1080:1538",
+        "name": "ex 3",
+        "bbox": [
+         922.0,
+         1140.0,
+         358.0,
+         257.0
+        ],
+        "radius": 0,
+        "scale_mode": "STRETCH",
+        "source_image": "ca0459166c96140444dcc3ff38129c7c2e9c9fab",
+        "crop_ref": "ca0459166c96140444dcc3ff38129c7c2e9c9fab.crop-1080-1538.png",
+        "crop_size": [
+         716,
+         514
+        ],
+        "image_transform": [
+         [
+          0.950489,
+          0.0,
+          0.000136
+         ],
+         [
+          0.0,
+          0.909779,
+          0.088793
+         ]
+        ],
+        "crop_scale": 2.0
+       }
+      ]
+     },
+     "is_primary": true,
+     "hero_video_src": "Buffalo/Sumatran Serow.webm",
+     "hero_gif_nodes": [
+      "1080:1514",
+      "1080:1515",
+      "1080:1516",
+      "1080:1517",
+      "1080:1518",
+      "1080:1519",
+      "1080:1520",
+      "1080:1531"
+     ],
+     "figma_2026_12_02": {
+      "lastModified": "2026-11-30T10:44:44Z",
+      "note": "frame 1080:1510 สูง 1862 (เดิม 1739) · เพิ่มบล็อก meta 3377:4457 (Scientific Name · Period · Place · Collection) · panel_bg/title เปลี่ยนเป็น generic #DEDCC3/#212529 (seed เดิม #E1DEC6/#534741 ล้าสมัย)"
      }
     }
    ],
-   "detail_style": {
-    "panel_bg": "#E1DEC6",
-    "title_color": "#534741",
-    "collection_color": "#343A40",
-    "text_color": "#495057",
-    "source_frame": "1080:1510"
-   },
-   "status": [
-    "only_in_page_2_1",
-    "hold_no_frame_in_figma_2026_11_17"
-   ],
-   "trail_order": {},
-   "hero_video_src": "Buffalo/Sumatran Serow.webm"
+   "status": [],
+   "d81_note": "2026-12-02 D81: เปิดใช้ (เดิม hold_no_frame_in_figma_2026_11_17 · D57) · Figma lastModified 2026-11-30T10:44:44Z"
   },
   {
    "slug": "blue-and-white-qinghua-porcelain-plate",
