@@ -2160,19 +2160,19 @@ flex space-between · กึ่งกลางแนวตั้ง · **ซ้�
 **CPT `event`** (public · `/event/<slug>/` · supports: title · editor · thumbnail · revisions · ไม่มี archive) · admin menu "Events" · **taxonomy `event_category`** (non-hierarchical หรือ hierarchical ตามที่ wp-dev เห็นสมควร · admin เพิ่ม/แก้/ลบเองได้ · ตั้งต้น 4 ตัว Exhibition · Workshop · Talk · Tour `[S]`) · **ผูก trail** = หลาย term ของ taxonomy `trail` ที่มีอยู่ (§4 CONTENT-MODEL · 17 term) หรือ relation เทียบเท่า (wp-dev เลือก)
 | ฟิลด์ | ชนิด | จำเป็น | มาจาก Sheet `[S]` | ตัวอย่างจาก seed | หน้าที่ใช้ |
 |---|---|---|---|---|---|
-| (post_title) `title` | text | ✔ | title | "[Sample] Shared Heritage Exhibition" | List · Grid · Details H1 |
-| `sh_ev_start_date` | date (`Y-m-d`) | ✔ | start_date | "2026-12-03" | ทุกหน้า |
-| `sh_ev_end_date` | date | ✖ (ว่าง = วันเดียว · ต้อง ≥ start) | end_date | "2026-12-09" / null | หลายวัน |
-| `sh_ev_all_day` | true/false | ✔ (ค่าเริ่ม false) | All Day | true | เวลา |
-| `sh_ev_start_time` / `sh_ev_end_time` | time (`H:i` 24 ชม.) | ✖ (ซ่อน/ไม่ใช้เมื่อ all_day) | start_time / end_time | "10:00" / "12:30" | เวลา |
-| `sh_ev_summary` | textarea (plain · ≤ 280 อักขระ แนะนำ) | ✖ | summary | "Sample event for preview only…" | List (clamp 3 บรรทัด) · Details (fallback) |
-| (post_content) `description` | editor (rich · kses: p br strong em a ul ol li h2 h3 blockquote) | ✖ | description | `<p>…</p>` | Details §15.9 #6 |
-| `sh_ev_location` | text | ✖ (Sheet "จำเป็น" แต่ "Online" ก็ได้ → ไม่บังคับ แต่ว่าง = ไม่แสดงแถว) | location / venue | "Asian Civilisations Museum, Singapore" · "Online" | List · Details |
-| (taxonomy) `event_category` | term[] | ✔ แนะนำ (Sheet "จำเป็นมาก" → **ไม่บังคับ**แต่ admin เตือน) | category / tags | ["exhibition","workshop"] | chip · Filter |
-| (taxonomy `trail`) | term[] | ✖ | โซน/เส้นทางสัตว์ | ["elephant","garuda"] | chip B → `/trail/<slug>/` |
-| `sh_ev_detail_url` | url (ภายนอก · `https`) | ✖ | detail_url | "https://example.org/…" / null | ปุ่ม Register (Details) — ⛔ ไม่ใช่ปลายทางปุ่ม Details ใน List |
-| (featured image) | image | ✖ | — (D83(1) รูปปก optional) | seed `image_ref` | Details เท่านั้น (4:3 cover) |
-**ตรวจฝั่ง admin (wp-dev):** start_date ว่าง = ไม่ให้เผยแพร่ · end < start = แจ้งและไม่บันทึกค่าพัง · end_time ≤ start_time ในวันเดียว = เตือน · `detail_url` ต้อง `http(s)` · คอลัมน์ในรายการ admin: วันที่เริ่ม (เรียงได้ · ค่าเริ่มเรียงตามนี้) · หมวด
+| (post_title) `title` | text | ✔ (D83(6)) | title | "[Sample] Shared Heritage Exhibition" | List · Grid · Details H1 |
+| `sh_ev_start_date` | date (`Y-m-d`) | ✔ (D83(6)) | start_date | "2026-12-03" | ทุกหน้า |
+| `sh_ev_end_date` | date | ✔ **เผยแพร่ไม่ได้ถ้าว่าง** (D83(6)) — **วันเดียว = เติมเท่า start_date ให้อัตโนมัติ** (admin: เติมตอนบันทึก/เผยแพร่ · importer: เติมตอน import) · ต้อง ≥ start | end_date | "2026-12-09" · seed ใช้ `null` ได้ = importer เติม = start_date | หลายวัน |
+| `sh_ev_all_day` | true/false | ✔ (ค่าเริ่ม false) — ต้องติ๊ก **หรือ** กรอกเวลาเริ่ม–สิ้นสุด (D83(6)) | All Day | true | เวลา |
+| `sh_ev_start_time` / `sh_ev_end_time` | time (`H:i` 24 ชม.) | ✔ **ทั้งคู่ เมื่อไม่ติ๊ก All Day** (D83(6) · เผยแพร่ไม่ได้ถ้าไม่ติ๊กและขาดตัวใดตัวหนึ่ง) · ซ่อน/ไม่ใช้เมื่อ all_day | start_time / end_time | "10:00" / "12:30" | เวลา |
+| `sh_ev_summary` | textarea (plain · ≤ 280 อักขระ แนะนำ) | ✔ (D83(6)) | summary | "Sample event for preview only…" | List (clamp 3 บรรทัด) · Details (fallback) |
+| (post_content) `description` | editor (rich · kses: p br strong em a ul ol li h2 h3 blockquote) | ✔ (D83(6)) | description | `<p>…</p>` | Details §15.9 #6 |
+| `sh_ev_location` | text | ✔ (D83(6) · "Online" ใช้ได้) | location / venue | "Asian Civilisations Museum, Singapore" · "Online" | List · Details |
+| (taxonomy) `event_category` | term[] | ✔ **≥ 1 หมวด** (D83(6)) | category / tags | ["exhibition","workshop"] | chip · Filter |
+| (taxonomy `trail`) | term[] | ✖ ไม่บังคับ | โซน/เส้นทางสัตว์ | ["elephant","garuda"] | chip B → `/trail/<slug>/` |
+| `sh_ev_detail_url` | url (ภายนอก · `https`) | ✖ ไม่บังคับ (D83(6): Sheet = "ลิงก์ไปหน้า Details **หรือ** ลิงก์ลงทะเบียน" → ทุกกิจกรรมมีหน้า Details ของเว็บเราอัตโนมัติ = ครบแล้ว) | detail_url | "https://example.org/…" / null | ปุ่ม Register (Details) — ว่าง = ไม่แสดงปุ่ม · ⛔ ไม่ใช่ปลายทางปุ่ม Details ใน List |
+| (featured image) | image | ✖ ไม่บังคับ | — (D83(1) รูปปก optional) | seed `image_ref` | Details เท่านั้น (4:3 cover) |
+**ตรวจฝั่ง admin (wp-dev) — ตาม D83(6) (เจ้าของ "เอาตามชีตระบุ" · แทนข้อเสนอเดิมของ §15 ที่ไม่บังคับ):** **เผยแพร่ (Publish/Schedule/Update ที่เป็น published) ไม่ได้ถ้าขาดข้อใดข้อหนึ่ง:** `title` · `start_date` · `end_date` (วันเดียว → เติม = start_date อัตโนมัติ ไม่ต้องกรอก) · (เวลาเริ่ม + เวลาสิ้นสุด **หรือ** ติ๊ก All Day) · `summary` · `description` · `location` · `event_category` ≥ 1 · **บันทึกเป็น Draft ได้เสมอ** (กรอกไม่ครบไม่หาย) + ข้อความแจ้งในหลังบ้านระบุ**ชื่อช่องที่ขาด** ทีละชื่อ (เช่น "Missing: Summary, Location, Category") · `detail_url` / รูปปก / trail = ไม่บังคับ · ตรวจอื่น: end < start = แจ้งและไม่บันทึกค่าพัง · end_time ≤ start_time ในวันเดียว = เตือน · `detail_url` ต้อง `http(s)` · คอลัมน์ในรายการ admin: วันที่เริ่ม (เรียงได้ · ค่าเริ่มเรียงตามนี้) · หมวด · **seed:** `end_date: null` ในไฟล์ได้ — importer เติม = `start_date` ก่อนบันทึก (กิจกรรมตัวอย่างทุกรายการผ่านเกณฑ์เผยแพร่ครบหลังเติม)
 **Seed → import:** `events-1215.json` `page` + `categories` = import ทุกสภาพแวดล้อม (fresh/refresh) · `sample_events` = **local preview เท่านั้น** (D83(4) ⛔ ห้ามขึ้น staging/prod) — schema ตาม brief + **คีย์เพิ่มที่ใช้ใน seed:** `_meta` (หมายเหตุ) · `labels.*` เกิน 10 ตัว (ตาราง §15.11) · ทุก event ชื่อขึ้นต้น "[Sample] " · `image_ref` = path ใต้ `design/assets/` (ไม่ commit)
 
 ### 15.13 ข้อตัดสินของ design-dev (ไม่มีใน D83/Sheet — ให้ orchestrator อ่าน)

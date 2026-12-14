@@ -5,6 +5,7 @@
   "date": "2026-12-15",
   "note": "page + categories = import every environment. sample_events = LOCAL PREVIEW ONLY (D83(4)) — never staging/prod. Every sample title starts with '[Sample] ' and every summary/description says it is a sample. detail_url uses example.org only. image_ref = path under design/assets/ (not committed) or null. Spec: docs/DESIGN-SPEC.md §15.",
   "labels_extra": "labels beyond the 10 required keys are defined in DESIGN-SPEC §15.11 (calendar, prev_month, next_month, month, year, go, filter_category, filter_selected, apply, clear, empty_filtered, day_n_of_m, from, until, more, date, time, trail_prefix, skip). Tokens: {n} {total}.",
+  "d83_6": "end_date null = single day; importer fills end_date = start_date before saving (publish rule D83(6)). Every sample has title, start/end time or All Day, summary, description, location, >=1 category.",
   "sample_coverage": {
    "all_day": [
     "shared-heritage-exhibition-sample",
@@ -14,10 +15,8 @@
     "animal-trails-folklore-workshop-sample",
     "online-talk-sample",
     "heritage-walk-sample",
+    "evening-tour-sample",
     "curator-talk-sample"
-   ],
-   "start_time_only": [
-    "evening-tour-sample"
    ],
    "multi_day_across_weeks": [
     "shared-heritage-exhibition-sample (3-9 Dec)"
@@ -205,9 +204,9 @@
    "end_date": null,
    "all_day": false,
    "start_time": "17:00",
-   "end_time": null,
-   "summary": "Sample event for preview only — not a real event. A tour with a start time but no end time.",
-   "description": "<p>Sample event for preview only — not a real event. This text only exists so the calendar can be previewed locally.</p><p>Shows the start-time-only format.</p>",
+   "end_time": "18:30",
+   "summary": "Sample event for preview only — not a real event. An evening guided tour on a single day.",
+   "description": "<p>Sample event for preview only — not a real event. This text only exists so the calendar can be previewed locally.</p><p>Used to check a short timed event in the evening.</p>",
    "location": "National Museum of Indonesia",
    "categories": [
     "tour"
