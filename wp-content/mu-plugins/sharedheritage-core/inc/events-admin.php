@@ -172,3 +172,21 @@ function sh_ev_admin_order( $q ): void {
 	$q->set( 'orderby', array( 'sh_ev_has' => 'DESC' === strtoupper( (string) $q->get( 'order' ) ?: 'DESC' ) ? 'DESC' : 'ASC' ) );
 }
 add_action( 'pre_get_posts', 'sh_ev_admin_order' );
+
+/**
+ * D83(6) "a draft always saves, nothing typed is lost": ACF skips saving ALL fields of a post that is being published when a
+ * field fails validation (ACF_Form_Post::save_post → acf_validate_save_post()). For an event, the plain form post (no JS, or the
+ * ajax check failed) must still store what was typed — the guard (events-guard.php · save_post priority 20) then sends an
+ * incomplete event back to draft and names what is really missing. The ajax check (JS "required" marks) keeps its errors.
+ * Malformed dates/times/URLs are dropped by the register_post_meta sanitizers, so they show as "missing" in the notice.
+ */
+function sh_ev_acf_keep_input(): void {
+	if ( wp_doing_ajax() || ! function_exists( 'acf_reset_validation_errors' ) ) {
+		return;
+	}
+	$id = isset( $_POST['_acf_post_id'] ) ? absint( wp_unslash( $_POST['_acf_post_id'] ) ) : ( isset( $_POST['post_ID'] ) ? absint( wp_unslash( $_POST['post_ID'] ) ) : 0 ); // phpcs:ignore WordPress.Security.NonceVerification.Missing -- ACF verified the nonce before validating.
+	if ( $id && 'event' === get_post_type( $id ) ) {
+		acf_reset_validation_errors();
+	}
+}
+add_action( 'acf/validate_save_post', 'sh_ev_acf_keep_input', 99 );

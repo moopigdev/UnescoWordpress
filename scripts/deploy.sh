@@ -206,7 +206,9 @@ if [ "$IMPORT" != 0 ]; then
     "$PHP" -r '$f = $argv[1]; $d = json_decode((string) file_get_contents($f), true); if (!is_array($d)) { fwrite(STDERR, "events-1215.json อ่านไม่ได้\n"); exit(1); } unset($d["sample_events"]); file_put_contents($f, json_encode($d, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n");' "$LB/content/seed/events-1215.json" \
       || sh_die "ตัด sample_events ออกจาก bundle ไม่สำเร็จ"
   fi
-  if grep -rq 'sample_events\|_sh_sample_event' "$LB/content" "$LB/scripts" 2>/dev/null || [ -e "$LB/scripts/dev" ]; then
+  # ตรวจ "คีย์" ไม่ใช่ข้อความ (_meta.note ของ seed เขียนถึง sample_events ได้) → ดูคีย์ในสำเนาที่ตัดแล้ว + marker meta ของ sample ใน scripts/content
+  if [ -f "$LB/content/seed/events-1215.json" ] && "$PHP" -r '$d = json_decode((string) file_get_contents($argv[1]), true); exit(is_array($d) && !array_key_exists("sample_events", $d) ? 0 : 1);' "$LB/content/seed/events-1215.json"; then :; elif [ -f "$LB/content/seed/events-1215.json" ]; then sh_die "bundle ยังมีคีย์ sample_events (D83(4) ห้ามขึ้น server) — หยุด"; fi
+  if grep -rEq '"sample_events"[[:space:]]*:|_sh_sample_event' "$LB/content" "$LB/scripts" 2>/dev/null || [ -e "$LB/scripts/dev" ]; then
     sh_die "bundle ยังมีกิจกรรมตัวอย่าง (D83(4) ห้ามขึ้น server) — หยุด"
   fi
   ORIG=0; NJ=0; JPEGS=""
