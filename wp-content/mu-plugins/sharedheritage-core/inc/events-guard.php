@@ -4,7 +4,7 @@
  * (a one-day event gets the start date automatically) · start + end time OR "All day" · summary · description · location ·
  * at least one category. A draft is always saved, whatever is missing (nothing typed is lost). `detail_url` stays optional.
  *
- * The check runs AFTER the save (priority 20 of save_post_event, and rest_after_insert_event), when the fields and categories
+ * The check runs AFTER the save (`save_post` priority 20 — after ACF stores its fields at 10 — and rest_after_insert_event), when the fields and categories
  * are already stored — so it covers the edit screen, Quick Edit, Bulk Edit, REST and the importer alike. An incomplete event
  * that is being published / scheduled goes back to draft and the admin gets a notice naming what is missing.
  *
@@ -91,15 +91,27 @@ function sh_ev_guard( $post_id ): void {
 	if ( ! $miss ) {
 		return;
 	}
-	remove_action( 'save_post_event', 'sh_ev_guard', 20 );
+	remove_action( 'save_post', 'sh_ev_guard_on_save', 20 );
 	wp_update_post( array( 'ID' => $post_id, 'post_status' => 'draft' ) );
-	add_action( 'save_post_event', 'sh_ev_guard', 20 );
+	add_action( 'save_post', 'sh_ev_guard_on_save', 20 );
 	$uid = get_current_user_id();
 	if ( $uid ) { // Shown once on the next admin page (any path: edit screen · Quick Edit · Bulk Edit).
 		set_transient( 'sh_ev_blocked_' . $uid, array( 'title' => get_the_title( $post_id ), 'missing' => $miss ), 300 );
 	}
 }
-add_action( 'save_post_event', 'sh_ev_guard', 20 );
+/**
+ * `save_post` (not `save_post_event`): ACF stores its fields on `save_post` priority 10 — `save_post_event` fires BEFORE it.
+ * A REST request is checked later by rest_after_insert_event (its meta is written after wp_insert_post).
+ *
+ * @param int $post_id Post id.
+ */
+function sh_ev_guard_on_save( $post_id ): void {
+	if ( defined( 'REST_REQUEST' ) && REST_REQUEST ) {
+		return;
+	}
+	sh_ev_guard( $post_id );
+}
+add_action( 'save_post', 'sh_ev_guard_on_save', 20 );
 add_action( 'rest_after_insert_event', static fn( $post ) => sh_ev_guard( $post instanceof WP_Post ? $post->ID : 0 ) );
 
 /**

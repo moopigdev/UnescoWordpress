@@ -28,6 +28,7 @@ if ( ! post_type_exists( 'event' ) ) {
 require_once dirname( __DIR__ ) . '/import/lib.php';
 require_once dirname( __DIR__ ) . '/import/icc.php';
 require_once dirname( __DIR__ ) . '/import/media.php';
+require_once dirname( __DIR__ ) . '/import/web-image.php';
 
 $sh_mode = (string) ( defined( 'SH_SAMPLE_EVENTS' ) ? constant( 'SH_SAMPLE_EVENTS' ) : getenv( 'SH_SAMPLE_EVENTS' ) );
 
@@ -103,7 +104,7 @@ foreach ( (array) ( $sh_seed['sample_events'] ?? array() ) as $sh_e ) {
 		if ( ! preg_match( '#^[A-Za-z0-9._/-]+$#', $sh_ref ) || false !== strpos( $sh_ref, '..' ) || '.' === $sh_ref[0] ) {
 			echo 'sh-sample-events WARNING: unsafe image_ref ' . $sh_ref . "\n"; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- CLI.
 		} else {
-			$sh_att = sh_imp_attachment( $sh_cfg['assets'] . '/' . $sh_ref, 'event-sample-asset:' . $sh_ref, $sh_title );
+			$sh_att = sh_imp_attachment( $sh_cfg['assets'] . '/' . $sh_ref, 'event-sample-asset:' . $sh_ref, $sh_title, array(), array( 'box' => array( 1040, 780 ), 'crop' => null ) ); // Artwork is ~4096 px: shrink (preview only).
 			if ( $sh_att ) {
 				update_post_meta( $sh_att, '_sh_sample_event', '1' );
 				update_post_meta( $sh_att, '_wp_attachment_image_alt', wp_slash( $sh_title ) );

@@ -128,9 +128,9 @@ function sh_import_refresh_events_1215( string $step ): bool {
 	if ( $post instanceof WP_Post && $post->post_name !== $slug ) {
 		sh_imp_warn( 'events: page got the path "' . $post->post_name . '" instead of "' . $slug . '"' );
 	}
-	$meta = array( 'sh_evp_intro' => isset( $page['intro'] ) ? trim( (string) $page['intro'] ) : '' );
+	$meta = array( 'sh_ev_intro' => isset( $page['intro'] ) ? trim( (string) $page['intro'] ) : '' );
 	foreach ( array_keys( sh_ev_label_defs() ) as $key ) {
-		$meta[ 'sh_evp_label_' . $key ] = isset( $page['labels'][ $key ] ) ? trim( (string) $page['labels'][ $key ] ) : '';
+		$meta[ 'sh_ev_label_' . $key ] = isset( $page['labels'][ $key ] ) ? trim( (string) $page['labels'][ $key ] ) : '';
 	}
 	sh_imp_fill_empty( 'post', $id, $meta, 'events_page' );
 

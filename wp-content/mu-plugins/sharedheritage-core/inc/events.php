@@ -1,7 +1,7 @@
 <?php
 /**
  * Events and Activities (D83 · task events) — data: CPT `event` · taxonomy `event_category` · meta `sh_ev_*` · page labels
- * `sh_evp_*` · admin edit screen (ACF boxes + validation + list columns). Contract: docs/CONTENT-MODEL.md §14.
+ * `sh_ev_intro` · `sh_ev_label_*` · admin edit screen (ACF boxes + validation + list columns). Contract: docs/CONTENT-MODEL.md §14.
  * Read API (query / request / URL): inc/events-query.php · cache: inc/events-cache.php.
  *
  * Same machinery as pages-1125-sh55.php (sh_f / sh_core_meta_args / sh_core_acf_field / sh_core_acf_location): the fields work as
@@ -16,19 +16,38 @@ defined( 'ABSPATH' ) || exit;
 /** Slug of the calendar page (route /events-and-activities/ · template page-events-and-activities.php). */
 const SH_EV_PAGE_SLUG = 'events-and-activities';
 
-/** Page labels (D10): seed key => [field suffix, admin label, default text]. Field = sh_evp_label_<key>. */
+/** Page labels (D10): key => [admin label, default text]. Field = sh_ev_label_<key> (DESIGN-SPEC §15.11 · defaults = seed events-1215.json page.labels). */
 function sh_ev_label_defs(): array {
 	return array(
-		'details'  => array( 'Details button', 'Details' ),
-		'all_day'  => array( 'All-day text', 'All Day' ),
-		'today'    => array( 'Today button', 'Today' ),
-		'list'     => array( 'List view button', 'List' ),
-		'grid'     => array( 'Grid view button', 'Grid' ),
-		'filter'   => array( 'Filter button', 'Filter Calendar' ),
+		'details' => array( 'Details button (list rows)', 'Details' ),
+		'all_day' => array( 'All-day text', 'All Day' ),
+		'today' => array( 'Today button and the "today" tag', 'Today' ),
+		'list' => array( 'List view button', 'List' ),
+		'grid' => array( 'Grid view button', 'Grid' ),
+		'filter' => array( 'Filter button', 'Filter' ),
 		'location' => array( 'Location label', 'Location' ),
-		'empty'    => array( 'Text when a month has no events', 'No events this month.' ),
-		'register' => array( 'Button to the event\'s external link (Details page)', 'Register / More info' ),
-		'back'     => array( 'Back button of the Details page', 'Back' ),
+		'empty' => array( 'Text when a month has no events', 'No events this month.' ),
+		'register' => array( "Button of the Details page that opens the event's outside link", 'Register / More info' ),
+		'back' => array( 'Back button of the Details page', 'Back' ),
+		'calendar' => array( 'Small calendar heading', 'Calendar' ),
+		'prev_month' => array( 'Previous-month arrow (screen-reader name)', 'Previous month' ),
+		'next_month' => array( 'Next-month arrow (screen-reader name)', 'Next month' ),
+		'month' => array( 'Month select label', 'Month' ),
+		'year' => array( 'Year select label', 'Year' ),
+		'go' => array( 'Go button (no-JS month / year)', 'Go' ),
+		'filter_category' => array( 'Filter panel: group heading', 'Category' ),
+		'filter_selected' => array( 'Filter counter name ({n} = number)', '{n} selected' ),
+		'apply' => array( 'Filter panel: Apply button', 'Apply' ),
+		'clear' => array( 'Clear filters link', 'Clear filters' ),
+		'empty_filtered' => array( 'Text when the filters match nothing', 'No events match the selected filters.' ),
+		'day_n_of_m' => array( 'Multi-day line ({n} of {total})', 'Day {n} of {total}' ),
+		'from' => array( 'Multi-day first day: "From 10:00"', 'From' ),
+		'until' => array( 'Multi-day last day: "Until 17:00"', 'Until' ),
+		'more' => array( 'Grid: "+{n} more" link', '+{n} more' ),
+		'date' => array( 'Details page: Date label', 'Date' ),
+		'time' => array( 'Details page: Time label', 'Time' ),
+		'trail_prefix' => array( 'Trail chip name (screen readers)', 'Animal trail:' ),
+		'skip' => array( 'Skip link', 'Skip to events' ),
 	);
 }
 
@@ -52,9 +71,9 @@ function sh_ev_field_groups(): array {
 	);
 	$page = array();
 	foreach ( sh_ev_label_defs() as $k => $def ) {
-		$page[] = sh_f( 'sh_evp_label_' . $k, 'text', $def[0], array( 'instructions' => 'Shown as: ' . $def[1] . ' (empty = that default).' ) );
+		$page[] = sh_f( 'sh_ev_label_' . $k, 'text', $def[0], array( 'instructions' => 'Default: ' . $def[1] . ' (empty = the default).' ) );
 	}
-	array_unshift( $page, sh_f( 'sh_evp_intro', 'textarea', 'Intro text (under the title)', array( 'rows' => 3, 'instructions' => 'Empty = nothing is shown.' ) ) );
+	array_unshift( $page, sh_f( 'sh_ev_intro', 'textarea', 'Intro text (under the title)', array( 'rows' => 3, 'format' => 'inline_html', 'instructions' => 'Empty = nothing is shown. A blank line starts a new paragraph. Bold: <strong>…</strong>.' ) ) );
 	return array(
 		'event'    => array(
 			'title'    => 'Event details',

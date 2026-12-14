@@ -127,8 +127,19 @@ function sh_event( $post ): ?array {
 }
 
 /**
+ * Order of events (DESIGN-SPEC §15.4): by start day · multi-day and All Day first (by title) · then timed ones by start time (then title).
+ *
+ * @param array<string, mixed> $a Event.
+ * @param array<string, mixed> $b Event.
+ */
+function sh_ev_cmp( array $a, array $b ): int {
+	$key = static fn( array $e ): array => ( $e['all_day'] || $e['multi'] ) ? array( 0, '', strtolower( $e['title'] ), $e['id'] ) : array( 1, $e['start_time'], strtolower( $e['title'] ), $e['id'] );
+	return array_merge( array( $a['start'] ), $key( $a ) ) <=> array_merge( array( $b['start'] ), $key( $b ) );
+}
+
+/**
  * Published events that touch the days $from..$to (inclusive) — including multi-day ones that start before $from or end after
- * $to — optionally only those in one of the category slugs. Sorted: day · all-day first · start time · title.
+ * $to — optionally only those in one of the category slugs. Sorted by sh_ev_cmp().
  *
  * @param string   $from  'Y-m-d'.
  * @param string   $to    'Y-m-d'.
@@ -168,11 +179,7 @@ function sh_events_between( string $from, string $to, array $cats = array() ): a
 			$out[] = $e;
 		}
 	}
-	usort(
-		$out,
-		static fn( array $a, array $b ): int => array( $a['start'], $a['all_day'] ? 0 : 1, $a['start_time'], strtolower( $a['title'] ), $a['id'] )
-			<=> array( $b['start'], $b['all_day'] ? 0 : 1, $b['start_time'], strtolower( $b['title'] ), $b['id'] )
-	);
+	usort( $out, 'sh_ev_cmp' );
 	return $out;
 }
 
@@ -205,6 +212,10 @@ function sh_events_by_day( array $events, string $from, string $to ): array {
 		}
 	}
 	ksort( $map );
+	foreach ( $map as $d => $list ) { // Inside a day the order of §15.4 (a multi-day event that started earlier sorts by its title among the All Day ones).
+		usort( $list, static fn( array $a, array $b ): int => sh_ev_cmp( array( 'start' => $d ) + $a, array( 'start' => $d ) + $b ) );
+		$map[ $d ] = $list;
+	}
 	return $map;
 }
 
@@ -213,7 +224,7 @@ function sh_events_by_day( array $events, string $from, string $to ): array {
  * `bad` = a value was given but not accepted (the page is then not cached: no cache entry per random string).
  *
  * @param array<string, mixed>|null $get Query values (default $_GET).
- * @return array{month:string,view:string,categories:string[],today:string,bad:bool}
+ * @return array{month:string,view:string,categories:string[],day:string,today:string,bad:bool}
  */
 function sh_ev_request( ?array $get = null ): array {
 	// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only public view parameters, validated below.
@@ -223,6 +234,13 @@ function sh_ev_request( ?array $get = null ): array {
 	$month = substr( $today, 0, 7 );
 	if ( isset( $get['month'] ) ) {
 		$m = sh_ev_valid_month( $get['month'] );
+		if ( '' === $m ) {
+			$bad = true;
+		} else {
+			$month = $m;
+		}
+	} elseif ( isset( $get['ev_y'], $get['ev_m'] ) ) { // The two selects of the month bar sent without JS (JS joins them into `month`).
+		$m = is_scalar( $get['ev_y'] ) && is_scalar( $get['ev_m'] ) ? sh_ev_valid_month( (string) $get['ev_y'] . '-' . str_pad( (string) $get['ev_m'], 2, '0', STR_PAD_LEFT ) ) : '';
 		if ( '' === $m ) {
 			$bad = true;
 		} else {
@@ -238,16 +256,27 @@ function sh_ev_request( ?array $get = null ): array {
 		}
 	}
 	$cats = array();
-	if ( isset( $get['category'] ) ) {
+	if ( isset( $get['category'] ) ) { // `a,b` (links) · or category[]=a&category[]=b (the no-JS filter form).
 		$known = array_map( static fn( WP_Term $t ): string => $t->slug, sh_ev_categories() );
-		$given = is_string( $get['category'] ) ? array_slice( array_filter( array_map( 'sanitize_key', explode( ',', $get['category'] ) ) ), 0, 20 ) : array();
+		$raw   = is_array( $get['category'] ) ? implode( ',', array_filter( $get['category'], 'is_string' ) ) : ( is_string( $get['category'] ) ? $get['category'] : null );
+		$given = null === $raw ? array() : array_slice( array_filter( array_map( 'sanitize_key', explode( ',', $raw ) ) ), 0, 20 );
 		$cats  = array_values( array_unique( array_intersect( $given, $known ) ) );
-		$bad   = $bad || ! is_string( $get['category'] ) || count( $cats ) !== count( array_unique( $given ) ) || ( '' !== $get['category'] && ! $given );
+		$bad   = $bad || null === $raw || count( $cats ) !== count( array_unique( $given ) ) || ( '' !== $raw && ! $given );
+	}
+	$day = ''; // Mobile Grid: the day shown under the calendar (only a real day of the month).
+	if ( isset( $get['day'] ) ) {
+		$d = sh_ev_valid_date( $get['day'] );
+		if ( '' !== $d && substr( $d, 0, 7 ) === $month ) {
+			$day = $d;
+		} else {
+			$bad = true;
+		}
 	}
 	return array(
 		'month'      => $month,
 		'view'       => $view,
 		'categories' => $cats,
+		'day'        => $day,
 		'today'      => $today,
 		'bad'        => $bad,
 	);
@@ -256,7 +285,7 @@ function sh_ev_request( ?array $get = null ): array {
 /**
  * URL of the calendar page for a state (defaults are left out: month = this month, view = list, no category).
  *
- * @param array<string, mixed> $state month · view · categories.
+ * @param array<string, mixed> $state month · view · categories · day.
  */
 function sh_ev_calendar_url( array $state = array() ): string {
 	$page = get_page_by_path( SH_EV_PAGE_SLUG, OBJECT, 'page' );
@@ -271,7 +300,14 @@ function sh_ev_calendar_url( array $state = array() ): string {
 	if ( ! empty( $state['categories'] ) && is_array( $state['categories'] ) ) {
 		$args['category'] = implode( ',', array_map( 'sanitize_key', $state['categories'] ) );
 	}
-	return $args ? add_query_arg( array_map( 'rawurlencode', $args ), $base ) : $base;
+	if ( ! empty( $state['day'] ) && sh_ev_valid_date( $state['day'] ) ) {
+		$args['day'] = sh_ev_valid_date( $state['day'] );
+	}
+	$qs = array();
+	foreach ( $args as $k => $v ) {
+		$qs[] = $k . '=' . str_replace( '%2C', ',', rawurlencode( (string) $v ) ); // Readable `category=a,b` (slugs are [a-z0-9_-]).
+	}
+	return $qs ? $base . '?' . implode( '&', $qs ) : $base;
 }
 
 /**
@@ -285,6 +321,49 @@ function sh_ev_label( string $key ): string {
 		return '';
 	}
 	$page = sh_page_id( SH_EV_PAGE_SLUG );
-	$text = $page ? trim( (string) get_post_meta( $page, 'sh_evp_label_' . $key, true ) ) : '';
+	$text = $page ? trim( (string) get_post_meta( $page, 'sh_ev_label_' . $key, true ) ) : '';
 	return '' !== $text ? $text : $defs[ $key ][1];
+}
+
+/**
+ * A label with its {placeholders} filled (admin text · values are inserted as they are — escape the result on output).
+ *
+ * @param string               $key  Label key.
+ * @param array<string, mixed> $vars e.g. array( 'n' => 2, 'total' => 5 ).
+ */
+function sh_ev_label_fmt( string $key, array $vars ): string {
+	$text = sh_ev_label( $key );
+	foreach ( $vars as $k => $v ) {
+		$text = str_replace( '{' . $k . '}', (string) $v, $text );
+	}
+	return $text;
+}
+
+/**
+ * Date in English words (never the site language — the site is English only, D11): 'l, j F Y' → "Tuesday, 1 December 2026".
+ *
+ * @param string $date   'Y-m-d'.
+ * @param string $format PHP date format.
+ */
+function sh_ev_fmt_date( string $date, string $format = 'l, j F Y' ): string {
+	$date = sh_ev_valid_date( $date );
+	return '' === $date ? '' : ( new DateTimeImmutable( $date, new DateTimeZone( 'UTC' ) ) )->format( $format );
+}
+
+/**
+ * First and last year to offer in the year select: this year −1 … +2, widened to every year that has a published event.
+ *
+ * @return array{0:int,1:int}
+ */
+function sh_ev_year_span(): array {
+	global $wpdb;
+	$y    = (int) substr( sh_ev_today(), 0, 4 );
+	$span = array( $y - 1, $y + 2 );
+	// phpcs:ignore WordPress.DB.DirectDatabaseQuery
+	$row = $wpdb->get_row( $wpdb->prepare( "SELECT MIN(m.meta_value) AS a, MAX(m.meta_value) AS b FROM {$wpdb->postmeta} m JOIN {$wpdb->posts} p ON p.ID = m.post_id WHERE m.meta_key = %s AND p.post_type = 'event' AND p.post_status = 'publish'", 'sh_ev_start_date' ), ARRAY_A );
+	if ( is_array( $row ) && ! empty( $row['a'] ) ) {
+		$span[0] = min( $span[0], max( 2000, (int) substr( (string) $row['a'], 0, 4 ) ) );
+		$span[1] = max( $span[1], min( 2100, (int) substr( (string) $row['b'], 0, 4 ) ) );
+	}
+	return $span;
 }
