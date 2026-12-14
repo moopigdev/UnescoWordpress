@@ -1965,3 +1965,223 @@ PDF แปลมีหมายเหตุ "ฉบับแปลอย่า�
 - **meta 4 แถวตามลำดับ Figma**: `Scientific Name / Taxonomy:` Capricornis sumatraensis (Bechstein, 1799); Artiodactyla: Bovidae · `Period:` 1930 · `Place of Production / Findspot:` Malaysia · `Collection:` Lee Kong Chian Natural History Museum (ไม่มี Material/Dimensions) · ป้ายสะกดตาม Figma (N ใหญ่ · P ใหญ่ ต่างจากวัตถุอื่นที่ n/p เล็ก — คงตามต้นฉบับ)
 - animation = WebM เดิม `Buffalo/Sumatran Serow.webm` (`hero_gif_nodes` = 8 still `1080:1514…1531` ใช้เป็นหน้าอ้างอิง)
 - **seed:** `objects.json` serow → `status []` · `trail_order.buffalo=6` · `tiles_by_trail.buffalo` · `scientific_name/period/place_of_production` · `info_rows` 4 · `detail_style_mode generic` · `trails.json buffalo` tiles 6 + `object_slugs` 6 · `zones-2026-11-17.json` zone 1 ช่อง #8 (`3377:4483`) `object_slug=sumatran-serow` (zone 1 ลิงก์ 15/15) · ช่อง timeline Buffalo ของ serow (`timeline-slides.json` `3468:5084`) ไม่แตะ — ข้อความ Period/Place ตรงกับ detail
+
+## 15. หน้า "Events and Activities" — ปฏิทินกิจกรรม + หน้า Details (D83 2026-12-15 · task `design-events`)
+**ที่มา:** คำสั่งเจ้าของ D83 + Google Sheet ลูกค้า `design/frames/2026-12-15/events-sheet-fields.csv` (**โครงฟิลด์เท่านั้น ยังไม่มีกิจกรรมจริง**) + ภาพตัวอย่างฟังก์ชัน `events-sample-client.png` (ปฏิทินโรงเรียน: sidebar ปฏิทินเล็ก + Grid/List + Today · แถบ ‹ เดือน ปี › · "Filter Calendar" · รายการแยกวัน แถว = เวลา/All Day | ชื่อ · Location · หมวด | ปุ่ม Details) · เจ้าของ: "ปรับ design ให้เข้ากับ theme หรือ redesign ได้" → **ใช้โครง/ฟังก์ชันตามภาพ แต่หน้าตาเป็นของเว็บเรา** · **ไม่มี Figma** (ไม่เรียก API เลย) → ไม่มี node-id · ป้าย `[R]` = ใช้ค่าเดิมของระบบ (อ้าง §) · `[P]` = ข้อเสนอ design-dev · `[D]` = คำสั่งเจ้าของ (D83/D10/D11) · `[S]` = มาจาก Sheet ลูกค้า · แบบอย่าง = §11.0 (ค่าร่วมหน้า Zone 5 ใหม่) + §13 (หน้า 5.5 — sticky/ปุ่ม/hover/responsive/no-JS) · seed: `content/seed/events-1215.json` · **ตรวจ contrast ทุกคู่สีที่ใช้ด้วยสูตร WCAG (ตัวเลขในวงเล็บ)** · ภาพ mockup ไม่มี → wp-dev ทำตามตาราง แล้วเจ้าของดูหน้าจริง (เหมือน §13)
+
+### 15.0 ขอบเขต · ระบบ · URL · ค่าร่วม
+| รายการ | ค่า |
+|---|---|
+| หน้า | **`/events-and-activities/`** (Page ธรรมดา slug `events-and-activities` · template `page-events-and-activities.php` · เมนูหัวเว็บ "Events and Activities" = รายการที่ 5 §9.1 ชี้มาที่นี่ `[D]` D83(5) · เมนูหัวเว็บไม่มี active-state ใน Figma → ไม่เพิ่ม) · **ไม่มี Back/ไม่มี breadcrumb** (หน้าเมนูระดับบน เหมือน Museums/Index §11.2) |
+| หน้า Details | **`/event/<slug>/`** (CPT `event` · `single-event.php`) · Back → หน้าปฏิทิน (§15.9) |
+| ภาษา | อังกฤษอย่างเดียว `[D]` D11 · สัปดาห์ **เริ่มวันจันทร์** (ตามภาพ · ไม่ตาม `start_of_week` ของ WP) `[P]` · รูปแบบวัน **"Tuesday, 1 December 2026"** (`l, j F Y`) · เวลา 24 ชม. **"07:30 – 14:35"** (en dash เว้นวรรค · ภาพใช้ "-" `[P]` เปลี่ยนเพื่อตัวพิมพ์) · เวลาแสดงตามที่กรอก **ไม่แปลง timezone** `[D]` D83(1) · "วันนี้" = วันที่ตาม timezone ของไซต์ (WP `timezone_string`) |
+| ฟอนต์/สี | **Komet** ทุกที่ (§2.2 · P-205) `[R]` · พื้น `#FFFFFF` · ข้อความ `#212529` · ข้อความรอง `#495057` (7.8:1 บน `#F8F9FA` · 8.2:1 บนขาว) · เส้นแบ่ง `#DEE2E6` · พื้นรอง `#F8F9FA` · chip `#E9ECEF` · **accent `#00A7AD`** (§13: ใช้เป็นพื้น/เส้น/ขีดเท่านั้น · ตัวอักษรบน accent = `#212529` 5.2:1 · ⛔ ห้ามตัวอักษรขาวบน `#00A7AD` 2.9:1 · ⛔ ห้าม `#00A7AD` เป็นสีข้อความ/ขอบที่ต้องระบุตัวควบคุม) · **จุดวันที่มีกิจกรรม `#D65F47`** (§2.1 accent coral · 3.8:1 บนขาว ≥ 3:1 สำหรับ non-text ✅ · ⛔ ห้ามใช้เป็นสีตัวอักษรเล็ก 3.8:1 ไม่ผ่าน 4.5) · ขอบตัวควบคุมฟอร์ม (select/checkbox) `#212529` หรือ `#6C757D` (4.7:1 บนขาว) · ⛔ **ไม่มีสีต่อหมวดหมู่** (admin เพิ่มหมวดเองได้ไม่จำกัด → ใช้ chip สีกลางเดียวกัน) `[P]` |
+| ความกว้าง | container **1120** ที่ x=160 `[R §11.0]` · ช่วงเนื้อหาเริ่ม y=150 (ใต้ Header 86+64) · padding บน **40** (H1 ที่ y=190) · padding ล่างก่อน Footer **80** `[P]` (§13.2) |
+| H1 | "Events and Activities" Komet **800 36/45** `#212529` left (§11.0 H1 หน้าย่อย) · 768 → 32/40 · 390 → 28/35 |
+| intro | **ไม่มีข้อความแนะนำจากลูกค้า → ⛔ ห้ามแต่ง** · ช่อง `intro` (textarea · inline_html) admin ใส่ได้ · **ว่าง = ไม่แสดงทั้งบล็อก (ไม่เว้นที่)** · ถ้ามี: Komet 500 **18/24** `#212529` left max-width **739** ห่างใต้ H1 **12** (§13.2) |
+| การ์ด | r **22** + Drop Shadow/200 `[R §2.4/§13.2]` · ปุ่ม/ช่องเล็ก r **5** · แผงลอย r **12** |
+| focus | `:focus-visible` outline **3px `#212529` offset 3** ทุกลิงก์/ปุ่ม/select/summary `[R §13.2]` (ในช่องเล็กของปฏิทินเล็ก offset **2**) · ⛔ ห้าม `outline:none` โดยไม่มีตัวแทน · ห้ามพึ่งสีอย่างเดียวบอกสถานะ (วันที่เลือก = พื้นทึบ+ตัวหนา · วันนี้ = วงแหวน · มีกิจกรรม = จุด + `aria-label`) |
+| ขนาดแตะ | ทุกปุ่ม/ลิงก์ที่กดได้ **≥ 44×44** (ลิงก์ "+N more" ขยายพื้นที่แตะเป็นสูง 44 ด้วย padding) · **ข้อยกเว้น:** ช่องวันในปฏิทินเล็ก 34×36 (ผ่าน WCAG 2.2 SC 2.5.8 ขั้นต่ำ 24×24 · ปฏิทินเล็กเป็นทางลัด — วันเดียวกันเข้าได้จากรายการ/Grid อยู่แล้ว) · ⛔ ที่ 1024 (sidebar 260 → ช่อง ≈31×36) ต้องไม่ต่ำกว่า 24 |
+| motion | transition เฉพาะสีพื้น/เส้น **0.3s ease** `[R §2.4]` · **`prefers-reduced-motion: reduce` → ไม่มี transition · ไม่เลื่อนนุ่ม (`scroll-behavior:auto`) · ไม่มีแฟลชไฮไลต์** (ใช้สไตล์คงที่แทน) |
+| ภาพ/ไอคอน | ไอคอน SVG inline `currentColor` เส้น 2px (ลูกศร ‹ › 10×18 ตาม `back-arrow.svg` §3.3 · ตัวกรอง/ลูกศรออกนอก/chevron select/ติ๊กถูก) · ⛔ ไม่ใช้ฟอนต์ไอคอน/CDN |
+
+### 15.1 โครงหน้าปฏิทิน ที่ 1440 (≥ 1280) — พิกัด [x,y w×h] เทียบ frame 1440 · y นับจากบนสุดของหน้า
+**Grid หลัก:** 2 คอลัมน์ · **sidebar 280 · ช่องไฟ 40 · main 800** (160+280+40+800 = 1280 ✓) · เริ่ม y = 190 + H1 45 + (intro ถ้ามี 12+บล็อก) + **ห่าง 40** ≈ **y=275** (ไม่มี intro) · `align-items:start`
+| # | ส่วน | พิกัด (ไม่มี intro) | ค่า |
+|---|---|---|---|
+| 1 | H1 | `[160,190 1120×45]` | §15.0 |
+| 2 | **sidebar** `<aside aria-label="Calendar controls">` | `[160,275 280×auto]` | การ์ด พื้น `#FFFFFF` r22 Shadow/200 padding **20** · **`position:sticky; top:24`** (Header ไม่ fixed · ถ้าธีมทำ header fixed → top = สูง header + 24) · แต่ละบล็อกห่างกัน **20** · รายละเอียด §15.2 |
+| 3 | **แถบบน** (เดือน/ปี + Filter) | `[480,275 800×48]` | §15.3 |
+| 4 | **แถวตัวกรองที่เลือก** (เฉพาะเมื่อมี ≥1) | `[480,347 800×36]` (ห่างจากแถบบน 24) | §15.3 |
+| 5 | **เนื้อหา List หรือ Grid** | `[480,y 800×auto]` y = แถบบน + **24** (หรือใต้แถวตัวกรอง + 24) | §15.4 / §15.5 |
+| 6 | Footer (§9.1) | ใต้เนื้อหา **80** | partial `footer.php` ใน flow `[R §11.0]` |
+**DOM / ลำดับ Tab (= ลำดับที่เห็น):** (0) skip-link "Skip to events" (ซ่อนจนโฟกัส · พื้น `#212529` ตัวอักษร `#FFFFFF` 15:1 · ตำแหน่ง [160,160] · ป้าย `labels.skip`) → sidebar: List → Grid → Today → วันในปฏิทินเล็ก (เฉพาะวันที่มีกิจกรรม) → แถบบน: ‹ → เดือน → ปี → Go (ซ่อนเมื่อมี JS) → › → Filter (summary) → (แผงกรอง) → รายการ/ช่องในปฏิทิน → Footer · `<main id="sh-ev-main">` ครอบ #3–#5 (`id` ของ skip-link = `sh-ev-events` บนคอนเทนเนอร์ #5)
+
+### 15.2 Sidebar (`.sh-ev-side`) — 280 กว้าง · ภายใน 240
+ลำดับบนลงล่าง (gap 20):
+**(ก) ปฏิทินเล็ก** `<section aria-labelledby>` — ป้าย "Calendar" (`labels.calendar`) Komet 800 **14/17.5** ls **1.4** uppercase `#212529` (§13.2 H4 เล็ก) · ห่าง 12 → ชื่อเดือน "December 2026" Komet 700 **16/22** `#212529` center (**ไม่มี ‹ › / select ในปฏิทินเล็ก** — ตัวเดียวกับเดือนหลักตลอด · เลื่อนเดือนที่แถบบนเท่านั้น `[P]` กันซ้ำซ้อน) · ห่าง 8 → แถวหัววัน **28** สูง: "Mo Tu We Th Fr Sa Su" Komet 700 **12/15** `#495057` center (`<th abbr="Monday">`) → แถววัน **สูง 36 ต่อแถว** (4–6 แถว · เดือนส่วนใหญ่ 5) · ตารางกว้าง 240 (7 คอลัมน์ ≈ 34.3 `1fr`) · `<table>` + `<caption class="screen-reader-text">December 2026</caption>`
+| สถานะช่อง | ค่า |
+|---|---|
+| วันปกติ (ไม่มีกิจกรรม) | ตัวเลข Komet 500 **14/17.5** `#212529` center · **ไม่ใช่ลิงก์** (ข้อความเปล่า) · ไม่มี hover |
+| **มีกิจกรรม** (ผ่านตัวกรองแล้ว) | ตัวเลขเดิม + **จุด ⌀6 `#D65F47`** กึ่งกลางใต้ตัวเลข (ห่าง 2) · **เป็นลิงก์** `<a href="…#d-YYYY-MM-DD" aria-label="Tuesday, 1 December 2026, 3 events">` (จำนวน = กิจกรรมที่แสดงวันนั้นรวมหลายวัน) · hover พื้น `#E9ECEF` r **5** 0.3s · focus §15.0 · active พื้น `#DEE2E6` |
+| **วันนี้** (`aria-current="date"`) | ตัวเลขหนา **700** + วงแหวน **2px `#212529`** r 5 รอบช่อง (inside) · ถ้ามีกิจกรรมก็มีจุดด้วย |
+| **วันที่เลือก** (JS: หลังคลิก/`:target` ของ list · `aria-current="true"` + `data-selected`) | พื้น **`#212529`** ตัวเลข **`#FFFFFF`** 700 (15.4:1) r 5 · จุดเปลี่ยนเป็น `#FFFFFF` · เมื่อ selected+today = พื้นทึบ + วงแหวน `#FFFFFF` 2px inset (ให้ยังเห็นว่าเป็นวันนี้) |
+| วันนอกเดือน (ปลายแถวแรก/แถวสุดท้าย) | ตัวเลขเดือนก่อน/หลัง Komet 500 14/17.5 `#ADB5BD` (decorative · `aria-hidden="true"` · ไม่ใช่ลิงก์ · ไม่แสดงกิจกรรม/จุด) `[P]` |
+**พฤติกรรมคลิกวัน (ปฏิทินเล็ก):** ลิงก์ = `?month=<เดือนเดิม>&view=<มุมมองเดิม>&category=<เดิม>#d-YYYY-MM-DD` (**เดือนเดียวกันเสมอ · ไม่ข้ามเดือน**) → List: เลื่อนไป **หัววัน** `id="d-YYYY-MM-DD"` · Grid (≥768): เลื่อนไป **ช่องวัน** `id="d-…"` · Grid (<768): ดู §15.5ค (เปิดรายการวันนั้นใต้ปฏิทิน · ปฏิทินเล็กถูกซ่อนในมุมมองนี้) · **no-JS:** anchor ธรรมดา + CSS `:target` ไฮไลต์เป้าหมาย (แถบซ้าย **4px `#00A7AD`** ที่หัววัน/เส้นขอบ 2px `#212529` ที่ช่อง · คงที่ ไม่มีแอนิเมชัน) · **JS:** `scrollIntoView({block:'start'})` + `scroll-margin-top:24` (reduced-motion → `behavior:'auto'`) + ตั้ง `data-selected` + `history.replaceState` hash + ย้าย focus ไปหัววัน (`tabindex="-1"`)
+**(ข) ปุ่ม List / Grid** `<nav aria-label="View">` · segmented 2 ปุ่ม กว้างปุ่มละ **120** × สูง **44** · gap 0 (ขอบรวมกัน) · ป้าย `labels.list` / `labels.grid` Komet 700 **14/17.5** · ไอคอน 18 นำหน้า (list = 3 เส้น · grid = 4 ช่อง) gap 8 · **ค่าเริ่ม = List `[D]`** · ปุ่มเป็นลิงก์ `?month&view=list|grid&category` (ไม่ใช่ `<button>`) · active: พื้น **`#212529`** ตัวอักษร/ไอคอน `#FFFFFF` (15.4:1) + `aria-current="page"` · inactive: พื้น `#FFFFFF` เส้น **2px `#212529`** ตัวอักษร `#212529` · hover inactive พื้น `#E9ECEF` · มุม: ซ้าย r5 ซ้ายสุด / ขวา r5 ขวาสุด (กลางเหลี่ยม) · เมื่อเปลี่ยนมุมมองคง `month` + `category` ไว้ · ⛔ ไม่มีปุ่ม "Day View" ของภาพตัวอย่าง (ไม่อยู่ใน D83)
+**(ค) ปุ่ม Today** ลิงก์เต็มความกว้าง **240×44** · ป้าย `labels.today` Komet 700 14/17.5 `#212529` · พื้น `#FFFFFF` เส้น **2px `#00A7AD`** r5 · hover พื้น `#00A7AD` (ตัวอักษร `#212529` 5.2:1) · active เหมือน hover + inset shadow `0 2px 0 rgba(0,0,0,.15)` · href = `?view=<เดิม>&category=<เดิม>#today` (**ไม่ใส่ `month`** = เดือนปัจจุบันตามเซิร์ฟเวอร์ → ไม่ค้างแคช) · ช่องวันนี้ในหน้ามี `id="today"` เพิ่มจาก `id="d-…"` (List: หัววันนี้ถ้ามีกิจกรรม · Grid: ช่องวันนี้ · ถ้าเดือนนี้ไม่มีหัว/ช่องวันนี้ = ไม่มี anchor → หน้าอยู่บนสุด) · ถ้าอยู่เดือนปัจจุบันอยู่แล้ว = เลื่อนไปวันนี้
+
+### 15.3 แถบบน (เดือน/ปี · Filter) `[480,275 800×48]`
+flex space-between · กึ่งกลางแนวตั้ง · **ซ้าย:** กลุ่มเลื่อนเดือน gap 12 · **ขวา:** Filter
+| ชิ้น | ค่า |
+|---|---|
+| H2 ซ่อน | `<h2 class="screen-reader-text">Events in December 2026</h2>` ก่อนแถบ (เพื่อลำดับหัวข้อ H1→H2→H3 หัววัน) |
+| ปุ่ม ‹ / › | `<a rel="prev"/"next" aria-label="Previous month"/"Next month">` (`labels.prev_month`/`next_month`) · **44×44** วงกลม พื้น `#F8F9FA` · ไอคอน chevron 10×18 `#212529` เส้น 2 · hover พื้น `#E9ECEF` · focus §15.0 · href `?month=<±1>&view&category` · **ไม่จำกัดขอบเขต** (ไปได้ทุกเดือนภายใน 2000-01…2100-12 · นอกช่วง = ปุ่มเป็น `<span aria-disabled="true">` พื้น `#F8F9FA` ไอคอน `#ADB5BD`) |
+| select เดือน/ปี | `<form method="get" action="/events-and-activities/">` ครอบ 2 select + hidden (`view`, `category`) · select เดือน กว้าง **150** (ชื่อเต็ม "September" ยาวสุด) · select ปี กว้าง **96** · สูง **44** · Komet 600 **16/22** `#212529` พื้น `#FFFFFF` เส้น **1px `#6C757D`** r5 padding 0/36/0/14 · chevron ▾ 12 ขวา 14 `#212529` (`appearance:none` + SVG พื้น) · hover เส้น `#212529` · focus §15.0 · `<label class="screen-reader-text">Month</label>`/`Year` (`labels.month`/`labels.year`) · ช่วงปี = **ปีปัจจุบัน −1 … +2 รวมทุกปีที่มีกิจกรรม** `[P]` (ถ้า `month` ใน URL อยู่นอกช่วง → เพิ่มปีนั้นเข้ารายการ) · **no-JS:** ปุ่ม **"Go"** (`labels.go`) สูง 44 กว้างอัตโนมัติ (padding 0/18) พื้น `#212529` ตัวอักษร `#FFFFFF` Komet 700 14/17.5 r5 hover พื้น `#00A7AD` + ตัวอักษร `#212529` · **มี JS:** ซ่อน Go (`.js .sh-ev-go{display:none}`) + `change` → ส่งฟอร์มเอง |
+| **Filter** (`<details class="sh-ev-filter">`) | `<summary>` สูง **44** · padding 0/16 · gap 8 · พื้น `#FFFFFF` เส้น **2px `#00A7AD`** r5 · ไอคอนกรวย 18 `#212529` + ป้าย `labels.filter` ("Filter") Komet 700 14/17.5 · **ตัวนับ** (เมื่อเลือก n ≥ 1): ป้ายวงรี min 22×22 พื้น `#212529` ตัวอักษร `#FFFFFF` Komet 700 12/15 r11 + sr-only " selected" (ข้อความเต็ม `labels.filter_selected` = "{n} selected" ใช้เป็น `aria-label` ของ summary: "Filter, 2 selected") · hover พื้น `#00A7AD` ตัวอักษร `#212529` · เปิดอยู่ (`[open]`) พื้น `#00A7AD` + chevron ▾ หมุน 180° · ⛔ ซ่อนจำนวนเมื่อ 0 |
+**แผงกรอง** (`.sh-ev-filter__panel` · เปิดใต้ summary ชิดขวา · `position:absolute; top:calc(100% + 8px); right:0; z-index:30`): กว้าง **360** · พื้น `#FFFFFF` r **12** Shadow/200 + เส้น 1px `#DEE2E6` · padding **20** · ภายใน `<form method="get">` (hidden `month`, `view`) · gap 16:
+1. `<fieldset>` + `<legend>` "Category" (`labels.filter_category`) Komet 800 **14/17.5** ls 1.4 uppercase `#212529` ห่าง 8
+2. รายการหมวดทั้งหมดของ taxonomy (เรียงตามชื่อ · ตั้งต้น Exhibition · Workshop · Talk · Tour) · แต่ละแถว **สูง 44** · checkbox **22×22** เส้น **2px `#212529`** r4 พื้นขาว · **checked:** พื้น `#00A7AD` + ติ๊กถูก SVG 14 เส้น 2.5 `#212529` · ป้ายชื่อ Komet 500 **16/22** `#212529` · gap 12 · hover แถวพื้น `#F8F9FA` · **ทั้งแถวกดได้** (`<label>` เต็มกว้าง) · เกิน 8 หมวด → `max-height:352` + `overflow-y:auto` (แสดง scrollbar) · แสดง**ทุกหมวด**ของ taxonomy (ไม่ซ่อนหมวดที่ยังไม่มีกิจกรรม · กันสับสน) `[P]`
+3. ท้ายแผง: เส้นบน 1px `#DEE2E6` ห่าง 16 · ปุ่ม **Apply** (`labels.apply`) สูง 44 กว้าง auto min 110 พื้น `#212529` ตัวอักษร `#FFFFFF` Komet 700 14/17.5 r5 hover พื้น `#00A7AD` ตัวอักษร `#212529` · ลิงก์ **Clear filters** (`labels.clear`) Komet 700 14/17.5 `#212529` underline 2px `#00A7AD` offset 3 สูง 44 · href `?month&view` (ไม่มี `category`) · แสดง Clear เมื่อมีตัวกรองอยู่เท่านั้น
+- **เปิด/ปิด:** native `<details>` (no-JS ใช้ได้) · JS เสริม: `Esc` ปิด + คืน focus ที่ summary · คลิกนอกแผงปิด · เปิดแผงแล้ว focus ไปที่ checkbox แรก · Apply = ส่งฟอร์ม (รีโหลดหน้า) → `category=a,b` (รวมเป็น CSV 1 พารามิเตอร์ — ฟอร์มส่ง `category[]` ได้ แต่ **URL ที่แสดง/ลิงก์ในหน้าใช้ `category=a,b`**: JS เสริมรวมก่อนส่ง · no-JS รับทั้งสองแบบ `[P]`)
+- **<768:** แผงกว้าง = 100% ของ container (ไม่ absolute · เป็นบล็อกใต้แถบบน · ดัน content ลง) · max-height checkbox 280
+**แถวตัวกรองที่เลือก** (`.sh-ev-active`, `<ul aria-label="Active filters">` เฉพาะ n ≥ 1): chip สูง **36** padding 0/12 พื้น `#E9ECEF` r18 Komet 600 **14/17.5** `#212529` + "×" 12 (ลิงก์ "ลบตัวกรองนี้" `aria-label="Remove filter: Workshop"` · href = `category` ลบตัวนั้น · 44px touch ด้วย pseudo-element ขยาย) · hover พื้น `#DEE2E6` · gap 8 · wrap · ท้ายสุด "Clear filters" แบบลิงก์ข้อความ
+
+### 15.4 มุมมอง List (ค่าเริ่ม · `view=list`)
+`<div id="sh-ev-events">` · แยกกลุ่มตามวัน เรียงวันจากน้อยไปมาก · **แสดงเฉพาะวันที่มีกิจกรรมอย่างน้อย 1** (ตามภาพ) · วันที่ไม่มีกิจกรรมไม่แสดงหัว
+**หัววัน** `<h3 id="d-YYYY-MM-DD" class="sh-ev-day">` `[480,y 800×48]` พื้น **`#E9ECEF`** · padding 0/20 · Komet 800 **18/22** `#212529` (13:1) · "Tuesday, 1 December 2026" · ถ้าเป็นวันนี้: ต่อท้ายป้าย "Today" (`labels.today`) พื้น `#212529` ตัวอักษร `#FFFFFF` Komet 700 12/15 r11 padding 4/10 ห่าง 12 + `id="today"` · `:target` = แถบซ้าย **4px `#00A7AD`** (inset) · `scroll-margin-top:24`
+**แถวกิจกรรม** `<article class="sh-ev-row">` ใต้หัววัน · พื้น `#FFFFFF` · เส้นล่าง **1px `#DEE2E6`** · padding **20 / 20** (บน-ล่าง / ซ้าย-ขวา) · **3 คอลัมน์ grid `140px 1fr auto` · gap 20** (⇒ คอลัมน์ข้อความกว้าง 800−40−140−20−20−ปุ่ม 110−20 ≈ 450) · hover แถวพื้น `#F8F9FA` 0.3s (ทั้งแถว · ไม่ใช่ลิงก์ทั้งแถว)
+| คอลัมน์ | ค่า |
+|---|---|
+| **เวลา** (140) | บรรทัด 1: **"07:30 – 14:35"** หรือ **"All Day"** (`labels.all_day`) Komet **700 16/22** `#212529` · เริ่มอย่างเดียว (ไม่มี end_time) = "07:30" · กรณีหลายวัน → §15.6 · บรรทัด 2 (เฉพาะหลายวัน): **"Day 2 of 3"** (`labels.day_n_of_m` · `{n}` `{total}`) Komet 500 **13/16** `#495057` ห่าง 2 · ชิดบน (`align-self:start`) |
+| **เนื้อหา** (1fr) | (1) **ชื่อ** `<h4>` → `<a href="/event/<slug>/">` Komet **800 20/25** `#212529` · ไม่ขีดเส้นใต้ · hover/focus: ขีดเส้นใต้ **2px `#00A7AD`** offset 3 (ไม่ใช้สี `#D65F47` เป็นตัวอักษร) · ชื่อยาว = ขึ้นบรรทัดใหม่ (ไม่ตัด) · (2) **summary** Komet 500 **16/22** `#212529` ห่าง 6 · จำกัด **3 บรรทัด** (`-webkit-line-clamp:3`) — ว่าง = ไม่แสดง · (3) **Location:** `Location:` (`labels.location` · Komet 700 14/22 `#495057`) + ค่า Komet 500 14/22 `#212529` ห่าง 8 · ว่าง = ไม่แสดงบรรทัด · (4) **chip แถว** ห่าง 10 · gap 8 · wrap: **หมวด** (chip A) แล้วตามด้วย **trail** (chip B) |
+| **ปุ่ม Details** (auto · min 110) | `<a class="sh-ev-btn" href="/event/<slug>/">` สูง **44** · padding 0/20 · พื้น `#FFFFFF` เส้น **2px `#00A7AD`** r5 · Komet **700 14/17.5** `#212529` · ป้าย `labels.details` + `<span class="screen-reader-text"> — {ชื่อ}</span>` · hover พื้น `#00A7AD` (ตัวอักษร `#212529` 5.2:1 ⛔ ห้ามเปลี่ยนเป็นขาว) · active + inset shadow `0 2px 0 rgba(0,0,0,.15)` · `align-self:end` (ชิดล่างแถวตามภาพ) |
+**chip** (`.sh-ev-chip`): สูง **28** · padding 0/12 · r **14** · Komet 600 **13/16** · **A หมวด:** พื้น `#E9ECEF` ตัวอักษร `#212529` (13:1) ไม่ใช่ลิงก์ (ถ้าต้องการกรอง → แผง Filter) · **B trail:** พื้น `#FFFFFF` เส้น **1px `#212529`** ตัวอักษร `#212529` · **เป็นลิงก์** `/trail/<slug>/` (ชื่อ = ชื่อ term trail) · hover: พื้น `#F8F9FA` + ขีดเส้นใต้ 2px `#00A7AD` offset 2 · ไม่มีไอคอน (แยกจากหมวดด้วยเส้นขอบ + เป็นลิงก์ `[P]`) · `title`/`aria-label` ของ trail chip = "Animal trail: Elephant" (`labels.trail_prefix` = "Animal trail:")
+**เดือนว่าง / ผลกรองว่าง** (`.sh-ev-empty`): กล่อง `[480,y 800×~160]` พื้น `#F8F9FA` r12 padding 48/24 center · ข้อความ Komet 500 **18/24** `#495057` (`labels.empty` = "No events this month." admin แก้ได้) · เมื่อมีตัวกรองและผลว่าง: ใช้ `labels.empty_filtered` = "No events match the selected filters." + ลิงก์ "Clear filters" ใต้ (ห่าง 12) · ⛔ ไม่แสดงหัววัน/ปุ่มอื่นเมื่อว่าง · `role="status"` ไม่ต้อง (โหลดหน้าใหม่)
+**ลำดับกิจกรรมภายในวัน:** (1) กิจกรรมหลายวัน + All Day ก่อน (เรียงตามชื่อ A–Z) (2) กิจกรรมมีเวลาเรียงตาม `start_time` น้อย→มาก (เท่ากัน = ตามชื่อ) · กิจกรรมที่ไม่มีเวลาและ all_day=false ถือเป็น All Day
+
+### 15.5 มุมมอง Grid (`view=grid`) — ปฏิทินเต็มเดือน
+**ก. ≥ 768 (1440 / 1024 / 768):** ตาราง `<table class="sh-ev-grid">` 7 คอลัมน์ `1fr` · เริ่มวันจันทร์ · **1440: กว้าง 800 → ช่อง ≈ 114.3** · แถวหัววัน สูง **40** พื้น `#F8F9FA` เส้นล่าง 1px `#DEE2E6` Komet 700 **12/15** ls .6 uppercase `#495057` center (ข้อความเต็ม "Monday" ใน `abbr`/sr-only · ย่อ "MON" แสดง) · เส้นรอบ **1px `#DEE2E6`** (collapse) · ตาราง r12 `overflow:hidden` + เส้นนอก
+| ส่วนของช่อง | ค่า |
+|---|---|
+| ช่องวัน | **min-height 148** (≥ เลขวัน + chip 3 ตัว) · padding **8** · พื้น `#FFFFFF` · `id="d-YYYY-MM-DD"` · `:target` เส้น inset 2px `#212529` |
+| ช่องนอกเดือน | พื้น `#F8F9FA` · ว่าง (ไม่มีเลข/กิจกรรม) · `aria-hidden` |
+| เลขวัน | บนซ้าย Komet 700 **14/17.5** `#212529` · **วันนี้:** วงกลม **24×24** พื้น `#212529` ตัวเลข `#FFFFFF` center (+ `id="today"` · `aria-current="date"`) · ถ้าช่องมีกิจกรรมเกินที่แสดง ดู "+N more" |
+| **chip กิจกรรม** (`<a class="sh-ev-gchip" href="/event/<slug>/">`) | ห่างใต้เลขวัน 4 · ระหว่าง chip 4 · พื้น `#E9ECEF` r **4** · **แถบซ้าย 3px `#00A7AD`** · padding 3/6 · Komet 600 **12/16** `#212529` · ชื่อ **จำกัด 2 บรรทัด** (line-clamp 2 · `word-break:break-word`) · hover พื้น `#DEE2E6` + ขีดเส้นใต้ · `title` ไม่ใช้ · `aria-label` = "<ชื่อ>, <เวลา/All Day>" |
+| จำนวนที่แสดง | **n ≤ 3 → แสดงทั้งหมด · n ≥ 4 → แสดง 2 + ลิงก์ "+{n−2} more"** (`labels.more`) Komet 700 **12/15** `#212529` ขีดเส้นใต้ 2px `#00A7AD` offset 2 · สูงแตะ 44 (padding ขยาย pseudo) · href `?month&view=list&category#d-YYYY-MM-DD` (= ไปดูวันนั้นใน List) |
+| หลายวัน (§15.6) | chip **ซ้ำทุกช่องวัน**ที่อยู่ในช่วง (เฉพาะวันในเดือนที่กำลังดู) · **วันที่ 2 เป็นต้นไป:** นำหน้าด้วย "↳" (aria-hidden) + sr-only "continued, Day 2 of 3 — " · วันแรก/ใหม่ของแต่ละสัปดาห์ (จันทร์) ไม่พิเศษ |
+**ข. ลำดับ chip ในช่อง:** ตาม §15.4 (หลายวัน/All Day ก่อน · ตามเวลา · ตามชื่อ) · **ตำแหน่งของ chip หลายวันไม่ต้องตรงแถวเดียวกันข้ามวัน** (ไม่มีแถบเชื่อมข้ามช่อง `[P]` — ตัดสินเพื่อให้ server-render/no-JS ง่ายและทนกิจกรรมหลายตัว · ดู DEFERRED)
+**ค. < 768 (390) — ปฏิทินแบบจุด + รายการวันที่เลือกใต้ปฏิทิน** `[P]`:
+- ตารางกว้าง = container (390 − 40 = **350** → ช่อง **50 × 56**) · แถวหัววัน สูง 36 · ตัวย่อ 2 ตัวอักษร "Mo Tu We Th Fr Sa Su" Komet 700 12/15 `#495057` · ช่องวัน: เลขวัน Komet 500 **14/17.5** center ห่างบน 8 · **จุด ⌀6 `#D65F47` ได้สูงสุด 3 จุด** (= min(n,3) · gap 3 · ห่างเลข 4) · เส้นรอบ 1px `#DEE2E6` r12 ตาราง
+- ช่อง **มีกิจกรรม = ลิงก์/ปุ่ม** `<a href="?month&view=grid&category&day=YYYY-MM-DD#sh-ev-day-panel" aria-label="Tuesday, 1 December 2026, 3 events">` (50×56 ≥ 44 ✅) · ช่องไม่มีกิจกรรม = ข้อความเปล่า · **วันนี้:** วงแหวน 2px `#212529` · **วันที่เลือก:** พื้น `#212529` เลข `#FFFFFF` จุดขาว r8 · outside-month ว่าง
+- **แผงรายการวันที่เลือก** `<section id="sh-ev-day-panel" aria-live="polite" aria-labelledby>` ใต้ตารางห่าง 24 · หัว `<h3>` "Tuesday, 1 December 2026" (สไตล์ = หัววัน List §15.4 · กว้างเต็ม 350) แล้วแถวกิจกรรมแบบ List มือถือ (§15.8) ทุกรายการของวันนั้น · ไม่มีกิจกรรม/ไม่ได้เลือก = ไม่แสดงแผง · **วันเริ่มต้นที่เลือก** (เมื่อ URL ไม่มี `day`): วันนี้ถ้าอยู่ในเดือนและมีกิจกรรม ไม่งั้นวันแรกของเดือนที่มีกิจกรรม · ไม่มีกิจกรรมทั้งเดือน = แสดงกล่อง empty §15.4 ใต้ตาราง
+- **JS:** คลิกช่อง = สลับแผงโดยไม่โหลดหน้า (ใช้ข้อมูลที่ฝังใน DOM ของทุกวัน `hidden`) + `history.replaceState` (`day=`) + ย้าย focus ไปหัวแผง (`tabindex=-1`) · เลื่อนให้เห็นแผง (reduced-motion → ไม่เลื่อนนุ่ม) · **no-JS:** ลิงก์โหลดหน้าใหม่พร้อม `day` + anchor
+- ปฏิทินเล็กใน sidebar **ซ่อนในมุมมอง Grid ที่ <768** (ซ้ำกับตาราง) · ใน List แสดงตามปกติ (พับได้ §15.7)
+
+### 15.6 กิจกรรมหลายวัน (เลือก **แบบเดียว**) `[P]`
+**แสดงในทุกวันที่อยู่ในช่วงของเดือนที่กำลังดู** (List: อยู่ใต้หัววันนั้นทุกวัน · Grid: chip ซ้ำทุกช่อง · ปฏิทินเล็ก: ทุกวันมีจุด) · **ระบุช่วงด้วย "Day N of M"** (`labels.day_n_of_m` = "Day {n} of {total}") — **นับจากวันเริ่มจริง ไม่ใช่วันแรกของเดือน** (กิจกรรม 30 ธ.ค.–2 ม.ค. เปิดดู ม.ค.: 1 ม.ค. = "Day 3 of 4" · 2 ม.ค. = "Day 4 of 4") · ⛔ ไม่ใช้รูปแบบ "1–3 Dec" ในรายการ (ช่วงเต็มดูที่หน้า Details §15.9)
+**คอลัมน์เวลาของกิจกรรมหลายวัน (List):**
+| กรณี | วันแรก | วันกลาง | วันสุดท้าย |
+|---|---|---|---|
+| `all_day` = true | All Day | All Day | All Day |
+| มีเวลา (start_time/end_time) | **"From 10:00"** (`labels.from`) | All Day | **"Until 17:00"** (`labels.until`) |
+| มีแค่ start_time | From 10:00 | All Day | All Day |
+| วันเดียว (end_date ว่าง/เท่า start) | ตามปกติ "10:00 – 12:30" / "10:00" / All Day | — | — |
+ทุกกรณีหลายวัน: บรรทัด 2 = "Day N of M" · `end_date < start_date` = ข้อมูลผิด (admin กันไม่ให้บันทึก §15.12) · ถ้าหลุดมา = แสดงเป็นวันเดียวที่ start_date
+
+### 15.7 Responsive (ตรวจที่ 1440 · 1280 · 1024 · 768 · 390) `[P]`
+| ค่า | **≥ 1280 (1440)** | **1024–1279** | **768–1023 (768)** | **< 768 (390)** |
+|---|---|---|---|---|
+| container | 1120 (x=160) | ซ้าย/ขวา **48** | ซ้าย/ขวา **32** | ซ้าย/ขวา **20** |
+| คอลัมน์ | sidebar 280 + 40 + main 800 | sidebar **260** + 32 + main = (vw−96−292) | **คอลัมน์เดียว** (sidebar ขึ้นบน) | คอลัมน์เดียว |
+| H1 | 36/45 | 36/45 | 32/40 | 28/35 (ls 1.12) |
+| padding บน/ล่าง | 40 / 80 | 40 / 80 | 32 / 64 | 24 / 48 |
+| sidebar | การ์ด sticky ซ้าย | การ์ด sticky ซ้าย (ช่อง 260 → ปฏิทินเล็กช่อง ≈ 31×36) | **แถบบน** ไม่ sticky: แถว 1 = [List|Grid 240] [Today 140] gap 12 · แถว 2 = ปฏิทินเล็กใน `<details>` | แถว 1 = List|Grid เต็มกว้าง (ปุ่มละ 50%) · แถว 2 = Today เต็มกว้าง (44) · แถว 3 = ปฏิทินเล็ก (List เท่านั้น) |
+| ปฏิทินเล็ก | เปิดตลอด | เปิดตลอด | **พับได้** `<details open>`+summary "Calendar" (สูง 44 · chevron) · **JS ปิดอัตโนมัติเมื่อ <1024 ตอนโหลด** (no-JS = เปิดอยู่ · ใช้ได้เหมือนกัน) · กว้างสูงสุด 320 ชิดซ้าย | เหมือน 768 · **ซ่อนเมื่อ Grid** (§15.5ค) |
+| แถบบน | ‹ [เดือน][ปี] › ซ้าย · Filter ขวา | เหมือนเดิม | เหมือนเดิม (กว้าง 704) | **2 แถว:** แถว 1 = ‹ › สองข้าง + select เดือน/ปี ตรงกลาง (select กว้าง 1fr · ปี 88) · แถว 2 = Filter เต็มกว้าง 44 |
+| แผงกรอง | absolute 360 ชิดขวา | เหมือนเดิม | absolute กว้าง 360 ชิดขวา | บล็อก 100% ดันเนื้อหา |
+| List แถว | grid `140 1fr auto` | `120 1fr auto` | `120 1fr auto` | **เรียงลง (1 คอลัมน์)** §15.8 |
+| Grid | 7 คอลัมน์ ช่อง ≈114 · chip 12/16 2 บรรทัด | ช่อง ≈ (vw−388)/7 (@1024 ≈ 91 · @1180 ≈ 113 · @1279 ≈ 127) · <1180 แสดง 2 ตัว + "+N more" (n ≥ 3) | ช่อง ≈100 (704/7) · chip 12/16 · **แสดงสูงสุด 2 ตัว + "+N more"** (n ≥ 3) เพราะแคบ | **ปฏิทินจุด + แผงวัน §15.5ค** |
+| ชื่อกิจกรรม List | 20/25 | 20/25 | 20/25 | **18/24** |
+| เนื้อความ/summary | 16/22 | 16/22 | 16/24 | 16/24 |
+| Details: ภาพ | คอลัมน์ขวา 520 | คอลัมน์ขวา (vw−96−560−40) | บนเนื้อหา เต็มกว้าง 16:9 | เหมือน 768 |
+**ที่ 1280–1440+:** กว้างเกิน 1440 → container คงที่ 1120 กึ่งกลาง (กว้าง >1440 ไม่ขยาย) · **ที่ 1024:** sidebar 260 · ช่อง Grid ≈ 91 (แคบกว่า 768 ที่ ≈100 — ใช้กฎ 2 ตัว + "+N more" เหมือนกัน) `[P]` · ทดสอบ zoom 200% / ฟอนต์ 200% ต้องไม่เลื่อนแนวนอน · ที่กว้าง 320 CSS px ปฏิทินจุดช่อง ≈40×52 (ต่ำกว่า 44 แต่ ≥ 24 ผ่าน SC 2.5.8 — ยอมรับ)
+
+### 15.8 แถวกิจกรรมมือถือ (< 768 · ใช้ทั้ง List และแผงวันของ Grid)
+แถวเรียงลง (กว้าง 350 · padding 16/0 · เส้นล่าง 1px `#DEE2E6` · ไม่มีพื้นหัวข้อวันเต็ม — หัววัน `#E9ECEF` สูง 44 padding 0/16 Komet 800 16/20):
+1. บรรทัดเวลา: "07:30 – 14:35"/"All Day" Komet 700 **16/22** + (ถ้าหลายวัน) " · Day 2 of 3" Komet 500 14/20 `#495057` ในบรรทัดเดียวกัน
+2. ชื่อ (ลิงก์) Komet 800 **18/24** ห่าง 4
+3. summary 16/24 ห่าง 6 (clamp 3 บรรทัด)
+4. Location 14/22 ห่าง 8
+5. chip แถว ห่าง 10 gap 8
+6. **ปุ่ม Details เต็มกว้าง** สูง 44 ห่าง 14 (กึ่งกลางข้อความ)
+
+### 15.9 หน้า Details `/event/<slug>/` (`single-event.php`)
+**โครง ≥ 1024** (container 1120 · เริ่ม y=150 · padding บน 40): **คอลัมน์ซ้าย 560 (x=160) · ช่องไฟ 40 · คอลัมน์ขวา 520 (x=760)** (160+560+40+520 = 1280 ✓) — **ไม่มีรูป = ไม่มีคอลัมน์ขวา** (ไม่เหลือช่องว่าง · คอลัมน์ซ้ายคง 560 ชิดซ้าย)
+| # | ส่วน | ค่า |
+|---|---|---|
+| 1 | chip แถว (หมวด + trail) | `[160,190 …×28]` · chip เหมือน §15.4 · trail = ลิงก์ `/trail/<slug>/` · gap 8 · wrap · ว่างทั้งคู่ = ไม่แสดง (ห่างลงถัดไป 0) |
+| 2 | **H1 ชื่อกิจกรรม** | ห่าง 16 · Komet 800 **36/45** `#212529` left (ยาว = ขึ้นบรรทัด · 768 32/40 · 390 28/35) |
+| 3 | **แผงข้อมูล** | ห่าง 24 · พื้น `#F8F9FA` r**12** padding **24/28** · แถวละ label + value · gap แถว 16 · label Komet 800 **14/17.5** ls 1.4 uppercase `#495057` · value Komet 600 **18/24** `#212529` ห่าง 4 · แถว: **Date** (`labels.date`) · **Time** (`labels.time`) · **Location** (`labels.location` · ว่าง = ซ่อนแถว) |
+| 4 | **ปุ่ม Register / More info** | ห่างใต้แผง 24 · **เฉพาะเมื่อมี `detail_url`** (ว่าง = ไม่แสดงทั้งปุ่ม · ไม่เหลือช่องว่าง) · `<a href=<detail_url> target="_blank" rel="noopener noreferrer">` สูง **52** padding 0/28 · พื้น **`#00A7AD`** เส้น 2px `#00A7AD` r5 · Komet **800 16/22** `#212529` (5.2:1) + ไอคอนลูกศรออกนอก 16 `#212529` gap 10 · ป้าย `labels.register` ("Register / More info" · admin แก้ได้ · ไม่มีป้ายต่อกิจกรรมตาม brief wp-dev) + sr-only " (opens in a new tab)" · hover พื้น `#FFFFFF` (เส้น `#00A7AD` คง) · active inset shadow · focus §15.0 |
+| 5 | **รูปปก** (คอลัมน์ขวา · เฉพาะมี featured image) | `[760,190 520×390]` (อัตราส่วน **4:3**) · `object-fit:cover` กึ่งกลาง · r**22** + Shadow/200 · `alt` = alt ของไฟล์ (ว่าง → ชื่อกิจกรรม) · `width/height` ใส่ครบ (กัน CLS) · `loading="eager"` (อยู่บนจอ) |
+| 6 | **รายละเอียดเต็ม** (rich text) | ใต้ทั้งสองคอลัมน์ ห่าง **48** · กว้างสูงสุด **739** ชิดซ้าย x=160 · Komet 500 **18/24** `#212529` left · ย่อหน้าห่าง 22 · `<h2>` ใน content Komet 800 **24/30** · `<h3>` 800 **20/25** ห่างบน 32 · ลิงก์ Komet 700 `#212529` ขีดเส้นใต้ **2px `#00A7AD`** offset 3 (hover หนา 4) · `<ul>` จุด ⌀8 `#00A7AD` ช่องไฟรายการ 12 · `<ol>` เลข Komet 700 · `<blockquote>` §13.2 · ⛔ ไม่ตัวเอียง (`em` → น้ำหนัก 700 normal style · §13.2) · ลิงก์ภายนอกใน content = new tab `noopener` (ตัวกรอง kses ของ wp-dev) · **ถ้า description ว่าง → แสดง summary แทน (ย่อหน้าเดียว)** ไม่มีทั้งคู่ = ไม่แสดงส่วน |
+| 7 | Footer + **Back** | Footer §9.1 · **Back** = ปุ่ม §3.3 (115×50 · x=160) ใต้ Footer **110** `[R §11.0]` · **href = `/events-and-activities/?month=<เดือนของ start_date>&view=list`** (กิจกรรมข้ามเดือน = เดือนของวันเริ่ม) · ป้าย `labels.back` ("Back") · **JS เสริม:** ถ้าอ้างอิง `document.referrer` เป็นหน้าปฏิทินเดียวกัน (origin+path `/events-and-activities/`) → `history.back()` เพื่อกลับมุมมอง/ตัวกรอง/เลื่อนตำแหน่งเดิม · ไม่มี JS/referrer อื่น = ลิงก์ href ข้างบน |
+**แสดงวัน/เวลา (Details):** Date: วันเดียว "Tuesday, 1 December 2026" · หลายวัน "3 December 2026 – 9 December 2026" + บรรทัดย่อย Komet 500 14/20 `#495057` "(7 days)" · ข้ามเดือน/ปี "30 December 2026 – 2 January 2027 (4 days)" · Time: All Day → "All Day" · มี start+end "07:30 – 14:35" · start อย่างเดียว "07:30" · หลายวันมีเวลา "From 10:00 on the first day · Until 17:00 on the last day" → ย่อเป็น **"From 10:00 · Until 17:00"** (`labels.from`/`labels.until`) `[P]`
+**<1024:** คอลัมน์เดียว ลำดับ: chip → H1 → **รูป** (เต็มกว้าง container · 16:9 · r22 · ห่าง 24 ใต้ H1) → แผงข้อมูล → ปุ่ม → รายละเอียด · ไม่มีรูป = ข้ามขั้นรูป · ปุ่ม Register ที่ 390 = **เต็มกว้าง** (สูง 52) · แผงข้อมูล padding 20/20 · เนื้อความ 16/24 ที่ 390
+**SEO/ข้อมูลโครงสร้าง:** `<title>`: "<ชื่อ> — Events and Activities" `[P]` · JSON-LD `Event` (wp-dev · เล็ก) · **กิจกรรมตัวอย่าง (D83(4)) local เท่านั้น** ไม่ขึ้น staging/prod
+
+### 15.10 สถานะ / กรณีขอบ (ครบ)
+| กรณี | ผล |
+|---|---|
+| เดือนว่าง | กล่อง empty (`labels.empty`) ใต้แถบบน · ปฏิทินเล็กไม่มีจุด · Grid แสดงตารางว่าง (ไม่ซ่อนตาราง) ที่ ≥768 + ข้อความ empty ใต้ตาราง · <768 Grid: ตารางว่าง + ข้อความใต้ |
+| ผลกรองว่าง | `labels.empty_filtered` + Clear |
+| `month` ผิดรูป / นอก 2000-01…2100-12 | **fallback เดือนปัจจุบัน** (ไม่ error · ไม่ 404) · `view` ผิด → `list` · `category` มี slug ไม่รู้จัก → **ตัด slug นั้นทิ้งเงียบๆ** · ทั้งหมดไม่รู้จัก = ไม่กรอง · `day` ไม่อยู่ในเดือน/ผิดรูป → ไม่สนใจ · ทุกค่า escape |
+| ไม่มี JS | ใช้ครบ: ลิงก์เดือน ‹ › · select + Go · List/Grid ลิงก์ · Filter `<details>` + Apply · ปฏิทินเล็กลิงก์ anchor · "+N more" ลิงก์ · Grid มือถือใช้ `?day=` โหลดซ้ำ · ปฏิทินเล็ก `<details open>` |
+| ชื่อกิจกรรมยาว | List: ขึ้นบรรทัดใหม่ · Grid: clamp 2 บรรทัด + ตัด "…" · Details: ขึ้นบรรทัด |
+| หมวด/trail เยอะ | chip wrap ไม่จำกัด (Grid ไม่แสดง chip หมวด) |
+| กิจกรรมไม่มี `detail_url` | ไม่มีปุ่ม Register (Details) · ปุ่ม Details ใน List ยังมีเสมอ (ไป Details ของเว็บเรา `[D]` D83(3)) |
+| ไม่มีรูป | Details ไม่มีคอลัมน์ขวา · List/Grid ไม่แสดงรูป (**ปฏิทินไม่แสดงรูปปกเลย** `[P]` — รูปใช้ที่ Details เท่านั้น) |
+| กิจกรรมผ่านไปแล้ว | **แสดงปกติ ไม่หรี่** (ปฏิทินดูย้อนหลังได้) `[P]` |
+| วันนี้ไม่มีกิจกรรม | ปฏิทินเล็ก: วงแหวนวันนี้ยังแสดง (ไม่มีจุด · ไม่ใช่ลิงก์) · ปุ่ม Today ยังไปเดือนปัจจุบัน |
+| hover บน touch | ไม่ผูกฟังก์ชันกับ hover (ทุกอย่างกด/โฟกัสได้) |
+| ปริมาณ | วันเดียวหลายสิบรายการ: List ไม่จำกัด · Grid 2 + "+N more" · ไม่มี pagination (ปฏิทินรายเดือน) |
+| high-contrast / forced-colors | ใช้ `border` จริงแทน box-shadow สำหรับสถานะ (วันนี้/เลือก/active) · ปุ่ม `border:2px solid` คงอยู่ |
+
+### 15.11 ป้ายข้อความ UI ที่ admin แก้ได้ (D10) — ฟิลด์ที่หน้า page (`sh_ev_label_<key>` · prefix `sh_` ตามสัญญา)
+ค่าเริ่มต้นอยู่ใน seed `events-1215.json` → `page.labels` · ตัวแปรในป้าย: `{n}` `{total}` `{date}` `{month}` `{name}` · **คีย์ที่ brief สั่ง 10 ตัว** + **คีย์เพิ่มที่ §15 ใช้ (ตามตาราง)** (ระบุไว้ครบ — ถ้า wp-dev ไม่ทำช่องแก้ได้ให้ใช้ค่าเริ่มต้นฝังเป็น fallback)
+| key | ค่าเริ่มต้น | ใช้ที่ |
+|---|---|---|
+| `details` | Details | ปุ่มแถว List/มือถือ |
+| `all_day` | All Day | คอลัมน์เวลา |
+| `today` | Today | ปุ่ม + ป้ายหัววัน |
+| `list` / `grid` | List / Grid | ปุ่มมุมมอง |
+| `filter` | Filter | ปุ่มกรอง |
+| `location` | Location | ป้ายสถานที่ (List + Details) |
+| `empty` | No events this month. | เดือนว่าง |
+| `register` | Register / More info | ปุ่ม Details → ลิงก์ภายนอก |
+| `back` | Back | ปุ่ม Back ของ Details |
+| `calendar` | Calendar | หัวปฏิทินเล็ก/ summary พับ |
+| `prev_month` / `next_month` | Previous month / Next month | `aria-label` ‹ › |
+| `month` / `year` / `go` | Month / Year / Go | label select + ปุ่ม no-JS |
+| `filter_category` | Category | หัวกลุ่มในแผง |
+| `filter_selected` | {n} selected | `aria-label` ตัวนับ |
+| `apply` / `clear` | Apply / Clear filters | แผงกรอง · แถวตัวกรอง · ผลว่าง |
+| `empty_filtered` | No events match the selected filters. | ผลกรองว่าง |
+| `day_n_of_m` | Day {n} of {total} | หลายวัน |
+| `from` / `until` | From / Until | หลายวัน · Details |
+| `more` | +{n} more | Grid |
+| `date` / `time` | Date / Time | แผงข้อมูล Details |
+| `trail_prefix` | Animal trail: | `aria-label` chip trail |
+| `skip` | Skip to events | skip-link |
+**ฟิลด์ที่หน้า page:** `title` (H1 = ชื่อหน้า) · `sh_ev_intro` (textarea inline_html · ว่าง = ไม่แสดง) · `sh_ev_label_*` ตามตาราง (text) · ค่าตั้งหน้า: "จำนวนสูงสุดใน Grid ต่อช่อง" **ไม่ทำเป็นฟิลด์** (คงที่ใน CSS/PHP)
+
+### 15.12 ฟิลด์ที่หน้าใช้ — ⛔ ผมไม่แก้ CONTENT-MODEL · **เสนอให้ core ยก** (D83(1) · D10 · ตรงกับ brief `events` ของ wp-dev)
+**CPT `event`** (public · `/event/<slug>/` · supports: title · editor · thumbnail · revisions · ไม่มี archive) · admin menu "Events" · **taxonomy `event_category`** (non-hierarchical หรือ hierarchical ตามที่ wp-dev เห็นสมควร · admin เพิ่ม/แก้/ลบเองได้ · ตั้งต้น 4 ตัว Exhibition · Workshop · Talk · Tour `[S]`) · **ผูก trail** = หลาย term ของ taxonomy `trail` ที่มีอยู่ (§4 CONTENT-MODEL · 17 term) หรือ relation เทียบเท่า (wp-dev เลือก)
+| ฟิลด์ | ชนิด | จำเป็น | มาจาก Sheet `[S]` | ตัวอย่างจาก seed | หน้าที่ใช้ |
+|---|---|---|---|---|---|
+| (post_title) `title` | text | ✔ (D83(6)) | title | "[Sample] Shared Heritage Exhibition" | List · Grid · Details H1 |
+| `sh_ev_start_date` | date (`Y-m-d`) | ✔ (D83(6)) | start_date | "2026-12-03" | ทุกหน้า |
+| `sh_ev_end_date` | date | ✔ **เผยแพร่ไม่ได้ถ้าว่าง** (D83(6)) — **วันเดียว = เติมเท่า start_date ให้อัตโนมัติ** (admin: เติมตอนบันทึก/เผยแพร่ · importer: เติมตอน import) · ต้อง ≥ start | end_date | "2026-12-09" · seed ใช้ `null` ได้ = importer เติม = start_date | หลายวัน |
+| `sh_ev_all_day` | true/false | ✔ (ค่าเริ่ม false) — ต้องติ๊ก **หรือ** กรอกเวลาเริ่ม–สิ้นสุด (D83(6)) | All Day | true | เวลา |
+| `sh_ev_start_time` / `sh_ev_end_time` | time (`H:i` 24 ชม.) | ✔ **ทั้งคู่ เมื่อไม่ติ๊ก All Day** (D83(6) · เผยแพร่ไม่ได้ถ้าไม่ติ๊กและขาดตัวใดตัวหนึ่ง) · ซ่อน/ไม่ใช้เมื่อ all_day | start_time / end_time | "10:00" / "12:30" | เวลา |
+| `sh_ev_summary` | textarea (plain · ≤ 280 อักขระ แนะนำ) | ✔ (D83(6)) | summary | "Sample event for preview only…" | List (clamp 3 บรรทัด) · Details (fallback) |
+| (post_content) `description` | editor (rich · kses: p br strong em a ul ol li h2 h3 blockquote) | ✔ (D83(6)) | description | `<p>…</p>` | Details §15.9 #6 |
+| `sh_ev_location` | text | ✔ (D83(6) · "Online" ใช้ได้) | location / venue | "Asian Civilisations Museum, Singapore" · "Online" | List · Details |
+| (taxonomy) `event_category` | term[] | ✔ **≥ 1 หมวด** (D83(6)) | category / tags | ["exhibition","workshop"] | chip · Filter |
+| (taxonomy `trail`) | term[] | ✖ ไม่บังคับ | โซน/เส้นทางสัตว์ | ["elephant","garuda"] | chip B → `/trail/<slug>/` |
+| `sh_ev_detail_url` | url (ภายนอก · `https`) | ✖ ไม่บังคับ (D83(6): Sheet = "ลิงก์ไปหน้า Details **หรือ** ลิงก์ลงทะเบียน" → ทุกกิจกรรมมีหน้า Details ของเว็บเราอัตโนมัติ = ครบแล้ว) | detail_url | "https://example.org/…" / null | ปุ่ม Register (Details) — ว่าง = ไม่แสดงปุ่ม · ⛔ ไม่ใช่ปลายทางปุ่ม Details ใน List |
+| (featured image) | image | ✖ ไม่บังคับ | — (D83(1) รูปปก optional) | seed `image_ref` | Details เท่านั้น (4:3 cover) |
+**ตรวจฝั่ง admin (wp-dev) — ตาม D83(6) (เจ้าของ "เอาตามชีตระบุ" · แทนข้อเสนอเดิมของ §15 ที่ไม่บังคับ):** **เผยแพร่ (Publish/Schedule/Update ที่เป็น published) ไม่ได้ถ้าขาดข้อใดข้อหนึ่ง:** `title` · `start_date` · `end_date` (วันเดียว → เติม = start_date อัตโนมัติ ไม่ต้องกรอก) · (เวลาเริ่ม + เวลาสิ้นสุด **หรือ** ติ๊ก All Day) · `summary` · `description` · `location` · `event_category` ≥ 1 · **บันทึกเป็น Draft ได้เสมอ** (กรอกไม่ครบไม่หาย) + ข้อความแจ้งในหลังบ้านระบุ**ชื่อช่องที่ขาด** ทีละชื่อ (เช่น "Missing: Summary, Location, Category") · `detail_url` / รูปปก / trail = ไม่บังคับ · ตรวจอื่น: end < start = แจ้งและไม่บันทึกค่าพัง · end_time ≤ start_time ในวันเดียว = เตือน · `detail_url` ต้อง `http(s)` · คอลัมน์ในรายการ admin: วันที่เริ่ม (เรียงได้ · ค่าเริ่มเรียงตามนี้) · หมวด · **seed:** `end_date: null` ในไฟล์ได้ — importer เติม = `start_date` ก่อนบันทึก (กิจกรรมตัวอย่างทุกรายการผ่านเกณฑ์เผยแพร่ครบหลังเติม)
+**Seed → import:** `events-1215.json` `page` + `categories` = import ทุกสภาพแวดล้อม (fresh/refresh) · `sample_events` = **local preview เท่านั้น** (D83(4) ⛔ ห้ามขึ้น staging/prod) — schema ตาม brief + **คีย์เพิ่มที่ใช้ใน seed:** `_meta` (หมายเหตุ) · `labels.*` เกิน 10 ตัว (ตาราง §15.11) · ทุก event ชื่อขึ้นต้น "[Sample] " · `image_ref` = path ใต้ `design/assets/` (ไม่ commit)
+
+### 15.13 ข้อตัดสินของ design-dev (ไม่มีใน D83/Sheet — ให้ orchestrator อ่าน)
+1. **Grid หลายวัน = chip ซ้ำทุกช่อง (ไม่ลากแถบข้ามช่อง)** · **List = "Day N of M"** (§15.6)
+2. **ปฏิทินเล็กไม่มี ‹ › / select** (ซ้ำกับแถบบน) · คลิกได้เฉพาะวันที่มีกิจกรรม
+3. **Grid มือถือ = ปฏิทินจุด + แผงวันที่เลือกใต้ตาราง** (`?day=` no-JS) · ปฏิทินเล็กซ่อนเมื่อ Grid ที่ <768 · <1024 ปฏิทินเล็กพับได้ (JS ปิดอัตโนมัติ)
+4. **Back ของ Details อยู่ใต้ Footer 110** ตาม §11.0 (ไม่ทำ breadcrumb) · ปฏิทินไม่มี Back
+5. **ไม่มีสีต่อหมวด** · chip หมวด = พื้นเทา · chip trail = ขอบดำ + ลิงก์
+6. **เวลาใช้ en dash** · สัปดาห์เริ่มจันทร์ · วันนี้ตาม timezone ไซต์ · Today href ไม่ใส่ `month` (กันแคชข้ามวัน)
+7. ไม่มีปุ่ม "Day View" (ในภาพตัวอย่าง แต่ไม่อยู่ใน D83) · ไม่มี "Add to calendar"/ไฟล์ .ics · ไม่กรองตาม trail (กรองแค่หมวด) → DEFERRED
+8. ปฏิทินไม่แสดงรูปปก · รูปอยู่ที่ Details เท่านั้น · กิจกรรมที่ผ่านแล้วไม่หรี่
+9. สี accent `#00A7AD` (§13) + จุด `#D65F47` (§2.1) — ⛔ ไม่ใช้ `#EC7966`/สีโซน (Zone 4/5 ผูกความหมายกับ zone) `[P]`
