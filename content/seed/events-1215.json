@@ -1,0 +1,287 @@
+{
+ "_meta": {
+  "task": "design-events",
+  "decision": "D83",
+  "date": "2026-12-15",
+  "note": "page + categories = import every environment. sample_events = LOCAL PREVIEW ONLY (D83(4)) — never staging/prod. Every sample title starts with '[Sample] ' and every summary/description says it is a sample. detail_url uses example.org only. image_ref = path under design/assets/ (not committed) or null. Spec: docs/DESIGN-SPEC.md §15.",
+  "labels_extra": "labels beyond the 10 required keys are defined in DESIGN-SPEC §15.11 (calendar, prev_month, next_month, month, year, go, filter_category, filter_selected, apply, clear, empty_filtered, day_n_of_m, from, until, more, date, time, trail_prefix, skip). Tokens: {n} {total}.",
+  "sample_coverage": {
+   "all_day": [
+    "shared-heritage-exhibition-sample",
+    "family-day-sample"
+   ],
+   "timed": [
+    "animal-trails-folklore-workshop-sample",
+    "online-talk-sample",
+    "heritage-walk-sample",
+    "curator-talk-sample"
+   ],
+   "start_time_only": [
+    "evening-tour-sample"
+   ],
+   "multi_day_across_weeks": [
+    "shared-heritage-exhibition-sample (3-9 Dec)"
+   ],
+   "multi_day_across_month": [
+    "winter-heritage-festival-sample (30 Dec-2 Jan · timed: From/Until)"
+   ],
+   "three_on_same_day": [
+    "2026-12-12 (workshop + talk + walk)"
+   ],
+   "with_image": [
+    "shared-heritage-exhibition-sample",
+    "winter-heritage-festival-sample",
+    "family-day-sample"
+   ],
+   "no_image": [
+    "animal-trails-folklore-workshop-sample",
+    "online-talk-sample",
+    "heritage-walk-sample",
+    "evening-tour-sample",
+    "curator-talk-sample"
+   ],
+   "with_detail_url": [
+    "shared-heritage-exhibition-sample",
+    "animal-trails-folklore-workshop-sample",
+    "heritage-walk-sample",
+    "winter-heritage-festival-sample",
+    "family-day-sample"
+   ],
+   "no_detail_url": [
+    "online-talk-sample",
+    "evening-tour-sample",
+    "curator-talk-sample"
+   ],
+   "multi_category": [
+    "winter-heritage-festival-sample",
+    "family-day-sample"
+   ],
+   "no_trail": [
+    "online-talk-sample"
+   ],
+   "long_title": [
+    "animal-trails-folklore-workshop-sample"
+   ]
+  }
+ },
+ "page": {
+  "slug": "events-and-activities",
+  "title": "Events and Activities",
+  "intro": "",
+  "labels": {
+   "details": "Details",
+   "all_day": "All Day",
+   "today": "Today",
+   "list": "List",
+   "grid": "Grid",
+   "filter": "Filter",
+   "location": "Location",
+   "empty": "No events this month.",
+   "register": "Register / More info",
+   "back": "Back",
+   "calendar": "Calendar",
+   "prev_month": "Previous month",
+   "next_month": "Next month",
+   "month": "Month",
+   "year": "Year",
+   "go": "Go",
+   "filter_category": "Category",
+   "filter_selected": "{n} selected",
+   "apply": "Apply",
+   "clear": "Clear filters",
+   "empty_filtered": "No events match the selected filters.",
+   "day_n_of_m": "Day {n} of {total}",
+   "from": "From",
+   "until": "Until",
+   "more": "+{n} more",
+   "date": "Date",
+   "time": "Time",
+   "trail_prefix": "Animal trail:",
+   "skip": "Skip to events"
+  }
+ },
+ "categories": [
+  {
+   "slug": "exhibition",
+   "name": "Exhibition"
+  },
+  {
+   "slug": "workshop",
+   "name": "Workshop"
+  },
+  {
+   "slug": "talk",
+   "name": "Talk"
+  },
+  {
+   "slug": "tour",
+   "name": "Tour"
+  }
+ ],
+ "sample_events": [
+  {
+   "slug": "shared-heritage-exhibition-sample",
+   "title": "[Sample] Shared Heritage Exhibition",
+   "start_date": "2026-12-03",
+   "end_date": "2026-12-09",
+   "all_day": true,
+   "start_time": null,
+   "end_time": null,
+   "summary": "Sample event for preview only — not a real event. A multi-day, all-day exhibition that crosses a week boundary.",
+   "description": "<p>Sample event for preview only — not a real event. This text only exists so the calendar can be previewed locally.</p><p>It has a cover image and an external Register / More info link.</p>",
+   "location": "Asian Civilisations Museum, Singapore",
+   "categories": [
+    "exhibition"
+   ],
+   "trails": [
+    "elephant",
+    "garuda"
+   ],
+   "detail_url": "https://example.org/shared-heritage-exhibition",
+   "image_ref": "pages-1124/passport/hero-banner.png"
+  },
+  {
+   "slug": "animal-trails-folklore-workshop-sample",
+   "title": "[Sample] Workshop: Animal Trails & Folklore for Families and Young Explorers",
+   "start_date": "2026-12-12",
+   "end_date": null,
+   "all_day": false,
+   "start_time": "10:00",
+   "end_time": "12:30",
+   "summary": "Sample event for preview only — not a real event. A timed workshop with a deliberately long title; one of three events on the same day.",
+   "description": "<p>Sample event for preview only — not a real event. This text only exists so the calendar can be previewed locally.</p><p>No cover image, so the Details page has no image column.</p>",
+   "location": "Baba & Nyonya Heritage Museum Melaka, Malaysia",
+   "categories": [
+    "workshop"
+   ],
+   "trails": [
+    "naga"
+   ],
+   "detail_url": "https://example.org/animal-trails-folklore-workshop",
+   "image_ref": null
+  },
+  {
+   "slug": "online-talk-sample",
+   "title": "[Sample] Online Talk: Animals in Southeast Asian Craft",
+   "start_date": "2026-12-12",
+   "end_date": null,
+   "all_day": false,
+   "start_time": "14:00",
+   "end_time": "15:30",
+   "summary": "Sample event for preview only — not a real event. An online talk with no animal trail and no external link.",
+   "description": "<p>Sample event for preview only — not a real event. This text only exists so the calendar can be previewed locally.</p><p>No Register / More info button should appear on its Details page.</p>",
+   "location": "Online",
+   "categories": [
+    "talk"
+   ],
+   "trails": [],
+   "detail_url": null,
+   "image_ref": null
+  },
+  {
+   "slug": "heritage-walk-sample",
+   "title": "[Sample] Heritage Walk",
+   "start_date": "2026-12-12",
+   "end_date": null,
+   "all_day": false,
+   "start_time": "08:30",
+   "end_time": "09:45",
+   "summary": "Sample event for preview only — not a real event. An early guided walk; third event on the same day.",
+   "description": "<p>Sample event for preview only — not a real event. This text only exists so the calendar can be previewed locally.</p><p>Used to check ordering by start time inside one day.</p>",
+   "location": "Folklore Museum, Institute for Southern Thai Studies, Thailand",
+   "categories": [
+    "tour"
+   ],
+   "trails": [
+    "horse"
+   ],
+   "detail_url": "https://example.org/heritage-walk",
+   "image_ref": null
+  },
+  {
+   "slug": "evening-tour-sample",
+   "title": "[Sample] Evening Guided Tour: Elephant Trail",
+   "start_date": "2026-12-18",
+   "end_date": null,
+   "all_day": false,
+   "start_time": "17:00",
+   "end_time": null,
+   "summary": "Sample event for preview only — not a real event. A tour with a start time but no end time.",
+   "description": "<p>Sample event for preview only — not a real event. This text only exists so the calendar can be previewed locally.</p><p>Shows the start-time-only format.</p>",
+   "location": "National Museum of Indonesia",
+   "categories": [
+    "tour"
+   ],
+   "trails": [
+    "elephant"
+   ],
+   "detail_url": null,
+   "image_ref": null
+  },
+  {
+   "slug": "winter-heritage-festival-sample",
+   "title": "[Sample] Winter Heritage Festival",
+   "start_date": "2026-12-30",
+   "end_date": "2027-01-02",
+   "all_day": false,
+   "start_time": "10:00",
+   "end_time": "17:00",
+   "summary": "Sample event for preview only — not a real event. A timed multi-day event that crosses the month and the year.",
+   "description": "<p>Sample event for preview only — not a real event. This text only exists so the calendar can be previewed locally.</p><p>Shows From / Until times and Day N of M counted from the real start date.</p><p>It belongs to several categories and two trails.</p>",
+   "location": "The National Museum Bangkok, Thailand",
+   "categories": [
+    "exhibition",
+    "workshop",
+    "talk"
+   ],
+   "trails": [
+    "dragon",
+    "phoenix"
+   ],
+   "detail_url": "https://example.org/winter-heritage-festival",
+   "image_ref": "pages-1124/cardgame/hero-4-cards-d73.png"
+  },
+  {
+   "slug": "curator-talk-sample",
+   "title": "[Sample] Curator Talk: Rituals and Animals",
+   "start_date": "2027-01-14",
+   "end_date": null,
+   "all_day": false,
+   "start_time": "18:30",
+   "end_time": "20:00",
+   "summary": "Sample event for preview only — not a real event. An evening online talk in January with no external link.",
+   "description": "<p>Sample event for preview only — not a real event. This text only exists so the calendar can be previewed locally.</p><p>Used to check the second month of the preview.</p>",
+   "location": "Online",
+   "categories": [
+    "talk"
+   ],
+   "trails": [
+    "naga"
+   ],
+   "detail_url": null,
+   "image_ref": null
+  },
+  {
+   "slug": "family-day-sample",
+   "title": "[Sample] Family Day at the Museum",
+   "start_date": "2027-01-23",
+   "end_date": null,
+   "all_day": true,
+   "start_time": null,
+   "end_time": null,
+   "summary": "Sample event for preview only — not a real event. A single all-day event with a cover image, two categories and two trails.",
+   "description": "<p>Sample event for preview only — not a real event. This text only exists so the calendar can be previewed locally.</p><p>Used to check the Details page layout with an image.</p>",
+   "location": "Lee Kong Chian Natural History Museum, Singapore",
+   "categories": [
+    "workshop",
+    "tour"
+   ],
+   "trails": [
+    "hornbill",
+    "water-bird"
+   ],
+   "detail_url": "https://example.org/family-day",
+   "image_ref": "pages-1124/howbig/carousel-5-normal.jpg"
+  }
+ ]
+}
