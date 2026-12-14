@@ -200,6 +200,15 @@ if [ "$IMPORT" != 0 ]; then
   mkdir -p "$LB/scripts" "$LB/assets" "$LB/media"
   cp -R "$REPO/scripts/import" "$LB/scripts/import"
   cp -R "$REPO/content" "$LB/content"
+  # D83(4): กิจกรรมตัวอย่างของปฏิทิน = preview local เท่านั้น ⛔ ห้ามขึ้น staging/prod → ตัดคีย์ sample_events ออกจากสำเนาใน bundle (repo ไม่ถูกแก้)
+  # · scripts/dev (events-sample.php) ไม่ถูก copy อยู่แล้ว (bundle = scripts/import เท่านั้น) · ตรวจซ้ำก่อนส่ง
+  if [ -f "$LB/content/seed/events-1215.json" ]; then
+    "$PHP" -r '$f = $argv[1]; $d = json_decode((string) file_get_contents($f), true); if (!is_array($d)) { fwrite(STDERR, "events-1215.json อ่านไม่ได้\n"); exit(1); } unset($d["sample_events"]); file_put_contents($f, json_encode($d, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n");' "$LB/content/seed/events-1215.json" \
+      || sh_die "ตัด sample_events ออกจาก bundle ไม่สำเร็จ"
+  fi
+  if grep -rq 'sample_events\|_sh_sample_event' "$LB/content" "$LB/scripts" 2>/dev/null || [ -e "$LB/scripts/dev" ]; then
+    sh_die "bundle ยังมีกิจกรรมตัวอย่าง (D83(4) ห้ามขึ้น server) — หยุด"
+  fi
   ORIG=0; NJ=0; JPEGS=""
   while IFS="$(printf '\t')" read -r f box; do
     [ -n "$f" ] || continue
