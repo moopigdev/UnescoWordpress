@@ -187,6 +187,16 @@ scripts/deploy.sh [staging|production] [--dry-run] [--discover] [--no-import | -
 - **ถ้า admin เรียงเองแล้ว:** `kept_admin` เช่น `["timeline:horse:6 sh_card_order (site 3 · seed 7)", "timeline:horse:6 menu_order (site 3 · seed 7)"]` · `updated` นับเฉพาะ slide ที่ย้ายจริง · slide ใหม่ได้ order 5 ตาม seed (admin ปรับได้)
 - **rollback:** ย้าย slide ใหม่ไปถังขยะใน wp-admin · ลำดับของ Nang Talung / Cake Molds ที่ย้ายแล้วปรับกลับด้วย "Card order" เอง (step ไม่รันซ้ำเพราะ done แล้ว)
 
+## รอบ 2026-12-15 (events · D83) — ปฏิทิน Events and Activities — refresh step `2026-12-15-events` (`scripts/import/refresh-2026-12-15-events.php`)
+- **fresh import:** seed `content/seed/events-1215.json` (`page` + `categories`) → หน้า `/events-and-activities/` (+ `sh_ev_intro` · `sh_ev_label_*` 29 คำ) · หมวด Exhibition · Workshop · Talk · Tour · เมนู Primary "Events and Activities" ชี้หน้านี้ · flush rewrite (`/event/<slug>/`) · **ไม่สร้าง event ใดๆ** (เนื้อหา event = admin กรอก)
+- **prod (state = import 2026-11 + step ก่อนหน้า · เมนู `#`):** สร้างหน้า + หมวดที่ยังไม่มี (ซ้ำ slug/ชื่อกับของ admin = ข้าม) · เมนู `#` → หน้า (คงตำแหน่ง/คลาสเดิม) · เมนูที่ admin เปลี่ยนลิงก์เองแล้ว = ไม่แตะ → `kept_admin`
+- **คาด `runs[-1]` บน prod:** `refresh` = `["2026-12-15-events"]` · `created` = `{"page":1,"event_category":4}` · `updated` = `{"events_page":1,"events_menu_link":1}` · `kept_admin` [] · `warnings` [] · รันซ้ำ = `refresh` [] · บังคับรันซ้ำ (`SH_IMPORT_REFRESH=2026-12-15-events`) = `created` ว่าง / `updated` ว่าง (หน้าเดียว ไม่ซ้ำ) · ถ้า admin เปลี่ยนลิงก์เมนูเอง: `kept_admin` มี `menu Primary "Events and Activities": link set on the site …`
+- **mu-plugin ใหม่:** `events*.php` (CPT `event` · `event_category` · ฟิลด์ · guard D83(6) · API · cache) · `SH_CORE_VERSION` 1.1.0 (flush rewrite ครั้งเดียวสำหรับ `/event/`) → ต้องส่ง mu-plugin พร้อม theme
+- **sample event = local เท่านั้น:** `scripts/dev/events-sample.php` (`SH_SAMPLE_EVENTS=1 scripts/local.sh`) · `deploy.sh` ตัด `sample_events` ออกจากสำเนา seed ใน bundle และ **หยุดถ้ายังเหลือ** `sample_events`/`_sh_sample_event` ใน bundle หรือมี `scripts/dev` ใน bundle
+- **ลำดับ:** ส่งโค้ด `--no-import` ก่อน แล้ว `--refresh-only` ครั้งเดียว · หลังรัน: เปิด `/events-and-activities/` (ว่าง = "No events this month." ปกติ เพราะยังไม่มี event) · สร้าง event ทดสอบใน wp-admin (Events → Add new) ต้องกรอกช่องที่มี * ครบจึงกด Publish ได้
+- **cache:** LiteSpeed — บันทึก/ลบ event · แก้หมวด → purge หน้าปฏิทิน + หน้า event · หน้าปฏิทิน TTL = ถึงเที่ยงคืนตามเวลาเว็บ (ให้ "Today" ถูกต้อง) · พารามิเตอร์ผิดรูป = no-cache
+- **rollback:** ย้ายหน้า `events-and-activities` + หมวด + event ไปถังขยะใน wp-admin · เมนูกลับเป็น `#` ด้วยมือ · (step ไม่รันซ้ำเพราะ done แล้ว) · หรือคืนจากสำรองของ script (ดู Rollback ด้านล่าง)
+
 ## ขั้นตอน staging (orchestrator)
 1. เจ้าของเปิด SSH + เพิ่ม public key (O-6) → `scripts/deploy.sh staging --discover` → ยืนยัน path ที่ siteurl = `https://staging.sharedheritage.net` → `cp scripts/deploy/hosts.env.example scripts/deploy/hosts.env` แล้วใส่ `SH_STAGING_WP_PATH` (+ `SH_PRODUCTION_WP_PATH` ถ้าเห็นในผล discover)
 2. `scripts/deploy.sh staging --dry-run` → อ่านแผน → `scripts/deploy.sh staging`

@@ -28,6 +28,7 @@
 `scripts/local.sh` → `npx @wp-playground/cli@3.1.60` (SQLite · ไม่ต้องมี MySQL/Docker/wp-cli · 3.1.61 ต้อง node ≥ 24.18) · mount theme + แต่ละรายการใน `wp-content/mu-plugins/` (ถ้ามี) · activate theme · ติดตั้ง+activate ACF ฟรี (wordpress.org · ต้องมีเน็ต) · permalink `/%postname%/` · `WP_DEBUG` + `WP_DEBUG_DISPLAY` · **import seed อัตโนมัติ** (`scripts/import/import.php` · รายงาน `.playground/import-report.json` · uploads ที่ `.playground/uploads/`) · ใช้เวลาบูต ~1–3 นาที (`--bg` รอจน Playground ขึ้น "Ready!")
 - env: `SH_ACF=0` ไม่ติดตั้ง ACF · `SH_IMPORT=0` ไม่ import · `SH_IMPORT_RUNS=2` import ซ้ำ 2 รอบ (ตรวจ idempotent) · `SH_DESIGN_ASSETS` / `SH_MEDIA_OUT` path ภาพ/วิดีโอนอก repo (default `Unesco/design/assets` · `Unesco/media/out`)
 - `scripts/local.sh [port]` foreground · `--bg [port]` background (รอจนตอบ 200) · `--stop` · `--status`
+  - `SH_SAMPLE_EVENTS=1 scripts/local.sh` (D83): เพิ่ม event ตัวอย่าง "[Sample] …" จาก seed `sample_events` ด้วย `scripts/dev/events-sample.php` (local เท่านั้น · host ต้องเป็น localhost · `scripts/dev` **ไม่ถูกส่งขึ้น deploy** · ภาพ 4K ย่อตอน import) · `SH_SAMPLE_EVENTS=remove` ลบทั้งชุด
 - port: arg → `SH_PORT` → `PORT` → port ว่างแรกใน 9400–9499 (หลาย worktree รันพร้อมกันได้) · `SH_PHP` (default 8.5 = production) · `SH_WP` (default latest)
 - site ใหม่ทุกครั้งที่เริ่ม (ไม่เก็บข้อมูล) · admin `/wp-admin` user `admin` / `password` (local เท่านั้น) · state ใน `.playground/` (gitignored)
 

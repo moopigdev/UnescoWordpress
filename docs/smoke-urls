@@ -123,3 +123,7 @@
 /object/sumatran-serow/
 # counter (D77): visitor counter REST read
 /wp-json/sh/v1/visit
+# events (D83): calendar List · Grid · malformed params fail closed · a Details page (sample events exist on local only; 404 elsewhere is not tested here)
+/events-and-activities/
+/events-and-activities/?view=grid
+/events-and-activities/?month=zzz&view=%00&category[]=x

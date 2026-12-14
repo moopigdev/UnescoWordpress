@@ -12,6 +12,7 @@
 #       SH_PLAYGROUND_VERSION (default 3.1.60 — 3.1.61 deps need node >= 24.18)
 #       SH_ACF=0 skip installing ACF (free, from wordpress.org — needs network) · SH_IMPORT=0 skip the seed import
 #       SH_IMPORT_RUNS=2 run the import twice (idempotency check: counts must not change)
+#       SH_SAMPLE_EVENTS=1 also add the [Sample] events of the calendar (D83(4) · scripts/dev/events-sample.php · local preview only)
 #       SH_DESIGN_ASSETS / SH_MEDIA_OUT  images / videos outside the repo (default Unesco/design/assets · Unesco/media/out)
 #
 # What it does: mounts wp-content/themes/sharedheritage (+ each entry of wp-content/mu-plugins if present),
@@ -102,6 +103,10 @@ if [ "${SH_IMPORT:-1}" != 0 ]; then
     { "step": "runPHP", "code": "<?php define('"'"'SH_IMPORT_ASSETS_DIR'"'"', '"'"'/sh/assets'"'"'); define('"'"'SH_IMPORT_MEDIA_DIR'"'"', '"'"'/sh/media'"'"'); define('"'"'SH_IMPORT_REPORT'"'"', '"'"'/sh/state/import-report.json'"'"'); require_once '"'"'/wordpress/wp-load.php'"'"'; require '"'"'/sh/repo/scripts/import/import.php'"'"';" }'
   done
 fi
+if [ "${SH_IMPORT:-1}" != 0 ] && [ "${SH_SAMPLE_EVENTS:-0}" = 1 ]; then   # D83(4): sample events = local preview only (the script itself refuses a non-localhost site)
+  STEPS="$STEPS"',
+    { "step": "runPHP", "code": "<?php define('"'"'SH_IMPORT_ASSETS_DIR'"'"', '"'"'/sh/assets'"'"'); define('"'"'SH_IMPORT_MEDIA_DIR'"'"', '"'"'/sh/media'"'"'); define('"'"'SH_SAMPLE_EVENTS'"'"', '"'"'1'"'"'); require_once '"'"'/wordpress/wp-load.php'"'"'; require '"'"'/sh/repo/scripts/dev/events-sample.php'"'"';" }'
+fi
 printf '{\n  "steps": [\n%s\n  ]\n}\n' "$STEPS" > "$STATE/blueprint.json"
 
 ARGS=(server --port "$PORT" --php "$PHP_VERSION" --wp "$WP_VERSION"
@@ -109,6 +114,7 @@ ARGS=(server --port "$PORT" --php "$PHP_VERSION" --wp "$WP_VERSION"
   --mount "$STATE/uploads:/wordpress/wp-content/uploads"
   --mount "$REPO/content:/sh/repo/content"
   --mount "$REPO/scripts/import:/sh/repo/scripts/import"
+  --mount "$REPO/scripts/dev:/sh/repo/scripts/dev"
   --mount "$ASSETS:/sh/assets" --mount "$MEDIA:/sh/media" --mount "$STATE:/sh/state"
   --define-bool WP_DEBUG true --define-bool WP_DEBUG_DISPLAY true
   --blueprint "$STATE/blueprint.json")
